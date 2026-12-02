@@ -9,7 +9,7 @@ const run = promisify(execFile);
 const ADB_TIMEOUT_MS = 60_000;
 const ADB_PORT = 5555;
 const PROBE_TIMEOUT_MS = 1_500;
-const UI_DUMP_PATH = "/data/local/tmp/threads_bot_ui.xml";
+const UI_DUMP_PATH = "/data/local/tmp/bot_ui.xml";
 const POLL_INTERVAL_MS = 700;
 
 export const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -27,7 +27,7 @@ const attribute = (tag, name) => {
 };
 
 /**
- * @typedef {{ text: string, id: string, desc: string, className: string, clickable: boolean,
+ * @typedef {{ text: string, id: string, desc: string, className: string, clickable: boolean, checked: boolean,
  *   bounds: { left: number, top: number, right: number, bottom: number } }} UiNode
  */
 

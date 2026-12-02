@@ -12,6 +12,10 @@
     "push": "node src/pushCli.js",
     "test": "node --test --experimental-test-coverage --test-coverage-include=src/**",
     "threads": "node src/threadsCli.js",
+    "facebook": "node src/facebookCli.js",
     "candidate": "node src/candidateCli.js"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.0"
   }
 }

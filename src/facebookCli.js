@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { existsSync } from "node:fs";
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { connectDevice, createAdb, discoverDevices, sleep } from "./adbDevice.js";
@@ -8,7 +8,6 @@ import { assertFlagsArrived, intAtLeast, loadEnv, print, runMain, writeJsonFile 
 import { ensureSignedIn, postToFacebook } from "./facebookBot.js";
 import { renderCards } from "./jobCard.js";
 import { buildCardSpec, buildPostText } from "./threadsPost.js";
-
 const accountFile = (dir, kind, username) => `${dir}/${kind}-${username.toLowerCase().replace(/[^a-z0-9._]/g, "_")}.json`;
 
 const dataPath = (name) => fileURLToPath(new URL(`../data/${name}`, import.meta.url));
@@ -37,6 +36,7 @@ bot logs in with FACEBOOK_EMAIL and FACEBOOK_PASSWORD (both in .env).
   --min-gap <min>    Shortest pause between posts in minutes (default: 4)
   --max-gap <min>    Longest pause between posts in minutes (default: 9)
   --no-image         Post text only, without the image card
+  --cycle-days <n>   Recycle posted jobs older than n days when none are new (default: 5)
   --help             Show this message
 `;
 
@@ -99,6 +99,7 @@ const selectJobs = (jobs, published, ledger, { ids, limit, cycleDays = 5 }) => {
 };
 
 const writePreview = async (posts) => {
+  await mkdir(OUT_DIR, { recursive: true });
   const body = posts.map(({ job, text, imagePath }) => [
     `## ${job.id} · ${job.title}`, "", "```text", text, "```", "", imagePath ? `![card](${imagePath})` : "", "",
   ].join("\n"));
@@ -176,8 +177,9 @@ const main = async () => {
   if (options.dryRun) return print(`Preview written to ${await writePreview(posts)}`);
 
   const serial = await pickDevice(options.device);
-  await connectDevice(serial);
-  const adb = createAdb({ serial });
+  const adbBin = process.env.ADB_PATH || undefined;
+  await connectDevice(serial, adbBin);
+  const adb = createAdb({ serial, adbPath: adbBin });
   print(`Opening Facebook on ${serial} as ${options.email}...`);
   await ensureSignedIn(adb, { email: options.email, password: options.password });
   await runPosts(adb, posts, ledger, options);
