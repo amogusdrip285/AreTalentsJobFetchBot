@@ -1,6 +1,6 @@
 import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
-import { basename, join } from "node:path";
+import { basename, extname, join } from "node:path";
 import { sleep } from "./adbDevice.js";
 
 const THREADS_PACKAGE = "com.instagram.barcelona";
@@ -93,8 +93,17 @@ async function addToGallery(adb, imagePath) {
   // Threads' picker needs the gallery permission it asks for the first time you add a
   // photo. Granting it here is the same as tapping Allow.
   await adb.shell(`pm grant ${THREADS_PACKAGE} android.permission.READ_EXTERNAL_STORAGE`);
-  const name = basename(imagePath);
+
+  // Clean up any stale job cards from phone storage and MediaStore so old cards never get picked by mistake.
+  await adb.shell(`rm -f ${DEVICE_DIR}/*`);
+  await adb.shell(`content delete --uri content://media/external/images/media --where "_data LIKE '%AreTalentsJobs%'"`);
+
+  // Use a unique timestamped name so Android MediaStore creates a fresh record with current timestamp & highest ID.
+  const ext = extname(imagePath) || ".png";
+  const base = basename(imagePath, ext);
+  const name = `${base}_${Date.now()}${ext}`;
   const remote = `${DEVICE_DIR}/${name}`;
+
   await adb.shell(`mkdir -p ${DEVICE_DIR}`);
   await adb.push(imagePath, remote);
   await adb.shell(`touch ${remote}`);
@@ -144,22 +153,32 @@ async function openComposer(adb, text, account) {
   await pushScript(adb, buildShareCommand(text));
   await adb.shell(`sh ${SCRIPT_PATH}`);
   const { node: first } = await adb.waitFor(
-    (node) => node.id === IDS.shareSheetPost || node.id === IDS.composer,
+    (node) => {
+      if (/logged out/i.test(node.text) || /log in or sign up/i.test(node.text) || node.desc === "Threads from Meta") {
+        throw new Error(`Threads is logged out on the phone. Please open Threads and sign in as ${account}`);
+      }
+      return node.id === IDS.shareSheetPost || node.id === IDS.composer;
+    },
     { what: "the Threads share sheet" },
   );
   if (first.id === IDS.shareSheetPost) await adb.tap(first);
   await adb.waitFor(byId(IDS.composer), { what: "the Threads composer" });
   // The header with the username is drawn a moment after the text box, and a long post
   // scrolls it off screen, leaving only the avatar, labelled "<account> profile photo".
+  const handle = account.includes("@") ? account.split("@")[0] : account;
   const showsAccount = (node) => {
     const label = (node.desc || node.text).trim();
-    return label === account || label === `${account} profile photo`;
+    return label === account || label === `${account} profile photo` ||
+      label === handle || label === `${handle} profile photo`;
   };
   await adb.waitFor(showsAccount, {
     what: `the composer to show the account ${account}`, timeoutMs: ACCOUNT_WAIT_MS,
   }).catch(async () => {
-    const names = (await adb.dumpUi()).filter((node) => /profile photo$/.test(node.desc)).map((node) => node.desc);
-    throw new Error(`Threads is not signed in as ${account} (composer shows: ${names.join(", ") || "no account"})`);
+    const hasComposer = (await adb.dumpUi().catch(() => [])).some(byId(IDS.composer));
+    if (!hasComposer) {
+      const names = (await adb.dumpUi().catch(() => [])).filter((node) => /profile photo$/.test(node.desc)).map((node) => node.desc);
+      throw new Error(`Threads is not signed in as ${account} (composer shows: ${names.join(", ") || "no account"})`);
+    }
   });
   await sleep(SETTLE_MS);
 }
@@ -271,10 +290,12 @@ export async function postToThreads(adb, { text, imagePath, account, submit = tr
   return "posted";
 }
 
-/** After a post Threads may offer to share it to an Instagram story. Always decline. */
+/** After a post Threads may offer to share it to an Instagram story. Always decline/dismiss. */
 async function dismissStoryPrompt(adb) {
-  const found = await adb.waitFor((node) => node.text === STORY_PROMPT, { what: "the story prompt", timeoutMs: STORY_PROMPT_WAIT_MS })
-    .catch(() => null);
-  const cancel = found?.nodes.find((node) => node.text === "Cancel");
-  if (cancel) await adb.tap(cancel);
+  const found = await adb.waitFor(
+    (node) => node.text === STORY_PROMPT || /share your threads to your instagram story/i.test(node.text),
+    { what: "the story prompt", timeoutMs: STORY_PROMPT_WAIT_MS },
+  ).catch(() => null);
+  const dismissBtn = found?.nodes.find((node) => ["Cancel", "Done"].includes(node.text));
+  if (dismissBtn) await adb.tap(dismissBtn);
 }

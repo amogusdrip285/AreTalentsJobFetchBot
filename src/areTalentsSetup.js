@@ -1,7 +1,17 @@
 import { assertHttps } from "./areTalentsClient.js";
 
 const KEY_NAME = "Job Fetch Bot";
-const KEY_SCOPES = ["jobs:read", "jobs:write"];
+export const KEY_SCOPES = ["jobs:read", "jobs:write"];
+export const AGENT_SCOPES = [
+  "jobs:read",
+  "jobs:write",
+  "candidates:read",
+  "candidates:write",
+  "candidates:search",
+  "interactions:read",
+  "interactions:write",
+  "statistics:read",
+];
 const KEY_LIFETIME_DAYS = 90;
 const SESSION_COOKIE = "aretalents_session=";
 const JSON_HEADERS = { "Content-Type": "application/json" };
@@ -20,11 +30,20 @@ const failure = async (step, response) => {
  *   password: string,
  *   shouldRegister?: boolean,
  *   displayName?: string,
+ *   scopes?: string[],
  *   fetchImpl?: typeof fetch,
  * }} options
  * @returns {Promise<{ token: string, prefix: string, expiresAt: string }>}
  */
-export async function issueApiKey({ baseUrl, email, password, shouldRegister = false, displayName = KEY_NAME, fetchImpl = fetch }) {
+export async function issueApiKey({
+  baseUrl,
+  email,
+  password,
+  shouldRegister = false,
+  displayName = KEY_NAME,
+  scopes = KEY_SCOPES,
+  fetchImpl = fetch,
+}) {
   assertHttps(baseUrl);
   const post = (path, body, headers = {}) => fetchImpl(`${baseUrl}${path}`, {
     method: "POST",
@@ -45,7 +64,7 @@ export async function issueApiKey({ baseUrl, email, password, shouldRegister = f
 
   const issued = await post(
     "/api/v1/me/api-keys",
-    { name: KEY_NAME, scopes: KEY_SCOPES, expires_in_days: KEY_LIFETIME_DAYS },
+    { name: displayName, scopes, expires_in_days: KEY_LIFETIME_DAYS },
     { Cookie: cookie, "X-CSRF-Token": csrfToken, Origin: baseUrl },
   );
   if (!issued.ok) throw await failure("key creation", issued);

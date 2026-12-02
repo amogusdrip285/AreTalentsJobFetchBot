@@ -2,6 +2,8 @@ import { execFile } from "node:child_process";
 import { Socket } from "node:net";
 import { networkInterfaces } from "node:os";
 import { promisify } from "node:util";
+import { mkdir, writeFile } from "node:fs/promises";
+import { dirname } from "node:path";
 
 const run = promisify(execFile);
 const ADB_TIMEOUT_MS = 60_000;
@@ -44,6 +46,7 @@ export function parseUiNodes(xml) {
       desc: attribute(tag, "content-desc"),
       className: attribute(tag, "class"),
       clickable: attribute(tag, "clickable") === "true",
+      checked: attribute(tag, "checked") === "true",
       bounds: { left, top, right, bottom },
     };
   });
@@ -104,8 +107,17 @@ export function createAdb({ serial, adbPath = "adb" }) {
     await shell(`input tap ${x} ${y}`);
   };
 
+  const screenshot = async (path) => {
+    const { stdout } = await run(adbPath, ["-s", serial, "exec-out", "screencap", "-p"], {
+      timeout: ADB_TIMEOUT_MS, windowsHide: true, maxBuffer: 64 * 1024 * 1024, encoding: "buffer",
+    });
+    await mkdir(dirname(path), { recursive: true });
+    await writeFile(path, stdout);
+  };
+
   return {
     serial,
+    screenshot,
     exec,
     shell,
     push: (local, remote) => exec(["push", local, remote]),
@@ -143,7 +155,8 @@ export function localSubnets(interfaces = networkInterfaces()) {
  * @returns {Promise<string[]>} serials such as "192.168.1.251:5555"
  */
 export async function discoverDevices(subnets = localSubnets()) {
-  const hosts = subnets.flatMap((subnet) => Array.from({ length: 254 }, (_, index) => `${subnet}.${index + 1}`));
+  const targetSubnets = subnets.length ? subnets : ["192.168.1", "192.168.0"];
+  const hosts = targetSubnets.flatMap((subnet) => Array.from({ length: 254 }, (_, index) => `${subnet}.${index + 1}`));
   const open = await Promise.all(hosts.map(probe));
   return open.filter(Boolean).map((host) => `${host}:${ADB_PORT}`);
 }

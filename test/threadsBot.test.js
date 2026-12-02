@@ -38,6 +38,7 @@ test("parses uiautomator nodes and decodes entities", () => {
     desc: "",
     className: "android.widget.EditText",
     clickable: true,
+    checked: false,
     bounds: { left: 158, top: 301, right: 1038, bottom: 406 },
   });
   assert.equal(root.id, "action_bar_root");

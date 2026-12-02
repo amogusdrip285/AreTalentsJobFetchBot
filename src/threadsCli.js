@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { existsSync } from "node:fs";
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { connectDevice, createAdb, discoverDevices, sleep } from "./adbDevice.js";
@@ -16,7 +16,7 @@ const LEDGER_PATH = dataPath("threadsPosted.json");
 const OUT_DIR = dataPath("threads");
 const MINUTE_MS = 60_000;
 
-const FLAGS = ["dry-run", "compose-only", "id", "limit", "device", "account", "min-gap", "max-gap", "no-image"];
+const FLAGS = ["dry-run", "compose-only", "id", "limit", "device", "account", "min-gap", "max-gap", "no-image", "cycle-days"];
 
 const USAGE = `Usage: node src/threadsCli.js [options]
 
@@ -47,11 +47,13 @@ const readOptions = () => {
       "min-gap": { type: "string", default: "4" },
       "max-gap": { type: "string", default: "9" },
       "no-image": { type: "boolean", default: false },
+      "cycle-days": { type: "string", default: "5" },
       help: { type: "boolean", default: false },
     },
   });
   const minGap = intAtLeast(values["min-gap"], "min-gap", 1);
   const maxGap = intAtLeast(values["max-gap"], "max-gap", minGap);
+  const cycleDays = values["cycle-days"] ? intAtLeast(values["cycle-days"], "cycle-days", 1) : 5;
   return {
     help: values.help,
     dryRun: values["dry-run"],
@@ -62,17 +64,34 @@ const readOptions = () => {
     account: values.account ?? process.env.THREADS_ACCOUNT,
     gapMs: [minGap * MINUTE_MS, maxGap * MINUTE_MS],
     withImage: !values["no-image"],
+    cycleDays,
   };
 };
 
 const readJson = async (path, fallback) => (existsSync(path) ? JSON.parse(await readFile(path, "utf8")) : fallback);
 
-/** Jobs that are live on AreTalents and not yet on Threads, newest AniDay id first. */
-const selectJobs = (jobs, published, ledger, { ids, limit }) => jobs
-  .filter((job) => published[job.id]?.url && !ledger[job.id])
-  .filter((job) => !ids.length || ids.includes(String(job.id)))
-  .sort((a, b) => b.id - a.id)
-  .slice(0, limit);
+/** Jobs that are live on AreTalents and not yet on Threads, newest AniDay id first.
+ * If all published jobs have already been posted, recycles active jobs posted more than cycleDays ago. */
+const selectJobs = (jobs, published, ledger, { ids, limit, cycleDays = 5 }) => {
+  const unposted = jobs
+    .filter((job) => published[job.id]?.url && !ledger[job.id])
+    .filter((job) => !ids.length || ids.includes(String(job.id)))
+    .sort((a, b) => b.id - a.id);
+
+  if (unposted.length > 0) return unposted.slice(0, limit);
+
+  if (cycleDays && cycleDays > 0) {
+    const cutoff = Date.now() - cycleDays * 24 * 60 * 60 * 1000;
+    const cyclable = jobs
+      .filter((job) => published[job.id]?.url && ledger[job.id]?.postedAt)
+      .filter((job) => new Date(ledger[job.id].postedAt).getTime() < cutoff)
+      .filter((job) => !ids.length || ids.includes(String(job.id)))
+      .sort((a, b) => new Date(ledger[a.id].postedAt).getTime() - new Date(ledger[b.id].postedAt).getTime());
+    return cyclable.slice(0, limit);
+  }
+
+  return [];
+};
 
 const resolveDevice = async (device) => {
   if (device) return device;
@@ -88,6 +107,7 @@ const resolveDevice = async (device) => {
 };
 
 const writePreview = async (posts) => {
+  await mkdir(OUT_DIR, { recursive: true });
   const body = posts.map(({ job, text, imagePath }) => [
     `## ${job.id} · ${job.title}`, "", "```text", text, "```", "", imagePath ? `![card](${imagePath})` : "", "",
   ].join("\n"));
@@ -150,8 +170,9 @@ const main = async () => {
   if (options.dryRun) return print(`Preview written to ${await writePreview(posts)}`);
 
   const serial = await resolveDevice(options.device);
-  await connectDevice(serial, process.env.ADB_PATH);
-  await runPosts(createAdb({ serial, adbPath: process.env.ADB_PATH }), posts, ledger, options);
+  const adbBin = process.env.ADB_PATH || undefined;
+  await connectDevice(serial, adbBin);
+  await runPosts(createAdb({ serial, adbPath: adbBin }), posts, ledger, options);
   print("Done.");
 };
 

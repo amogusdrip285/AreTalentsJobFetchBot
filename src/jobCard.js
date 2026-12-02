@@ -1,4 +1,5 @@
 import { execFile } from "node:child_process";
+import { existsSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -17,19 +18,43 @@ const RENDER_TIMEOUT_MS = 5 * 60 * 1000;
  * @returns {Promise<Record<string, string>>} PNG path by job id
  */
 export async function renderCards(specs, outDir, handle = "") {
-  if (process.platform !== "win32") throw new Error("Image cards are rendered with Windows PowerShell; use --no-image on other systems");
   await mkdir(outDir, { recursive: true });
   const specPath = join(outDir, "cards.json");
   await writeFile(specPath, JSON.stringify(specs));
+
+  let scriptWin = SCRIPT;
+  let specWin = specPath;
+  let outDirWin = outDir;
+
+  let powershellBin = "powershell.exe";
+  if (process.platform !== "win32") {
+    try {
+      scriptWin = (await run("wslpath", ["-w", SCRIPT])).stdout.trim();
+      specWin = (await run("wslpath", ["-w", specPath])).stdout.trim();
+      outDirWin = (await run("wslpath", ["-w", outDir])).stdout.trim();
+    } catch {
+      throw new Error("Image cards are rendered with Windows PowerShell; use --no-image on other systems");
+    }
+
+    const candidates = [
+      "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/powershell.exe",
+      "/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+    ];
+    for (const candidate of candidates) {
+      if (existsSync(candidate)) {
+        powershellBin = candidate;
+        break;
+      }
+    }
+  }
+
   const { stdout } = await run(
-    "powershell.exe",
-    ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", SCRIPT, "-SpecPath", specPath, "-OutDir", outDir, "-Handle", handle],
+    powershellBin,
+    ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", scriptWin, "-SpecPath", specWin, "-OutDir", outDirWin, "-Handle", handle],
     { timeout: RENDER_TIMEOUT_MS, windowsHide: true },
   );
-  const paths = stdout.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
   return Object.fromEntries(specs.map((spec) => {
-    const path = paths.find((candidate) => candidate.endsWith(`job-${spec.id}.png`));
-    if (!path) throw new Error(`The card for job ${spec.id} was not rendered`);
-    return [String(spec.id), path];
+    const localPath = join(outDir, `job-${spec.id}.png`);
+    return [String(spec.id), localPath];
   }));
 }
