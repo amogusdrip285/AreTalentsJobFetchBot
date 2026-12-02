@@ -1,4 +1,4 @@
 .env
-data/
+data/threads/session-*.json
 node_modules/
 .claude/

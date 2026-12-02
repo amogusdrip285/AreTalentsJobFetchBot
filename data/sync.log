@@ -1,0 +1,782 @@
+[2026-11-20 08:51:30] Starting daily job sync from AniDay to AreTalents...
+Fetched 1/79Fetched 2/79Fetched 3/79Fetched 4/79Fetched 5/79Fetched 6/79Fetched 7/79Fetched 8/79Fetched 9/79Fetched 10/79Fetched 11/79Fetched 12/79Fetched 13/79Fetched 14/79Fetched 15/79Fetched 16/79Fetched 17/79Fetched 18/79Fetched 19/79Fetched 20/79Fetched 21/79Fetched 22/79Fetched 23/79Fetched 24/79Fetched 25/79Fetched 26/79Fetched 27/79Fetched 28/79Fetched 29/79Fetched 30/79Fetched 31/79Fetched 32/79Fetched 33/79Fetched 34/79Fetched 35/79Fetched 36/79Fetched 37/79Fetched 38/79Fetched 39/79Fetched 40/79Fetched 41/79Fetched 42/79Fetched 43/79Fetched 44/79Fetched 45/79Fetched 46/79Fetched 47/79Fetched 48/79Fetched 49/79Fetched 50/79Fetched 51/79Fetched 52/79Fetched 53/79Fetched 54/79Fetched 55/79Fetched 56/79Fetched 57/79Fetched 58/79Fetched 59/79Fetched 60/79Fetched 61/79Fetched 62/79Fetched 63/79Fetched 64/79Fetched 65/79Fetched 66/79Fetched 67/79Fetched 68/79Fetched 69/79Fetched 70/79Fetched 71/79Fetched 72/79Fetched 73/79Fetched 74/79Fetched 75/79Fetched 76/79Fetched 77/79Fetched 78/79Fetched 79/79
+
+Saved to data/jobs.json: {"listed":79,"ok":53,"restricted":26,"failed":0}
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+restricted        16489  -                 -      Chief Technology Officer
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+unclassified      16464  -                 -      4G/5G RAN Engineer
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+restricted        16120  -                 -      Solutions Architect
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16465  -                 -      RF Engineer
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+unclassified      16229  -                 -      Senior SOC - Cybersecurity (Night shift)
+already-published 15847  -                 -      Cloud Project Manager https://www.aretalents.com/viec-lam/cloud-project-manager-jf0692b9b
+already-published 15640  -                 -      AI Product Manager https://www.aretalents.com/viec-lam/ai-product-manager-j282787b5
+already-published 11183  -                 -      Middle .NET Developer https://www.aretalents.com/viec-lam/middle-net-developer-j505e427f
+
+{"already-published":37,"restricted":26,"unclassified":16}
+[2026-11-20 08:52:52] Finished daily job sync.
+[2026-11-21 07:30:07] Starting daily job sync from AniDay to AreTalents...
+Fetched 1/79Fetched 2/79Fetched 3/79Fetched 4/79Fetched 5/79Fetched 6/79Fetched 7/79Fetched 8/79Fetched 9/79Fetched 10/79Fetched 11/79Fetched 12/79Fetched 13/79Fetched 14/79Fetched 15/79Fetched 16/79Fetched 17/79Fetched 18/79Fetched 19/79Fetched 20/79Fetched 21/79Fetched 22/79Fetched 23/79Fetched 24/79Fetched 25/79Fetched 26/79Fetched 27/79Fetched 28/79Fetched 29/79Fetched 30/79Fetched 31/79Fetched 32/79Fetched 33/79Fetched 34/79Fetched 35/79Fetched 36/79Fetched 37/79Fetched 38/79Fetched 39/79Fetched 40/79Fetched 41/79Fetched 42/79Fetched 43/79Fetched 44/79Fetched 45/79Fetched 46/79Fetched 47/79Fetched 48/79Fetched 49/79Fetched 50/79Fetched 51/79Fetched 52/79Fetched 53/79Fetched 54/79Fetched 55/79Fetched 56/79Fetched 57/79Fetched 58/79Fetched 59/79Fetched 60/79Fetched 61/79Fetched 62/79Fetched 63/79Fetched 64/79Fetched 65/79Fetched 66/79Fetched 67/79Fetched 68/79Fetched 69/79Fetched 70/79Fetched 71/79Fetched 72/79Fetched 73/79Fetched 74/79Fetched 75/79Fetched 76/79Fetched 77/79Fetched 78/79Fetched 79/79
+
+Saved to data/jobs.json: {"listed":79,"ok":53,"restricted":26,"failed":0}
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+restricted        16489  -                 -      Chief Technology Officer
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+unclassified      16464  -                 -      4G/5G RAN Engineer
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+restricted        16120  -                 -      Solutions Architect
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16465  -                 -      RF Engineer
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+unclassified      16229  -                 -      Senior SOC - Cybersecurity (Night shift)
+already-published 15847  -                 -      Cloud Project Manager https://www.aretalents.com/viec-lam/cloud-project-manager-jf0692b9b
+already-published 15640  -                 -      AI Product Manager https://www.aretalents.com/viec-lam/ai-product-manager-j282787b5
+already-published 11183  -                 -      Middle .NET Developer https://www.aretalents.com/viec-lam/middle-net-developer-j505e427f
+
+{"already-published":37,"restricted":26,"unclassified":16}
+[2026-11-21 07:31:25] Finished daily job sync.
+[2026-11-22 10:02:57] Starting daily job sync from AniDay to AreTalents...
+[2026-11-24 10:36:43] Starting daily job sync from AniDay to AreTalents...
+Fetched 1/76Fetched 2/76Fetched 3/76Fetched 4/76Fetched 5/76Fetched 6/76Fetched 7/76Fetched 8/76Fetched 9/76Fetched 10/76Fetched 11/76Fetched 12/76Fetched 13/76Fetched 14/76Fetched 15/76Fetched 16/76Fetched 17/76Fetched 18/76Fetched 19/76Fetched 20/76Fetched 21/76Fetched 22/76Fetched 23/76Fetched 24/76Fetched 25/76Fetched 26/76Fetched 27/76Fetched 28/76Fetched 29/76Fetched 30/76Fetched 31/76Fetched 32/76Fetched 33/76Fetched 34/76Fetched 35/76Fetched 36/76Fetched 37/76Fetched 38/76Fetched 39/76Fetched 40/76Fetched 41/76Fetched 42/76Fetched 43/76Fetched 44/76Fetched 45/76Fetched 46/76Fetched 47/76Fetched 48/76Fetched 49/76Fetched 50/76Fetched 51/76Fetched 52/76Fetched 53/76Fetched 54/76Fetched 55/76Fetched 56/76Fetched 57/76Fetched 58/76Fetched 59/76Fetched 60/76Fetched 61/76Fetched 62/76Fetched 63/76Fetched 64/76Fetched 65/76Fetched 66/76Fetched 67/76Fetched 68/76Fetched 69/76Fetched 70/76Fetched 71/76Fetched 72/76Fetched 73/76Fetched 74/76Fetched 75/76Fetched 76/76
+
+Saved to data/jobs.json: {"listed":76,"ok":50,"restricted":26,"failed":0}
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+restricted        16489  -                 -      Chief Technology Officer
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+unclassified      16464  -                 -      4G/5G RAN Engineer
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+restricted        16120  -                 -      Solutions Architect
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16465  -                 -      RF Engineer
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+already-published 15847  -                 -      Cloud Project Manager https://www.aretalents.com/viec-lam/cloud-project-manager-jf0692b9b
+
+{"already-published":35,"restricted":26,"unclassified":15}
+[2026-11-24 10:37:59] Finished daily job sync.
+[2026-11-25 07:30:08] Starting daily job sync from AniDay to AreTalents...
+Fetched 1/76Fetched 2/76Fetched 3/76Fetched 4/76Fetched 5/76Fetched 6/76Fetched 7/76Fetched 8/76Fetched 9/76Fetched 10/76Fetched 11/76Fetched 12/76Fetched 13/76Fetched 14/76Fetched 15/76Fetched 16/76Fetched 17/76Fetched 18/76Fetched 19/76Fetched 20/76Fetched 21/76Fetched 22/76Fetched 23/76Fetched 24/76Fetched 25/76Fetched 26/76Fetched 27/76Fetched 28/76Fetched 29/76Fetched 30/76Fetched 31/76Fetched 32/76Fetched 33/76Fetched 34/76Fetched 35/76Fetched 36/76Fetched 37/76Fetched 38/76Fetched 39/76Fetched 40/76Fetched 41/76Fetched 42/76Fetched 43/76Fetched 44/76Fetched 45/76Fetched 46/76Fetched 47/76Fetched 48/76Fetched 49/76Fetched 50/76Fetched 51/76Fetched 52/76Fetched 53/76Fetched 54/76Fetched 55/76Fetched 56/76Fetched 57/76Fetched 58/76Fetched 59/76Fetched 60/76Fetched 61/76Fetched 62/76Fetched 63/76Fetched 64/76Fetched 65/76Fetched 66/76Fetched 67/76Fetched 68/76Fetched 69/76Fetched 70/76Fetched 71/76Fetched 72/76Fetched 73/76Fetched 74/76Fetched 75/76Fetched 76/76
+
+Saved to data/jobs.json: {"listed":76,"ok":50,"restricted":26,"failed":0}
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+restricted        16489  -                 -      Chief Technology Officer
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+unclassified      16464  -                 -      4G/5G RAN Engineer
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+restricted        16120  -                 -      Solutions Architect
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16465  -                 -      RF Engineer
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+already-published 15847  -                 -      Cloud Project Manager https://www.aretalents.com/viec-lam/cloud-project-manager-jf0692b9b
+
+{"already-published":35,"restricted":26,"unclassified":15}
+[2026-11-25 07:31:26] Finished daily job sync.
+[2026-11-27 07:30:01] Starting daily job sync from AniDay to AreTalents...
+[2026-11-27 07:30:02] Another daily_sync instance is already running. Exiting.
+Fetched 1/78Fetched 2/78Fetched 3/78Fetched 4/78Fetched 5/78Fetched 6/78Fetched 7/78Fetched 8/78Fetched 9/78Fetched 10/78Fetched 11/78Fetched 12/78Fetched 13/78Fetched 14/78Fetched 15/78Fetched 16/78Fetched 17/78Fetched 18/78Fetched 19/78Fetched 20/78Fetched 21/78Fetched 22/78Fetched 23/78Fetched 24/78Fetched 25/78Fetched 26/78Fetched 27/78Fetched 28/78Fetched 29/78Fetched 30/78Fetched 31/78Fetched 32/78Fetched 33/78Fetched 34/78Fetched 35/78Fetched 36/78Fetched 37/78Fetched 38/78Fetched 39/78Fetched 40/78Fetched 41/78Fetched 42/78Fetched 43/78Fetched 44/78Fetched 45/78Fetched 46/78Fetched 47/78Fetched 48/78Fetched 49/78Fetched 50/78Fetched 51/78Fetched 52/78Fetched 53/78Fetched 54/78Fetched 55/78Fetched 56/78Fetched 57/78Fetched 58/78Fetched 59/78Fetched 60/78Fetched 61/78Fetched 62/78Fetched 63/78Fetched 64/78Fetched 65/78Fetched 66/78Fetched 67/78Fetched 68/78Fetched 69/78Fetched 70/78Fetched 71/78Fetched 72/78Fetched 73/78Fetched 74/78Fetched 75/78Fetched 76/78Fetched 77/78Fetched 78/78
+
+Saved to data/jobs.json: {"listed":78,"ok":49,"restricted":29,"failed":0}
+restricted        16489  -                 -      Chief Technology Officer
+restricted        16523  -                 -      Technical Product Manager
+restricted        16522  -                 -      Technical Project Manager
+restricted        16512  -                 -      Technical Lead
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+restricted        16120  -                 -      Solutions Architect
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+unclassified      16464  -                 -      4G/5G RAN Engineer
+unclassified      16465  -                 -      RF Engineer
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+
+{"restricted":29,"already-published":34,"unclassified":15}
+[2026-11-27 07:31:18] Finished daily job sync.
+[2026-11-28 07:30:01] Starting daily job sync from AniDay to AreTalents...
+[2026-11-28 07:30:02] Another daily_sync instance is already running. Exiting.
+Fetched 1/81Fetched 2/81Fetched 3/81Fetched 4/81Fetched 5/81Fetched 6/81Fetched 7/81Fetched 8/81Fetched 9/81Fetched 10/81Fetched 11/81Fetched 12/81Fetched 13/81Fetched 14/81Fetched 15/81Fetched 16/81Fetched 17/81Fetched 18/81Fetched 19/81Fetched 20/81Fetched 21/81Fetched 22/81Fetched 23/81Fetched 24/81Fetched 25/81Fetched 26/81Fetched 27/81Fetched 28/81Fetched 29/81Fetched 30/81Fetched 31/81Fetched 32/81Fetched 33/81Fetched 34/81Fetched 35/81Fetched 36/81Fetched 37/81Fetched 38/81Fetched 39/81Fetched 40/81Fetched 41/81Fetched 42/81Fetched 43/81Fetched 44/81Fetched 45/81Fetched 46/81Fetched 47/81Fetched 48/81Fetched 49/81Fetched 50/81Fetched 51/81Fetched 52/81Fetched 53/81Fetched 54/81Fetched 55/81Fetched 56/81Fetched 57/81Fetched 58/81Fetched 59/81Fetched 60/81Fetched 61/81Fetched 62/81Fetched 63/81Fetched 64/81Fetched 65/81Fetched 66/81Fetched 67/81Fetched 68/81Fetched 69/81Fetched 70/81Fetched 71/81Fetched 72/81Fetched 73/81Fetched 74/81Fetched 75/81Fetched 76/81Fetched 77/81Fetched 78/81Fetched 79/81Fetched 80/81Fetched 81/81
+
+Saved to data/jobs.json: {"listed":81,"ok":49,"restricted":32,"failed":0}
+restricted        16535  -                 -      Implementation Specialist
+restricted        16534  -                 -      Technical Customer Support Specialist
+restricted        16533  -                 -      DevOps Engineer - Cloud Platform (Kubernetes)
+restricted        16489  -                 -      Chief Technology Officer
+restricted        16523  -                 -      Technical Product Manager
+restricted        16522  -                 -      Technical Project Manager
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+restricted        16512  -                 -      Technical Lead
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+restricted        16120  -                 -      Solutions Architect
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16464  -                 -      4G/5G RAN Engineer
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+unclassified      16465  -                 -      RF Engineer
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+
+{"restricted":32,"already-published":34,"unclassified":15}
+[2026-11-28 07:31:16] Finished daily job sync.
+[2026-11-29 07:30:01] Starting daily job sync from AniDay to AreTalents...
+[2026-11-29 07:30:02] Another daily_sync instance is already running. Exiting.
+Fetched 1/81Fetched 2/81Fetched 3/81Fetched 4/81Fetched 5/81Fetched 6/81Fetched 7/81Fetched 8/81Fetched 9/81Fetched 10/81Fetched 11/81Fetched 12/81Fetched 13/81Fetched 14/81Fetched 15/81Fetched 16/81Fetched 17/81Fetched 18/81Fetched 19/81Fetched 20/81Fetched 21/81Fetched 22/81Fetched 23/81Fetched 24/81Fetched 25/81Fetched 26/81Fetched 27/81Fetched 28/81Fetched 29/81Fetched 30/81Fetched 31/81Fetched 32/81Fetched 33/81Fetched 34/81Fetched 35/81Fetched 36/81Fetched 37/81Fetched 38/81Fetched 39/81Fetched 40/81Fetched 41/81Fetched 42/81Fetched 43/81Fetched 44/81Fetched 45/81Fetched 46/81Fetched 47/81Fetched 48/81Fetched 49/81Fetched 50/81Fetched 51/81Fetched 52/81Fetched 53/81Fetched 54/81Fetched 55/81Fetched 56/81Fetched 57/81Fetched 58/81Fetched 59/81Fetched 60/81Fetched 61/81Fetched 62/81Fetched 63/81Fetched 64/81Fetched 65/81Fetched 66/81Fetched 67/81Fetched 68/81Fetched 69/81Fetched 70/81Fetched 71/81Fetched 72/81Fetched 73/81Fetched 74/81Fetched 75/81Fetched 76/81Fetched 77/81Fetched 78/81Fetched 79/81Fetched 80/81Fetched 81/81
+
+Saved to data/jobs.json: {"listed":81,"ok":49,"restricted":32,"failed":0}
+restricted        16535  -                 -      Implementation Specialist
+restricted        16534  -                 -      Technical Customer Support Specialist
+restricted        16533  -                 -      DevOps Engineer - Cloud Platform (Kubernetes)
+restricted        16489  -                 -      Chief Technology Officer
+restricted        16523  -                 -      Technical Product Manager
+restricted        16522  -                 -      Technical Project Manager
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+restricted        16512  -                 -      Technical Lead
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+restricted        16120  -                 -      Solutions Architect
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16464  -                 -      4G/5G RAN Engineer
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+unclassified      16465  -                 -      RF Engineer
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+
+{"restricted":32,"already-published":34,"unclassified":15}
+[2026-11-29 07:31:25] Finished daily job sync.
+[2026-11-30 09:31:03] Starting daily job sync from AniDay to AreTalents...
+Fetched 1/81Fetched 2/81Fetched 3/81Fetched 4/81Fetched 5/81Fetched 6/81Fetched 7/81Fetched 8/81Fetched 9/81Fetched 10/81Fetched 11/81Fetched 12/81Fetched 13/81Fetched 14/81Fetched 15/81Fetched 16/81Fetched 17/81Fetched 18/81Fetched 19/81Fetched 20/81Fetched 21/81Fetched 22/81Fetched 23/81Fetched 24/81Fetched 25/81Fetched 26/81Fetched 27/81Fetched 28/81Fetched 29/81Fetched 30/81Fetched 31/81Fetched 32/81Fetched 33/81Fetched 34/81Fetched 35/81Fetched 36/81Fetched 37/81Fetched 38/81Fetched 39/81Fetched 40/81Fetched 41/81Fetched 42/81Fetched 43/81Fetched 44/81Fetched 45/81Fetched 46/81Fetched 47/81Fetched 48/81Fetched 49/81Fetched 50/81Fetched 51/81Fetched 52/81Fetched 53/81Fetched 54/81Fetched 55/81Fetched 56/81Fetched 57/81Fetched 58/81Fetched 59/81Fetched 60/81Fetched 61/81Fetched 62/81Fetched 63/81Fetched 64/81Fetched 65/81Fetched 66/81Fetched 67/81Fetched 68/81Fetched 69/81Fetched 70/81Fetched 71/81Fetched 72/81Fetched 73/81Fetched 74/81Fetched 75/81Fetched 76/81Fetched 77/81Fetched 78/81Fetched 79/81Fetched 80/81Fetched 81/81
+
+Saved to data/jobs.json: {"listed":81,"ok":49,"restricted":32,"failed":0}
+restricted        16535  -                 -      Implementation Specialist
+restricted        16534  -                 -      Technical Customer Support Specialist
+restricted        16533  -                 -      DevOps Engineer - Cloud Platform (Kubernetes)
+restricted        16489  -                 -      Chief Technology Officer
+restricted        16523  -                 -      Technical Product Manager
+restricted        16522  -                 -      Technical Project Manager
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+unclassified      16493  -                 -      Technical Support
+unclassified      15648  -                 -      OutSystems Technical Leads
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+restricted        16476  -                 -      Senior Network Engineer
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+restricted        16512  -                 -      Technical Lead
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+restricted        16120  -                 -      Solutions Architect
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16464  -                 -      4G/5G RAN Engineer
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+unclassified      16465  -                 -      RF Engineer
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+
+{"restricted":32,"already-published":34,"unclassified":15}
+[2026-11-30 09:33:40] Finished daily job sync.
+[2026-12-02 07:30:01] Starting daily job sync from AniDay to AreTalents...
+[2026-12-02 07:30:02] Another daily_sync instance is already running. Exiting.
+Fetched 1/83Fetched 2/83Fetched 3/83Fetched 4/83Fetched 5/83Fetched 6/83Fetched 7/83Fetched 8/83Fetched 9/83Fetched 10/83Fetched 11/83Fetched 12/83Fetched 13/83Fetched 14/83Fetched 15/83Fetched 16/83Fetched 17/83Fetched 18/83Fetched 19/83Fetched 20/83Fetched 21/83Fetched 22/83Fetched 23/83Fetched 24/83Fetched 25/83Fetched 26/83Fetched 27/83Fetched 28/83Fetched 29/83Fetched 30/83Fetched 31/83Fetched 32/83Fetched 33/83Fetched 34/83Fetched 35/83Fetched 36/83Fetched 37/83Fetched 38/83Fetched 39/83Fetched 40/83Fetched 41/83Fetched 42/83Fetched 43/83Fetched 44/83Fetched 45/83Fetched 46/83Fetched 47/83Fetched 48/83Fetched 49/83Fetched 50/83Fetched 51/83Fetched 52/83Fetched 53/83Fetched 54/83Fetched 55/83Fetched 56/83Fetched 57/83Fetched 58/83Fetched 59/83Fetched 60/83Fetched 61/83Fetched 62/83Fetched 63/83Fetched 64/83Fetched 65/83Fetched 66/83Fetched 67/83Fetched 68/83Fetched 69/83Fetched 70/83Fetched 71/83Fetched 72/83Fetched 73/83Fetched 74/83Fetched 75/83Fetched 76/83Fetched 77/83Fetched 78/83Fetched 79/83Fetched 80/83Fetched 81/83Fetched 82/83Fetched 83/83
+
+Saved to data/jobs.json: {"listed":83,"ok":51,"restricted":32,"failed":0}
+published         16539  DEVELOPER         Onsite AI Agents & Data Analytics Engineer https://www.aretalents.com/viec-lam/ai-agents-data-analytics-engineer-j4b63433a
+published         16538  DEVELOPER         Onsite Automation & AI Engineer https://www.aretalents.com/viec-lam/automation-ai-engineer-jae393cc7
+restricted        16489  -                 -      Chief Technology Officer
+restricted        16523  -                 -      Technical Product Manager
+restricted        16522  -                 -      Technical Project Manager
+already-published 15599  -                 -      Outsystems Lead https://www.aretalents.com/viec-lam/outsystems-lead-j923d78ee
+already-published 16318  -                 -      Senior Java Fullstack Engineer https://www.aretalents.com/viec-lam/senior-java-fullstack-engineer-jc665a65b
+already-published 16159  -                 -      Lead Java Backend Developer https://www.aretalents.com/viec-lam/lead-java-backend-developer-je8928d6f
+unclassified      16493  -                 -      Chuyên viên hỗ trợ kỹ thuật
+already-published 15648  -                 -      OutSystems Technical Leads https://www.aretalents.com/viec-lam/outsystems-technical-leads-j03f7e1b8
+already-published 14464  -                 -      Senior Fullstack Web Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-fullstack-web-developer-tieng-nhat-j3c1aefa8
+already-published 14466  -                 -      Senior Mobile Developer (Tiếng Nhật) https://www.aretalents.com/viec-lam/senior-mobile-developer-tieng-nhat-je1872026
+restricted        16339  -                 -      Applied AI Engineer
+restricted        16336  -                 -      Machine Learning Engineer
+restricted        16174  -                 -      Technical Lead (SaaS Core Platform)
+already-published 14668  -                 -      SAP BTP AI Expert https://www.aretalents.com/viec-lam/sap-btp-ai-expert-j3367923e
+already-published 14832  -                 -      Senior Business Analyst (PO) https://www.aretalents.com/viec-lam/senior-business-analyst-po-j548cd0fe
+already-published 16422  -                 -      Senior IT Engineer (Migration) https://www.aretalents.com/viec-lam/senior-it-engineer-migration-j5da01f18
+already-published 16414  -                 -      AI Engineer Lead https://www.aretalents.com/viec-lam/ai-engineer-lead-j37d0d4de
+restricted        16476  -                 -      Senior Network Engineer
+restricted        16461  -                 -      Full Cycle Account Executive (USA)
+unclassified      16457  -                 -      Middle Marine System Engineer
+unclassified      16458  -                 -      Middle Electrical Engineer
+unclassified      16456  -                 -      Middle Hull Detailed & Production Designer
+unclassified      16454  -                 -      Hull Outfitting & Accommodation Engineer Engineer
+unclassified      16455  -                 -      Hull Structural Basic Design Engineer
+restricted        16099  -                 -      Senior Automation Test Engineer
+already-published 16220  -                 -      Lead/Senior AI Engineer https://www.aretalents.com/viec-lam/lead-senior-ai-engineer-j1188b5b0
+restricted        10614  -                 -      Principal Software Engineer (Ruby on Rails, AI)
+restricted        16395  -                 -      Senior Technical Consultant
+already-published 16388  -                 -      Middle AI Engineer https://www.aretalents.com/viec-lam/middle-ai-engineer-jf4307a83
+unclassified      16374  -                 -      DWDM Engineer
+unclassified      16370  -                 -      IP Engineer
+restricted        16364  -                 -      AI Solutions Specialist
+restricted        16363  -                 -      Senior Business Analyst
+restricted        16362  -                 -      Senior AI Engineer
+restricted        16256  -                 -      Head of Advanced Models and Algorithms
+restricted        16255  -                 -      Operational Research Scientist
+restricted        16254  -                 -      Machine Learning Scientist
+restricted        16294  -                 -      Presales Engineer (Industrial Media Solutions)
+already-published 13388  -                 -      SAP SD Consultant (VN hrs) https://www.aretalents.com/viec-lam/sap-sd-consultant-vn-hrs-je4756de1
+already-published 14614  -                 -      SAP CO, PS Consultant https://www.aretalents.com/viec-lam/sap-co-ps-consultant-j015eb8d1
+already-published 13595  -                 -      SAP PPM & PS (ABAP & Fiori development) https://www.aretalents.com/viec-lam/sap-ppm-ps-abap-fiori-development-jbaedca54
+already-published 16317  -                 -      Middle OutSystems Developer https://www.aretalents.com/viec-lam/middle-outsystems-developer-j182f40dd
+already-published 9129   -                 -      Senior OutSystems Developer https://www.aretalents.com/viec-lam/senior-outsystems-developer-jdba1a05d
+already-published 16253  -                 -      AI & Automation Platform Developer (Low-Code Solutions) https://www.aretalents.com/viec-lam/ai-automation-platform-developer-low-code-solutions-j1d67c4f0
+unclassified      16020  -                 -      AI Solution Specialist
+restricted        16126  -                 -      Senior Defence Security Engineer
+unclassified      15896  -                 -      Product Specialist
+unclassified      15851  -                 -      Electrical Control Engineer (Malaysian Chinese)
+already-published 15627  -                 -      Senior AI Engineer https://www.aretalents.com/viec-lam/senior-ai-engineer-jb79a2ac3
+already-published 15392  -                 -      Senior .Net Developer https://www.aretalents.com/viec-lam/senior-net-developer-j48abd23a
+already-published 15199  -                 -      Product Owner https://www.aretalents.com/viec-lam/product-owner-j70ecf6fc
+restricted        16535  -                 -      Implementation Specialist
+restricted        16534  -                 -      Customer Support Specialist
+restricted        16533  -                 -      DevOps Engineer - Cloud Platform (Kubernetes)
+restricted        16512  -                 -      Technical Lead
+already-published 15378  -                 -      OutSystems Developer https://www.aretalents.com/viec-lam/outsystems-developer-jeaae666d
+already-published 16328  -                 -      Senior Fullstack Engineer (Python/Golang/Java) https://www.aretalents.com/viec-lam/senior-fullstack-engineer-python-golang-java-j54c8eea4
+restricted        16120  -                 -      Solutions Architect
+already-published 16466  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-je1ef6326
+already-published 16453  -                 -      Project Technical Lead https://www.aretalents.com/viec-lam/project-technical-lead-jdc6314f8
+restricted        16447  -                 -      Project Manager
+already-published 16411  -                 -      Senior Fullstack Golang Engineer https://www.aretalents.com/viec-lam/senior-fullstack-golang-engineer-j9c3c3be0
+restricted        16407  -                 -      Technical Architect (Digital Banking)
+restricted        16366  -                 -      Senior QA Engineer
+restricted        16365  -                 -      Senior Project Manager
+restricted        16361  -                 -      AI Integration Engineer (.NET)
+restricted        16292  -                 -      Associate Product Manager, Marketplace
+already-published 12180  -                 -      QA Engineer https://www.aretalents.com/viec-lam/qa-engineer-j051a52ed
+already-published 15305  -                 -      QA Automation Engineer https://www.aretalents.com/viec-lam/qa-automation-engineer-jcb60a6a9
+restricted        16121  -                 -      Principal DevOps Engineer
+restricted        16383  -                 -      Senior Smart Contract Engineer
+unclassified      16464  -                 -      4G/5G RAN Engineer
+already-published 16415  -                 -      AI Solution Architect https://www.aretalents.com/viec-lam/ai-solution-architect-jc6758437
+already-published 16326  -                 -      Senior C++ Developer (C++, Algorithms, Linux) https://www.aretalents.com/viec-lam/senior-c-developer-c-algorithms-linux-je9418e89
+already-published 16470  -                 -      DevSecOps Engineer https://www.aretalents.com/viec-lam/devsecops-engineer-j864f178c
+unclassified      16465  -                 -      RF Engineer
+already-published 16367  -                 -      Project Manager https://www.aretalents.com/viec-lam/project-manager-j30b0cb6d
+unclassified      16372  -                 -      Site Quality and Solutions Engineer
+already-published 13594  -                 -      SAP Plant Maintenance & Service Management https://www.aretalents.com/viec-lam/sap-plant-maintenance-service-management-jfa780894
+already-published 16017  -                 -      Senior Fullstack Software Engineer https://www.aretalents.com/viec-lam/senior-fullstack-software-engineer-jf8f39738
+already-published 15849  -                 -      Senior Backend Engineer (Python) https://www.aretalents.com/viec-lam/senior-backend-engineer-python-j59543f66
+
+{"published":2,"restricted":32,"already-published":35,"unclassified":14}
+[2026-12-02 07:31:25] Finished daily job sync.
