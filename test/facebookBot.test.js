@@ -26,10 +26,23 @@ const button = (name, props = {}) => node({ desc: name, clickable: true, classNa
  * A phone whose screen follows the bot's taps, enough to walk through the posting flow.
  * @param {{ screen: string, pasted?: string, photos?: number }} start
  */
-function fakePhone({ screen, pasted = POST, photos = 1 }) {
-  const state = { screen, composerText: "What's on your mind?", copied: false, taps: [], shell: [], pushed: [], posted: false };
+function fakePhone({ screen, pasted = POST, photos = 1, activeProfile = "Personal", pageMode = false }) {
+  const state = { screen, composerText: "What's on your mind?", copied: false, taps: [], shell: [], pushed: [], posted: false, activeProfile };
   const screens = {
-    feed: () => [button("What's on your mind?", { text: "What's on your mind?" })],
+    feed: () => [
+      button("What's on your mind?", { text: "What's on your mind?" }),
+      button("Home, tab 1 of 5"),
+      button("Menu, tab 5 of 5"),
+    ],
+    menu: () => [
+      node({ desc: `${state.activeProfile}, see your profile` }),
+      button("Open profile switcher, 1 notification"),
+      button("Home, tab 1 of 5"),
+    ],
+    switcher: () => [
+      node({ desc: "AreTalents", clickable: true }),
+      node({ desc: "Personal", clickable: true }),
+    ],
     login: () => [
       node({ desc: "Mobile number or email address,", className: "android.widget.EditText", clickable: true }),
       node({ desc: "Password,", className: "android.widget.EditText", clickable: true }),
@@ -44,18 +57,26 @@ function fakePhone({ screen, pasted = POST, photos = 1 }) {
       ...Array.from({ length: photos }, () => node({ desc: "Photo" })),
       button("Next"),
     ],
-    preview: () => [button("Back"), node({ desc: "Choose audience" }), button("Public", { checked: state.isPublic }), button("Post")],
+    preview: () => (pageMode
+      ? [button("Go back"), node({ desc: "Post settings" }), button("Post audience, Public"), button("SHARE")]
+      : [button("Back"), node({ desc: "Choose audience" }), button("Public", { checked: state.isPublic }), button("Post")]),
     discardDialog: () => [button("DISCARD", { desc: "", text: "DISCARD" })],
   };
   const dumpUi = async () => screens[state.screen]();
   const onTap = {
     "Log in": () => { state.screen = "saveLogin"; },
     Save: () => { state.screen = "feed"; },
+    "Menu, tab 5 of 5": () => { state.screen = "menu"; },
+    "Home, tab 1 of 5": () => { state.screen = "feed"; },
+    "Open profile switcher, 1 notification": () => { state.screen = "switcher"; },
+    AreTalents: () => { state.activeProfile = "AreTalents"; state.screen = "feed"; },
     fbbot_copy: () => { state.copied = true; },
     Next: () => { state.screen = "preview"; },
     Public: () => { state.isPublic = true; },
     Post: () => { state.posted = true; state.screen = "feed"; },
+    SHARE: () => { state.posted = true; state.screen = "feed"; },
     Back: () => { state.screen = "composer"; },
+    "Go back": () => { state.screen = "composer"; },
     Close: () => { state.screen = "discardDialog"; },
     DISCARD: () => { state.screen = "feed"; },
   };
@@ -141,4 +162,33 @@ test("asks for the credentials when signed out without them", async () => {
   const adb = fakePhone({ screen: "login" });
 
   await assert.rejects(ensureSignedIn(adb, {}), /FACEBOOK_EMAIL and FACEBOOK_PASSWORD/);
+});
+
+test("switches to the target Facebook Page when currently on a personal profile", async () => {
+  const adb = fakePhone({ screen: "feed", activeProfile: "Jewellery Foreign" });
+
+  await ensureSignedIn(adb, { page: "AreTalents" });
+
+  assert.equal(adb.state.activeProfile, "AreTalents");
+  assert.equal(adb.state.screen, "feed");
+  assert.ok(adb.state.taps.includes("AreTalents"));
+});
+
+test("stays on the Page without opening profile switcher when already switched into it", async () => {
+  const adb = fakePhone({ screen: "feed", activeProfile: "AreTalents" });
+
+  await ensureSignedIn(adb, { page: "AreTalents" });
+
+  assert.equal(adb.state.activeProfile, "AreTalents");
+  assert.equal(adb.state.taps.includes("Open profile switcher, 1 notification"), false);
+});
+
+test("posts to a Facebook Page using the Post settings SHARE screen", async () => {
+  const adb = fakePhone({ screen: "feed", pageMode: true });
+
+  const outcome = await postToFacebook(adb, { text: POST, imagePath: "C:/cards/job-1.png" });
+
+  assert.equal(outcome, "posted");
+  assert.equal(adb.state.posted, true);
+  assert.deepEqual(adb.state.taps.filter((name) => ["Next", "SHARE"].includes(name)), ["Next", "SHARE"]);
 });

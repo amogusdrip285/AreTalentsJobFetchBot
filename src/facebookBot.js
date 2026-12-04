@@ -35,12 +35,17 @@ const LABELS = {
   next: "Next",
   done: "Done",
   post: "Post",
+  share: "SHARE",
   audience: "Choose audience",
+  postSettings: "Post settings",
   public: "Public",
   back: "Back",
+  goBack: "Go back",
   newPost: "New post",
   close: "Close",
+  skip: "Skip",
   discard: "DISCARD",
+  openProfileSwitcher: "Open profile switcher",
 };
 const COPY_BUTTON_ID = "fbbot_copy";
 const COPIED = "COPIED";
@@ -183,9 +188,52 @@ async function logIn(adb, { email, password }) {
 }
 
 /**
- * Opens Facebook and logs in with the email and password if it is signed out.
+ * Switches the signed-in Facebook app into the target Page (New Pages Experience).
+ * No-ops if the app is already switched into that Page.
  * @param {ReturnType<typeof import("./adbDevice.js").createAdb>} adb
- * @param {{ email?: string, password?: string }} account
+ * @param {string} pageName
+ */
+export async function switchToPage(adb, pageName) {
+  const { node: menuTab } = await adb.waitFor(
+    (candidate) => candidate.clickable && (label(candidate) === "Menu" || label(candidate).startsWith("Menu, tab")),
+    { what: "the Facebook Menu tab" },
+  );
+  await adb.tap(menuTab);
+  const { nodes: menuNodes } = await adb.waitFor(
+    (candidate) => label(candidate).startsWith(LABELS.openProfileSwitcher) || label(candidate).endsWith(", see your profile"),
+    { what: "the Facebook Menu screen" },
+  );
+  const alreadyOnPage = menuNodes.some((candidate) => label(candidate).toLowerCase().startsWith(`${pageName.toLowerCase()}, see your profile`));
+  if (alreadyOnPage) {
+    const homeTab = menuNodes.find((candidate) => candidate.clickable && (label(candidate) === "Home" || label(candidate).startsWith("Home, tab")));
+    if (homeTab) await adb.tap(homeTab);
+    else await adb.keyevent("KEYCODE_BACK");
+    await adb.waitFor(is(LABELS.feedComposer), { what: "the Page news feed" });
+    return;
+  }
+  const switcher = menuNodes.find((candidate) => candidate.clickable && label(candidate).startsWith(LABELS.openProfileSwitcher));
+  if (!switcher) throw new Error(`Could not find "${LABELS.openProfileSwitcher}" to switch to Page ${pageName}`);
+  await adb.tap(switcher);
+  const { node: pageItem } = await adb.waitFor(
+    (candidate) => candidate.clickable && label(candidate) === pageName,
+    { what: `Page "${pageName}" in profile switcher` },
+  );
+  await adb.tap(pageItem);
+  const deadline = Date.now() + LOGIN_TIMEOUT_MS;
+  while (Date.now() < deadline) {
+    const nodes = await adb.dumpUi().catch(() => []);
+    if (nodes.some(is(LABELS.feedComposer))) return;
+    const dismiss = nodes.find((candidate) => candidate.clickable && [LABELS.skip, LABELS.close].includes(label(candidate)));
+    if (dismiss) await adb.tap(dismiss);
+    await sleep(SETTLE_MS);
+  }
+  throw new Error(`Switched to Page "${pageName}", but its news feed never appeared.`);
+}
+
+/**
+ * Opens Facebook, logs in with the email and password if signed out, and switches to `account.page` if set.
+ * @param {ReturnType<typeof import("./adbDevice.js").createAdb>} adb
+ * @param {{ email?: string, password?: string, page?: string }} account
  */
 export async function ensureSignedIn(adb, account) {
   await wakeAndUnlock(adb);
@@ -198,6 +246,7 @@ export async function ensureSignedIn(adb, account) {
     { what: "Facebook's news feed or login form", timeoutMs: LOGIN_TIMEOUT_MS },
   );
   if (label(node) === LABELS.passwordField) await logIn(adb, account);
+  if (account?.page) await switchToPage(adb, account.page);
 }
 
 /** Leaves the composer without posting or keeping a draft, so the next attempt starts clean. */
@@ -205,7 +254,8 @@ async function discardComposer(adb) {
   for (let attempt = 0; attempt < 5; attempt += 1) {
     const nodes = await adb.dumpUi().catch(() => []);
     const discard = nodes.find(isButton(LABELS.discard));
-    const back = nodes.some(is(LABELS.audience)) && nodes.find(isButton(LABELS.back));
+    const back = (nodes.some(is(LABELS.audience)) && nodes.find(isButton(LABELS.back)))
+      || (nodes.some(is(LABELS.postSettings)) && nodes.find(isButton(LABELS.goBack)));
     const close = nodes.some(is(LABELS.newPost)) && nodes.find(isButton(LABELS.close));
     const target = discard || back || close;
     if (!target) return;
@@ -241,19 +291,25 @@ async function compose(adb, { text, imageUri }) {
   await pushScript(adb, shareCommand(imageUri, text));
   const { node: field } = await adb.waitFor(isComposerField, { what: "the Facebook composer" });
   if (field.text !== LABELS.feedComposer) throw new Error("Facebook reopened an old draft");
+  // Check the attached card before pasting long text, which can push the Photo node below the viewport.
+  if (imageUri) {
+    await adb.waitFor(is(LABELS.photo), { what: "the image card in the composer", timeoutMs: 10_000 }).catch(() => {});
+    const before = await adb.dumpUi();
+    const photos = before.filter(is(LABELS.photo)).length;
+    const links = before.filter((node) => label(node).startsWith(LABELS.sharedLink)).length;
+    if (photos !== 1 || links) throw new Error(`Expected just the image card attached, found ${photos} photo(s) and ${links} link preview(s)`);
+  }
   await adb.tap(field);
   await sleep(SETTLE_MS / 2);
   await adb.keyevent(KEYCODE_PASTE);
   await sleep(SETTLE_MS);
   const after = await finishEditing(adb);
-  if (imageUri) await adb.waitFor(is(LABELS.photo), { what: "the image card in the composer", timeoutMs: 10_000 }).catch(() => {});
   const shown = after.find(isComposerField)?.text ?? "";
   if (shown !== text) throw new Error(`The composer did not get the post text. It had:\n${shown}`);
   if (imageUri) {
     const settled = await adb.dumpUi();
-    const photos = settled.filter(is(LABELS.photo)).length;
     const links = settled.filter((node) => label(node).startsWith(LABELS.sharedLink)).length;
-    if (photos !== 1 || links) throw new Error(`Expected just the image card attached, found ${photos} photo(s) and ${links} link preview(s)`);
+    if (links) throw new Error(`Expected just the image card attached, found ${links} link preview(s)`);
   }
 }
 
@@ -269,18 +325,27 @@ async function choosePublic(adb) {
   throw new Error("Could not set the audience to Public");
 }
 
-/** Next leads to the preview, where the audience is set to Public. */
+const isPublishButton = (node) => isButton(LABELS.share)(node) || isButton(LABELS.post)(node);
+
+/** Next leads to the preview/settings screen, where the audience is confirmed Public. */
 async function openPreview(adb) {
   const { node: next } = await adb.waitFor(isButton(LABELS.next), { what: "the Next button" });
   await adb.tap(next);
-  await adb.waitFor(isButton(LABELS.post), { what: "the Post button" });
+  const { node: publishBtn, nodes } = await adb.waitFor(isPublishButton, { what: "the Post/SHARE button" });
+  if (label(publishBtn) === LABELS.share) {
+    const audienceRow = nodes.find((node) => label(node).startsWith("Post audience,"));
+    if (audienceRow && !label(audienceRow).includes(LABELS.public)) {
+      throw new Error(`Page post audience is not Public (${label(audienceRow)})`);
+    }
+    return;
+  }
   await choosePublic(adb);
 }
 
 /**
  * Opens the Facebook composer with the image card, pastes the post in and checks it, then
- * taps Post with the audience set to Public. With `submit: false` it stops before Post,
- * saves a screenshot if asked, and discards the draft.
+ * taps Post (or SHARE on a Page) with the audience set to Public. With `submit: false` it stops
+ * before posting, saves a screenshot if asked, and discards the draft.
  * @param {ReturnType<typeof import("./adbDevice.js").createAdb>} adb
  * @param {{ text: string, imagePath?: string, submit?: boolean, screenshotPath?: string }} post
  * @returns {Promise<"posted" | "composed">}
@@ -298,7 +363,7 @@ export async function postToFacebook(adb, { text, imagePath, submit = true, scre
         await discardComposer(adb);
         return "composed";
       }
-      const { node: postButton } = await adb.waitFor(isButton(LABELS.post), { what: "the Post button" });
+      const { node: postButton } = await adb.waitFor(isPublishButton, { what: "the Post/SHARE button" });
       tapped = true;
       await adb.tap(postButton);
       break;
@@ -310,6 +375,9 @@ export async function postToFacebook(adb, { text, imagePath, submit = true, scre
     }
   }
   // Post was tapped: from here a failure may still mean the post went out.
-  await adb.waitUntilGone(is(LABELS.audience), { what: "the post preview", timeoutMs: POST_TIMEOUT_MS });
+  await adb.waitUntilGone(
+    (node) => is(LABELS.audience)(node) || is(LABELS.postSettings)(node) || isButton(LABELS.share)(node),
+    { what: "the post preview", timeoutMs: POST_TIMEOUT_MS },
+  );
   return "posted";
 }

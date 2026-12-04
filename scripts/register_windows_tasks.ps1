@@ -1,9 +1,10 @@
 # PowerShell script to register scheduled tasks in Windows Task Scheduler
-# for AreTalents Job Fetch Bot with native Windows RandomDelay
+# for AreTalents Job Fetch Bot (native Windows, no WSL2)
 
-$WslDistro = "Ubuntu-22.04"
-$WslUser = "daica"
-$ProjectDir = "/home/daica/projects/AreTalentsJobFetchBot"
+$ProjectDir = Split-Path -Parent $PSScriptRoot
+$PowerShellExe = "powershell.exe"
+$DailySyncScript = Join-Path $ProjectDir "scripts\daily_sync.ps1"
+$AutoPostScript = Join-Path $ProjectDir "scripts\auto_post.ps1"
 
 $Settings = New-ScheduledTaskSettingsSet `
     -StartWhenAvailable `
@@ -15,8 +16,9 @@ $Settings = New-ScheduledTaskSettingsSet `
 
 # 1. Daily Sync Task (at 07:30)
 $SyncAction = New-ScheduledTaskAction `
-    -Execute "wsl.exe" `
-    -Argument "-d $WslDistro -u $WslUser -- bash -ic `"$ProjectDir/scripts/daily_sync.sh`""
+    -Execute $PowerShellExe `
+    -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$DailySyncScript`"" `
+    -WorkingDirectory $ProjectDir
 
 $SyncTrigger = New-ScheduledTaskTrigger -Daily -At "07:30"
 
@@ -36,8 +38,9 @@ Write-Host "Registered AreTalents_DailySync successfully."
 #    Afternoon: Base 17:15 + RandomDelay 45m -> fires randomly between 17:15 and 18:00
 #    Evening:   Base 20:30 + RandomDelay 45m -> fires randomly between 20:30 and 21:15
 $PostAction = New-ScheduledTaskAction `
-    -Execute "wsl.exe" `
-    -Argument "-d $WslDistro -u $WslUser -- bash -ic `"$ProjectDir/scripts/auto_post.sh`""
+    -Execute $PowerShellExe `
+    -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$AutoPostScript`"" `
+    -WorkingDirectory $ProjectDir
 
 $Delay = New-TimeSpan -Minutes 45
 $PostTriggers = @(

@@ -19,20 +19,22 @@ const COMPOSE_DIR = `${OUT_DIR}/compose`;
 const ledgerPath = (email) => accountFile(OUT_DIR, "posted", email);
 const MINUTE_MS = 60_000;
 
-const FLAGS = ["dry-run", "compose-only", "id", "limit", "device", "min-gap", "max-gap", "no-image", "cycle-days"];
+const FLAGS = ["dry-run", "compose-only", "id", "limit", "device", "page", "min-gap", "max-gap", "no-image", "cycle-days"];
 
 const USAGE = `Usage: node src/facebookCli.js [options]
 
 Posts every job that is live on AreTalents to Facebook, one public post per job, from an
 Android phone with ADB over Wi-Fi switched on. If Facebook is signed out on the phone, the
-bot logs in with FACEBOOK_EMAIL and FACEBOOK_PASSWORD (both in .env).
+bot logs in with FACEBOOK_EMAIL and FACEBOOK_PASSWORD (both in .env). When FACEBOOK_PAGE
+(or --page) is set, the bot switches to that Facebook Page before posting.
 
   --dry-run          Write the posts and images to data/facebook/ only; no phone needed
-  --compose-only     Fill in each post up to the Post button, but don't post it. Saves a
+  --compose-only     Fill in each post up to the Post/SHARE button, but don't post it. Saves a
                      screenshot of each to data/facebook/compose/
   --id <aniday id>   Only this job (repeatable)
   --limit <n>        Post at most n jobs this run
   --device <ip:port> The phone (default: FACEBOOK_ADB_DEVICE, or scan the local network)
+  --page <name>      Facebook Page name to switch into (default: FACEBOOK_PAGE or "AreTalents")
   --min-gap <min>    Shortest pause between posts in minutes (default: 4)
   --max-gap <min>    Longest pause between posts in minutes (default: 9)
   --no-image         Post text only, without the image card
@@ -48,6 +50,7 @@ const readOptions = () => {
       id: { type: "string", multiple: true, default: [] },
       limit: { type: "string" },
       device: { type: "string" },
+      page: { type: "string" },
       "min-gap": { type: "string", default: "4" },
       "max-gap": { type: "string", default: "9" },
       "no-image": { type: "boolean", default: false },
@@ -58,6 +61,7 @@ const readOptions = () => {
   const minGap = intAtLeast(values["min-gap"], "min-gap", 1);
   const maxGap = intAtLeast(values["max-gap"], "max-gap", minGap);
   const cycleDays = values["cycle-days"] ? intAtLeast(values["cycle-days"], "cycle-days", 1) : 5;
+  const page = values.page !== undefined ? values.page.trim() : (process.env.FACEBOOK_PAGE?.trim() || "AreTalents");
   return {
     help: values.help,
     dryRun: values["dry-run"],
@@ -67,6 +71,7 @@ const readOptions = () => {
     device: values.device ?? (process.env.FACEBOOK_ADB_DEVICE?.trim() || process.env.THREADS_ADB_DEVICE?.trim() || undefined),
     email: process.env.FACEBOOK_EMAIL?.trim().toLowerCase() || process.env.FACEBOOK_ACCOUNT?.trim().toLowerCase() || "facebook",
     password: process.env.FACEBOOK_PASSWORD || undefined,
+    page: page || undefined,
     gapMs: [minGap * MINUTE_MS, maxGap * MINUTE_MS],
     withImage: !values["no-image"],
     cycleDays,
@@ -123,7 +128,7 @@ const pickDevice = async (device) => {
 };
 
 const runPosts = async (adb, posts, ledger, options) => {
-  const path = ledgerPath(options.email);
+  const path = ledgerPath(options.page || options.email);
   let current = ledger;
   for (const [index, { job, text, imagePath, url }] of posts.entries()) {
     const label = `${job.id}  ${job.title}`;
@@ -159,10 +164,10 @@ const main = async () => {
 
   const { jobs } = await readJson(JOBS_PATH, { jobs: [] });
   const published = await readJson(PUBLISHED_PATH, {});
-  // A dry run has no account, so it previews every published job.
-  const ledger = options.email ? await readJson(ledgerPath(options.email), {}) : {};
+  const targetName = options.page || options.email;
+  const ledger = targetName ? await readJson(ledgerPath(targetName), {}) : {};
   const selected = selectJobs(jobs, published, ledger, options);
-  if (!selected.length) return print(`Nothing to post: ${options.email} has already posted every published job.`);
+  if (!selected.length) return print(`Nothing to post: ${targetName} has already posted every published job.`);
 
   // Facebook shows the page name, so the card carries no @handle.
   const images = options.withImage ? await renderCards(selected.map(buildCardSpec), `${OUT_DIR}/cards`) : {};
@@ -180,8 +185,8 @@ const main = async () => {
   const adbBin = process.env.ADB_PATH || undefined;
   await connectDevice(serial, adbBin);
   const adb = createAdb({ serial, adbPath: adbBin });
-  print(`Opening Facebook on ${serial} as ${options.email}...`);
-  await ensureSignedIn(adb, { email: options.email, password: options.password });
+  print(`Opening Facebook on ${serial} as ${targetName}...`);
+  await ensureSignedIn(adb, { email: options.email, password: options.password, page: options.page });
   await runPosts(adb, posts, ledger, options);
   return print("Done.");
 };

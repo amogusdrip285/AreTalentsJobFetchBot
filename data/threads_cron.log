@@ -734,3 +734,146 @@ Opening Facebook on 192.168.1.251:5555 as facebook...
 posted     16017  Senior Fullstack Software Engineer
 Done.
 [2026-12-02 20:36:49] Finished auto_post run for Threads & Facebook.
+[2026-12-02 23:03:27] Starting post job immediately (no jitter)...
+a d b . e x e   :   *   d a e m o n   n o t   r u n n i n g ;   s t a r t i n g   n o w   a t   t c p : 5 0 3 7  
+ A t   C : \ U s e r s \ d a i c a \ p r o j e c t s \ A r e T a l e n t s J o b F e t c h B o t \ s c r i p t s \ a u t o _ p o s t . p s 1 : 6 1   c h a r : 9  
+ +                   &   $ A d b E x e   c o n n e c t   $ D e v i c e   * > >   $ L o g F i l e  
+ +                   ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  
+         +   C a t e g o r y I n f o                     :   N o t S p e c i f i e d :   ( *   d a e m o n   n o t   r u . . . n o w   a t   t c p : 5 0 3 7 : S t r i n g )   [ ] ,   R e m o t e E x c e p t i o n  
+         +   F u l l y Q u a l i f i e d E r r o r I d   :   N a t i v e C o m m a n d E r r o r  
+    
+ *   d a e m o n   s t a r t e d   s u c c e s s f u l l y  
+ c o n n e c t e d   t o   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5  
+ [2026-12-02 23:03:30] Posting next job to Threads...
+1   j o b ( s )   t o   p o s t .  
+ p o s t e d           1 6 5 3 8     A u t o m a t i o n   &   A I   E n g i n e e r  
+ D o n e .  
+ [2026-12-02 23:07:27] Posting next job to Facebook...
+1   j o b ( s )   t o   p o s t .  
+ O p e n i n g   F a c e b o o k   o n   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5   a s   f a c e b o o k . . .  
+ p o s t e d           1 5 8 4 9     S e n i o r   B a c k e n d   E n g i n e e r   ( P y t h o n )  
+ D o n e .  
+ [2026-12-02 23:08:11] Finished auto_post run for Threads & Facebook.
+[2026-12-03 08:24:42] Starting post job (sub-minute jitter 22s)...
+a d b . e x e   :   *   d a e m o n   n o t   r u n n i n g ;   s t a r t i n g   n o w   a t   t c p : 5 0 3 7  
+ A t   C : \ U s e r s \ d a i c a \ p r o j e c t s \ A r e T a l e n t s J o b F e t c h B o t \ s c r i p t s \ a u t o _ p o s t . p s 1 : 6 1   c h a r : 9  
+ +                   &   $ A d b E x e   c o n n e c t   $ D e v i c e   * > >   $ L o g F i l e  
+ +                   ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  
+         +   C a t e g o r y I n f o                     :   N o t S p e c i f i e d :   ( *   d a e m o n   n o t   r u . . . n o w   a t   t c p : 5 0 3 7 : S t r i n g )   [ ] ,   R e m o t e E x c e p t i o n  
+         +   F u l l y Q u a l i f i e d E r r o r I d   :   N a t i v e C o m m a n d E r r o r  
+    
+ *   d a e m o n   s t a r t e d   s u c c e s s f u l l y  
+ c o n n e c t e d   t o   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5  
+ [2026-12-03 08:25:07] Posting next job to Threads...
+1   j o b ( s )   t o   p o s t .  
+ p o s t e d           1 6 4 7 0     D e v S e c O p s   E n g i n e e r  
+ D o n e .  
+ [2026-12-03 08:29:08] Posting next job to Facebook...
+1   j o b ( s )   t o   p o s t .  
+ O p e n i n g   F a c e b o o k   o n   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5   a s   f a c e b o o k . . .  
+ p o s t e d           1 5 5 9 9     O u t s y s t e m s   L e a d  
+ D o n e .  
+ [2026-12-03 08:29:52] Finished auto_post run for Threads & Facebook.
+[2026-12-03 11:32:30] Starting post job (sub-minute jitter 13s)...
+a l r e a d y   c o n n e c t e d   t o   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5  
+ [2026-12-03 11:32:43] Posting next job to Threads...
+1   j o b ( s )   t o   p o s t .  
+ n o d e . e x e   :   f a i l e d           1 6 4 2 2     S e n i o r   I T   E n g i n e e r   ( M i g r a t i o n ) :   T h e   l i n e   b r e a k s   c a m e   o u t   w r o n g .   T h e   c o m p o s e r   h a d :  
+ A t   C : \ U s e r s \ d a i c a \ p r o j e c t s \ A r e T a l e n t s J o b F e t c h B o t \ s c r i p t s \ a u t o _ p o s t . p s 1 : 6 5   c h a r : 5  
+ +           &   $ N o d e E x e   " s r c \ t h r e a d s C l i . j s "   " - - l i m i t "   " 1 "   " - - d e v i c e "   $ D e v i c e   *   . . .  
+ +           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  
+         +   C a t e g o r y I n f o                     :   N o t S p e c i f i e d :   ( f a i l e d           1 6 4 2 . . . e   c o m p o s e r   h a d : : S t r i n g )   [ ] ,   R e m o t e E x c e p t i o n  
+         +   F u l l y Q u a l i f i e d E r r o r I d   :   N a t i v e C o m m a n d E r r o r  
+    
+ a"’æ Ç    %É a n g   t %¼ m   b ß Q%%n   m ß W%¢ i ?   L A R I O N    %æ a n g   c ß Q%º n   S e n i o r   I T   E n g i n e e r   ( M i g r a t i o n )     a"’ô ì   H o   C h i   M i n h   ,%V%  O n s i t e   a"’Ä »   S e n i o r    
+ ( 5 “Ç ô 1 0   n  %â m )   a"’Ä ü   L ^%‘%^%í n g   t  
+  
+ n g   1 3   ,%V%  T h ^%‘%ß W%’n g   h i ß W%ç u   s u  
+ t   ,%V%   %É %á o   t ß Q%í o   &   c h ß W%#n g  
+ c h ß W%ë   a"’Æ ‘%  L ^%‘%^%í n g :   T h ß W%Å a   t h u ß Q%¡ n ,   c ß Q%í n h   t r a n h     a"’æ ë   ß W%¿ n g   t u y ß W%â n   n g a y :   h t  
+ p s : / / w w w . a r e t a l e n t s . c o m / v i e c - l a  
+ / s e n i o r - i t - e n g i n e e r - m i g r a t i o n - j 5 d a 0 1 f 1 8  
+ # T u y e n D u n g I T .   N o t h i n g   w a s   p o s t e d .  
+ S t o p p e d .   C h e c k   t h e   T h r e a d s   p r o f i l e ,   t h e n   r u n   a g a i n   t o   c o n t i n u e .  
+ [2026-12-03 11:36:06] Posting next job to Facebook...
+1   j o b ( s )   t o   p o s t .  
+ O p e n i n g   F a c e b o o k   o n   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5   a s   f a c e b o o k . . .  
+ p o s t e d           1 5 3 9 2     S e n i o r   . N e t   D e v e l o p e r  
+ D o n e .  
+ [2026-12-03 11:36:51] Finished auto_post run for Threads & Facebook.
+[2026-12-03 17:48:47] Starting post job (sub-minute jitter 24s)...
+a l r e a d y   c o n n e c t e d   t o   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5  
+ [2026-12-03 17:49:12] Posting next job to Threads...
+1   j o b ( s )   t o   p o s t .  
+ n o d e . e x e   :   f a i l e d           1 6 4 2 2     S e n i o r   I T   E n g i n e e r   ( M i g r a t i o n ) :   T i m e d   o u t   a f t e r   2 0 s   w a i t i n g   f o r   t h e   T h r e a d s   s h a r e   s h e e t .    
+ N o t h i n g   w a s   p o s t e d .  
+ A t   C : \ U s e r s \ d a i c a \ p r o j e c t s \ A r e T a l e n t s J o b F e t c h B o t \ s c r i p t s \ a u t o _ p o s t . p s 1 : 6 5   c h a r : 5  
+ +           &   $ N o d e E x e   " s r c \ t h r e a d s C l i . j s "   " - - l i m i t "   " 1 "   " - - d e v i c e "   $ D e v i c e   *   . . .  
+ +           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  
+         +   C a t e g o r y I n f o                     :   N o t S p e c i f i e d :   ( f a i l e d           1 6 4 2 . . . i n g   w a s   p o s t e d . : S t r i n g )   [ ] ,   R e m o t e E x c e p t i o n  
+         +   F u l l y Q u a l i f i e d E r r o r I d   :   N a t i v e C o m m a n d E r r o r  
+    
+ S t o p p e d .   C h e c k   t h e   T h r e a d s   p r o f i l e ,   t h e n   r u n   a g a i n   t o   c o n t i n u e .  
+ [2026-12-03 17:50:23] Posting next job to Facebook...
+1   j o b ( s )   t o   p o s t .  
+ O p e n i n g   F a c e b o o k   o n   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5   a s   f a c e b o o k . . .  
+ p o s t e d           1 5 3 7 8     O u t S y s t e m s   D e v e l o p e r  
+ D o n e .  
+ [2026-12-03 17:51:07] Finished auto_post run for Threads & Facebook.
+[2026-12-03 20:32:03] Starting post job (sub-minute jitter 28s)...
+a l r e a d y   c o n n e c t e d   t o   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5  
+ [2026-12-03 20:32:31] Posting next job to Threads...
+1   j o b ( s )   t o   p o s t .  
+ n o d e . e x e   :   f a i l e d           1 6 4 2 2     S e n i o r   I T   E n g i n e e r   ( M i g r a t i o n ) :   T h r e a d s   i s   l o g g e d   o u t   o n   t h e   p h o n e .   P l e a s e   o p e n   T h r e a d s    
+ a n d   s i g n   i n   a s   l t t r b b t .   N o t h i n g   w a s   p o s t e d .  
+ A t   C : \ U s e r s \ d a i c a \ p r o j e c t s \ A r e T a l e n t s J o b F e t c h B o t \ s c r i p t s \ a u t o _ p o s t . p s 1 : 6 5   c h a r : 5  
+ +           &   $ N o d e E x e   " s r c \ t h r e a d s C l i . j s "   " - - l i m i t "   " 1 "   " - - d e v i c e "   $ D e v i c e   *   . . .  
+ +           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  
+         +   C a t e g o r y I n f o                     :   N o t S p e c i f i e d :   ( f a i l e d           1 6 4 2 . . . i n g   w a s   p o s t e d . : S t r i n g )   [ ] ,   R e m o t e E x c e p t i o n  
+         +   F u l l y Q u a l i f i e d E r r o r I d   :   N a t i v e C o m m a n d E r r o r  
+    
+ S t o p p e d .   C h e c k   t h e   T h r e a d s   p r o f i l e ,   t h e n   r u n   a g a i n   t o   c o n t i n u e .  
+ [2026-12-03 20:33:00] Posting next job to Facebook...
+1   j o b ( s )   t o   p o s t .  
+ O p e n i n g   F a c e b o o k   o n   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5   a s   f a c e b o o k . . .  
+ p o s t e d           1 5 3 0 5     Q A   A u t o m a t i o n   E n g i n e e r  
+ D o n e .  
+ [2026-12-03 20:33:56] Finished auto_post run for Threads & Facebook.
+[2026-12-04 08:14:06] Starting post job (sub-minute jitter 26s)...
+a l r e a d y   c o n n e c t e d   t o   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5  
+ [2026-12-04 08:14:33] Posting next job to Threads...
+1   j o b ( s )   t o   p o s t .  
+ n o d e . e x e   :   f a i l e d           1 6 4 2 2     S e n i o r   I T   E n g i n e e r   ( M i g r a t i o n ) :   T h r e a d s   i s   l o g g e d   o u t   o n   t h e   p h o n e .   P l e a s e   o p e n   T h r e a d s    
+ a n d   s i g n   i n   a s   l t t r b b t .   N o t h i n g   w a s   p o s t e d .  
+ A t   C : \ U s e r s \ d a i c a \ p r o j e c t s \ A r e T a l e n t s J o b F e t c h B o t \ s c r i p t s \ a u t o _ p o s t . p s 1 : 6 5   c h a r : 5  
+ +           &   $ N o d e E x e   " s r c \ t h r e a d s C l i . j s "   " - - l i m i t "   " 1 "   " - - d e v i c e "   $ D e v i c e   *   . . .  
+ +           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  
+         +   C a t e g o r y I n f o                     :   N o t S p e c i f i e d :   ( f a i l e d           1 6 4 2 . . . i n g   w a s   p o s t e d . : S t r i n g )   [ ] ,   R e m o t e E x c e p t i o n  
+         +   F u l l y Q u a l i f i e d E r r o r I d   :   N a t i v e C o m m a n d E r r o r  
+    
+ S t o p p e d .   C h e c k   t h e   T h r e a d s   p r o f i l e ,   t h e n   r u n   a g a i n   t o   c o n t i n u e .  
+ [2026-12-04 08:15:03] Posting next job to Facebook...
+1   j o b ( s )   t o   p o s t .  
+ O p e n i n g   F a c e b o o k   o n   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5   a s   f a c e b o o k . . .  
+ p o s t e d           1 5 1 9 9     P r o d u c t   O w n e r  
+ D o n e .  
+ [2026-12-04 08:15:48] Finished auto_post run for Threads & Facebook.
+[2026-12-04 11:38:28] Starting post job (sub-minute jitter 8s)...
+a l r e a d y   c o n n e c t e d   t o   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5  
+ [2026-12-04 11:38:37] Posting next job to Threads...
+1   j o b ( s )   t o   p o s t .  
+ n o d e . e x e   :   f a i l e d           1 6 4 2 2     S e n i o r   I T   E n g i n e e r   ( M i g r a t i o n ) :   T h r e a d s   i s   l o g g e d   o u t   o n   t h e   p h o n e .   P l e a s e   o p e n   T h r e a d s    
+ a n d   s i g n   i n   a s   l t t r b b t .   N o t h i n g   w a s   p o s t e d .  
+ A t   C : \ U s e r s \ d a i c a \ p r o j e c t s \ A r e T a l e n t s J o b F e t c h B o t \ s c r i p t s \ a u t o _ p o s t . p s 1 : 6 5   c h a r : 5  
+ +           &   $ N o d e E x e   " s r c \ t h r e a d s C l i . j s "   " - - l i m i t "   " 1 "   " - - d e v i c e "   $ D e v i c e   *   . . .  
+ +           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  
+         +   C a t e g o r y I n f o                     :   N o t S p e c i f i e d :   ( f a i l e d           1 6 4 2 . . . i n g   w a s   p o s t e d . : S t r i n g )   [ ] ,   R e m o t e E x c e p t i o n  
+         +   F u l l y Q u a l i f i e d E r r o r I d   :   N a t i v e C o m m a n d E r r o r  
+    
+ S t o p p e d .   C h e c k   t h e   T h r e a d s   p r o f i l e ,   t h e n   r u n   a g a i n   t o   c o n t i n u e .  
+ [2026-12-04 11:39:06] Posting next job to Facebook...
+1   j o b ( s )   t o   p o s t .  
+ O p e n i n g   F a c e b o o k   o n   1 9 2 . 1 6 8 . 1 . 2 5 1 : 5 5 5 5   a s   f a c e b o o k . . .  
+ p o s t e d           1 4 8 3 2     S e n i o r   B u s i n e s s   A n a l y s t   ( P O )  
+ D o n e .  
+ [2026-12-04 11:39:51] Finished auto_post run for Threads & Facebook.

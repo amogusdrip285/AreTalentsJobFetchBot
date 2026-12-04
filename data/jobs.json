@@ -1,12 +1,81 @@
 {
   "summary": {
-    "listed": 83,
-    "ok": 51,
+    "listed": 78,
+    "ok": 46,
     "restricted": 32,
     "failed": 0
   },
   "accountRef": "aniday-account-79995",
   "jobs": [
+    {
+      "id": 16466,
+      "code": "qa-automation-engineer",
+      "title": "QA Automation Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16466",
+      "locations": [
+        "Vietnam"
+      ],
+      "fetchedAt": "2026-12-04T00:30:13.357Z",
+      "status": "ok",
+      "company": {
+        "name": "Impact Technical Resources",
+        "website": "http://itrvn.com/",
+        "size": "50-150",
+        "about": "ITR specializes in developing wearable medical devices that meet the highest standards of safety, performance, and clinical relevance. With a foundation rooted in Silicon Valley innovation and a global network of engineering excellence, we support health tech, medical device companies in bringing mission-critical solutions to life. As your strategic technology partner, we don’t just build products we co-develop the future of digital health"
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Middle (3-5 YOE)",
+        "Senior (5-10 YOE)"
+      ],
+      "roles": [
+        "Tester",
+        "QA/QC"
+      ],
+      "skills": [
+        "Test Automation",
+        "API",
+        "Mobile App Testing",
+        "Playwright",
+        "QA QC",
+        "Testing",
+        "GitLab",
+        "Cypress"
+      ],
+      "industries": [
+        "Health/Medical Care",
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "Vietnam",
+      "openings": 1,
+      "salary": null,
+      "referralBonusVnd": 37000000,
+      "description": "- Build automated tests: APIs, web end-to-end, and mobile UI on iOS and Android.\n- Run tests in the build pipeline so no release ships with a failing critical test.\n- Create test data, such as fake patients, device readings and lab results.\n- Test accessibility for older users.\n- Write clear test plans, bug reports and release records.",
+      "requirements": "- From 4-7 years in QA, including 3+ years writing automated tests in code.\n- At least two of: Playwright or Cypress, Appium or Detox, Postman or REST Assured.\n- Tests running in CI/CD pipelines (GitHub Actions or GitLab CI).",
+      "niceToHave": "- Testing under an audit or quality process (ISO 13485, IEC 62304, SOC 2, HIPAA).\n- Testing AI features, such as checking chatbot answers.",
+      "benefits": "● Attractive Salary\n● 15days annual leave\n● 13th-month salary\n● Premium healthcare insurance benefits\n● Holiday bonuses such as Lunar New Year, wedding, holidays, birthday...\n● Provide lunch for the employee\n● Full of coffee, snacks, fruits, ... to help yourself during work time.\n● Many activities: Teambuilding, Company trip, football,...\n● Opportunity for personal development through professional courses\n● Annual health-check program to protect and care about your health",
+      "reportTo": "Project Lead",
+      "interviewProcess": "3 rounds and assignments (depends on interview)",
+      "jdFile": "/uploads/jd/fe0a650050324ba9a3d8ac25cc1d8aa4_20261030120942.pdf",
+      "updatedAt": "2026-12-02T08:14:00Z"
+    },
+    {
+      "id": 16407,
+      "code": "engineering-manager-digital-banking",
+      "title": "Technical Architect (Digital Banking)",
+      "url": "https://app.aniday.com/vi/jobs/16407",
+      "locations": [
+        "Ho Chi Minh"
+      ],
+      "fetchedAt": "2026-12-04T00:30:16.610Z",
+      "status": "restricted"
+    },
     {
       "id": 16539,
       "code": "ai-agent-data-analytics-engineer",
@@ -15,7 +84,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:11.630Z",
+      "fetchedAt": "2026-12-04T00:30:16.610Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -30,18 +99,18 @@
       ],
       "roles": [
         "Data Analyst",
-        "Software Development",
-        "Researcher"
+        "Researcher",
+        "Software Development"
       ],
       "skills": [
+        "APIs",
         "Cloud Platforms",
         "Data Modeling",
-        "SQL",
-        "APIs",
-        "Azure",
-        "AI/Artificial Intelligence",
+        "Python",
         "Data Analytics",
-        "Python"
+        "AI/Artificial Intelligence",
+        "Azure",
+        "SQL"
       ],
       "industries": [
         "High Technology (IT",
@@ -56,13 +125,13 @@
       "salary": null,
       "referralBonusVnd": 25000000,
       "description": "About the role\nWe are looking for a hands-on Senior Engineer, AI Agents & Data Analytics, to join the Vietnam Competency Centre and support Group HQ Risk & Assurance (R&A). The role will turn enterprise data and R&A needs into grounded AI agents, reusable skills, analytical data products and measurable decision-support solutions. This is an individual-contributor position without direct people-management responsibilities. The successful candidate will combine experimentation with disciplined engineering to move solutions from prototype to secure, supportable production use.\n\nResponsibilities\n- Design, build, test and operationalize AI agents and agentic workflows using Microsoft Copilot Studio, Azure AI Foundry, Azure OpenAI or other approved enterprise technologies.\n- Develop reusable prompts, agent skills, tools and orchestration components, including retrieval-augmented generation, knowledge grounding, tool calling, workflow routing and human review.\n- Build governed data pipelines, semantic models and analytical datasets using structured and unstructured information from enterprise systems, Microsoft 365, SharePoint, APIs and databases.\n- Deliver actionable analysis using Python, SQL, Power BI, DAX, Power Query, notebooks or comparable technologies, with attention to data quality, performance, explainability and user adoption.\n- Define and execute risk-based AI evaluation covering grounding, accuracy, bias, robustness, harmful content, data leakage, access control, adversarial scenarios and model or prompt drift, with document acceptance criteria and escalation thresholds.\n- Translate ambiguous R&A questions into clear data requirements, analytical logic, prototypes and production solutions in partnership with risk professionals, control owners, auditors and technology stakeholders.\n- Apply engineering practices for source control, documentation, testing, deployment, prompt and model versioning, security, privacy, responsible AI and application lifecycle management.\n- Ensure solutions comply with applicable Group requirements for AI governance, data protection, cybersecurity, access control and technology deployment, including required assessments, approvals and human oversight.\n- Design, schedule and maintain continuous control monitoring (CCM) routines and other automated analytics that run without manual intervention, including exception detection, alerting, logging, error handling and periodic reporting to control owners and risk professionals.\n- Monitor solution quality and usage, troubleshoot data and AI issues, and create reusable standards and technical assets for future R&A initiatives.",
-      "requirements": "- Bachelor's degree in Computer Science, Software Engineering, Data Science, Information Systems or a related discipline, or equivalent practical experience.\n- Relevant engineering experience, including ownership of working or production solutions.\n- At least 3 years hands-on experience in AI engineering, data analytics, data engineering, software engineering or a closely related field, supported by examples of delivered solutions.\n- 2 years practical experience with generative AI or agentic solutions, including prompt design, retrieval-augmented generation, knowledge grounding, tool calling, orchestration and evaluation.\n- Good understanding of data modelling, data quality, APIs, authentication, role-based access, cloud services, testing, deployment, source control and operational support.\n- Ability to communicate technical design, risks, limitations and trade-offs clearly in English to regional business and technology stakeholders.\n- Strong problem-solving, stakeholder collaboration, ownership and delivery discipline.\nCore Technical Capabilities\n- Strong practical capability in Python or SQL.\n- Experience with analytical or visualization tools such as Power BI, DAX, Power Query or notebooks.\n- Ability to design testable, traceable and maintainable AI and analytics components rather than one-off demonstrations.\n- Experience building automated, scheduled routines for continuous control monitoring, such as data refresh pipelines, rule-based control tests, anomaly detection and exception alerts, using Python, SQL, Power BI, Power Automate, Azure services or comparable tools.\n- Ability to present technical evidence through a portfolio, architecture examples or detailed project case studies.",
+      "requirements": "- Bachelor's degree in Computer Science, Software Engineering, Data Science, Information Systems or a related discipline, or equivalent practical experience.\n- Relevant engineering experience, including ownership of working or production solutions.\n- At least 3 years hands-on experience in AI engineering, data analytics, data engineering, software engineering or a closely related field, supported by examples of delivered solutions.\n- 1 year practical experience with generative AI or agentic solutions, including prompt design, retrieval-augmented generation, knowledge grounding, tool calling, orchestration and evaluation.\n- Good understanding of data modelling, data quality, APIs, authentication, role-based access, cloud services, testing, deployment, source control and operational support.\n- Ability to communicate technical design, risks, limitations and trade-offs clearly in English to regional business and technology stakeholders.\n- Strong problem-solving, stakeholder collaboration, ownership and delivery discipline.\nCore Technical Capabilities\n- Strong practical capability in Python or SQL.\n- Experience with analytical or visualization tools such as Power BI, DAX, Power Query or notebooks.\n- Ability to design testable, traceable and maintainable AI and analytics components rather than one-off demonstrations.\n- Experience building automated, scheduled routines for continuous control monitoring, such as data refresh pipelines, rule-based control tests, anomaly detection and exception alerts, using Python, SQL, Power BI, Power Automate, Azure services or comparable tools.\n- Ability to present technical evidence through a portfolio, architecture examples or detailed project case studies.",
       "niceToHave": "Preferred Experience\n- Risk data analytics, internal audit, continuous control monitoring, compliance, fraud analytics or control-testing experience.\n- Power BI semantic models, row-level security, performance optimization and enterprise dashboard delivery.\n- Experience deploying AI solutions in a controlled enterprise environment with formal security, privacy and approval requirements.\nUseful Technology Exposure\n- Microsoft Copilot Studio, Azure AI Foundry, Azure OpenAI, Dataverse and Microsoft Fabric.\n- Vector search, knowledge graphs, document intelligence and natural-language processing.\n- SAP data sources, Datasphere, Dataiku, GitHub Copilot, Azure DevOps or comparable enterprise platforms and development tools.",
       "benefits": "- Meal allowance & transportation allowance\n- Laptop\n- 100% salary from probation\n- Training from probation\n- Free learning of all courses on LinkedIn e-learning\n- Private insurance for employees from probation\n- SHUI is paid on total Gross Base salary\n- Annual performance review\n- Annual salary review\n- Lots of periodic company gatherings and events.",
       "reportTo": "R&A Team Lead",
       "interviewProcess": "1 test + 1 offline technical interview + 1 online HM interview",
       "jdFile": "/uploads/jd/2934431cce11480291a95b7bc8122045_20261201175712.pdf",
-      "updatedAt": "2026-12-01T11:08:00Z"
+      "updatedAt": "2026-12-02T08:40:00Z"
     },
     {
       "id": 16538,
@@ -72,7 +141,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:12.983Z",
+      "fetchedAt": "2026-12-04T00:30:18.040Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -124,7 +193,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:14.442Z",
+      "fetchedAt": "2026-12-04T00:30:19.323Z",
       "status": "restricted"
     },
     {
@@ -135,7 +204,7 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-02T00:30:14.442Z",
+      "fetchedAt": "2026-12-04T00:30:19.324Z",
       "status": "restricted"
     },
     {
@@ -146,7 +215,7 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-02T00:30:14.442Z",
+      "fetchedAt": "2026-12-04T00:30:19.324Z",
       "status": "restricted"
     },
     {
@@ -157,7 +226,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:14.442Z",
+      "fetchedAt": "2026-12-04T00:30:19.324Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -210,7 +279,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:15.781Z",
+      "fetchedAt": "2026-12-04T00:30:20.727Z",
       "status": "ok",
       "company": {
         "name": "Capgemini",
@@ -264,7 +333,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:17.040Z",
+      "fetchedAt": "2026-12-04T00:30:22.001Z",
       "status": "ok",
       "company": {
         "name": "Capgemini",
@@ -315,7 +384,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:18.286Z",
+      "fetchedAt": "2026-12-04T00:30:23.275Z",
       "status": "ok",
       "company": {
         "name": "Khóa Cửa Homekit",
@@ -368,7 +437,7 @@
         "Ho Chi Minh",
         "Remote"
       ],
-      "fetchedAt": "2026-12-02T00:30:19.535Z",
+      "fetchedAt": "2026-12-04T00:30:24.544Z",
       "status": "ok",
       "company": {
         "name": "Surbana Jurong",
@@ -418,7 +487,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:20.995Z",
+      "fetchedAt": "2026-12-04T00:30:25.802Z",
       "status": "ok",
       "company": {
         "name": "GMO Holdings",
@@ -472,7 +541,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:22.260Z",
+      "fetchedAt": "2026-12-04T00:30:27.058Z",
       "status": "ok",
       "company": {
         "name": "GMO Holdings",
@@ -526,7 +595,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-02T00:30:23.706Z",
+      "fetchedAt": "2026-12-04T00:30:28.334Z",
       "status": "restricted"
     },
     {
@@ -538,7 +607,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-02T00:30:23.706Z",
+      "fetchedAt": "2026-12-04T00:30:28.334Z",
       "status": "restricted"
     },
     {
@@ -550,7 +619,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-02T00:30:23.706Z",
+      "fetchedAt": "2026-12-04T00:30:28.334Z",
       "status": "restricted"
     },
     {
@@ -561,7 +630,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:23.706Z",
+      "fetchedAt": "2026-12-04T00:30:28.334Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -610,7 +679,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:24.966Z",
+      "fetchedAt": "2026-12-04T00:30:29.591Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -660,7 +729,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:26.420Z",
+      "fetchedAt": "2026-12-04T00:30:30.894Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -702,7 +771,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:27.687Z",
+      "fetchedAt": "2026-12-04T00:30:32.161Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -751,7 +820,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:28.996Z",
+      "fetchedAt": "2026-12-04T00:30:33.483Z",
       "status": "restricted"
     },
     {
@@ -762,7 +831,7 @@
       "locations": [
         "The United States"
       ],
-      "fetchedAt": "2026-12-02T00:30:28.996Z",
+      "fetchedAt": "2026-12-04T00:30:33.483Z",
       "status": "restricted"
     },
     {
@@ -773,7 +842,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:28.996Z",
+      "fetchedAt": "2026-12-04T00:30:33.483Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -825,7 +894,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:30.272Z",
+      "fetchedAt": "2026-12-04T00:30:34.773Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -877,7 +946,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:31.541Z",
+      "fetchedAt": "2026-12-04T00:30:36.042Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -928,7 +997,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-02T00:30:32.810Z",
+      "fetchedAt": "2026-12-04T00:30:37.312Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -976,7 +1045,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:34.064Z",
+      "fetchedAt": "2026-12-04T00:30:38.560Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1026,7 +1095,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:35.334Z",
+      "fetchedAt": "2026-12-04T00:30:39.822Z",
       "status": "restricted"
     },
     {
@@ -1037,7 +1106,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:35.334Z",
+      "fetchedAt": "2026-12-04T00:30:39.822Z",
       "status": "ok",
       "company": {
         "name": "Panasonic Corporation",
@@ -1087,7 +1156,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:36.648Z",
+      "fetchedAt": "2026-12-04T00:30:41.098Z",
       "status": "restricted"
     },
     {
@@ -1098,7 +1167,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:36.648Z",
+      "fetchedAt": "2026-12-04T00:30:41.098Z",
       "status": "restricted"
     },
     {
@@ -1109,7 +1178,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:36.648Z",
+      "fetchedAt": "2026-12-04T00:30:41.098Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1160,7 +1229,7 @@
         "Ho Chi Minh",
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:37.891Z",
+      "fetchedAt": "2026-12-04T00:30:42.351Z",
       "status": "ok",
       "company": {
         "name": "Huawei Vietnam",
@@ -1210,7 +1279,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:39.178Z",
+      "fetchedAt": "2026-12-04T00:30:43.608Z",
       "status": "ok",
       "company": {
         "name": "Huawei Vietnam",
@@ -1260,7 +1329,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "restricted"
     },
     {
@@ -1271,7 +1340,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "restricted"
     },
     {
@@ -1282,7 +1351,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "restricted"
     },
     {
@@ -1293,7 +1362,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "restricted"
     },
     {
@@ -1304,7 +1373,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "restricted"
     },
     {
@@ -1315,7 +1384,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "restricted"
     },
     {
@@ -1326,7 +1395,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "restricted"
     },
     {
@@ -1337,7 +1406,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:40.416Z",
+      "fetchedAt": "2026-12-04T00:30:44.865Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1386,7 +1455,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:41.712Z",
+      "fetchedAt": "2026-12-04T00:30:46.144Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1434,7 +1503,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:42.968Z",
+      "fetchedAt": "2026-12-04T00:30:47.396Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1483,7 +1552,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:44.215Z",
+      "fetchedAt": "2026-12-04T00:30:48.662Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1529,7 +1598,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:45.480Z",
+      "fetchedAt": "2026-12-04T00:30:49.928Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1579,7 +1648,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:46.874Z",
+      "fetchedAt": "2026-12-04T00:30:51.339Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1625,7 +1694,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:48.135Z",
+      "fetchedAt": "2026-12-04T00:30:52.604Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1676,7 +1745,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:49.467Z",
+      "fetchedAt": "2026-12-04T00:30:53.936Z",
       "status": "restricted"
     },
     {
@@ -1687,7 +1756,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-02T00:30:49.467Z",
+      "fetchedAt": "2026-12-04T00:30:53.936Z",
       "status": "ok",
       "company": {
         "name": "Việt Nét Distribution",
@@ -1736,7 +1805,7 @@
       "locations": [
         "Bac Ninh"
       ],
-      "fetchedAt": "2026-12-02T00:30:50.729Z",
+      "fetchedAt": "2026-12-04T00:30:55.193Z",
       "status": "ok",
       "company": {
         "name": "Colibri Technologies",
@@ -1786,7 +1855,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:51.984Z",
+      "fetchedAt": "2026-12-04T00:30:56.450Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1836,7 +1905,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:53.256Z",
+      "fetchedAt": "2026-12-04T00:30:57.712Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1887,7 +1956,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:54.572Z",
+      "fetchedAt": "2026-12-04T00:30:59.016Z",
       "status": "ok",
       "company": {
         "name": "Mindlab AI",
@@ -1929,39 +1998,6 @@
       "updatedAt": "2026-03-26T10:50:00Z"
     },
     {
-      "id": 16535,
-      "code": "implementation-specialist",
-      "title": "Implementation Specialist",
-      "url": "https://app.aniday.com/vi/jobs/16535",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-02T00:30:55.841Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16534,
-      "code": "customer-support-specialist",
-      "title": "Customer Support Specialist",
-      "url": "https://app.aniday.com/vi/jobs/16534",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-02T00:30:55.841Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16533,
-      "code": "devops-engineer-cloud-platform-kubernetes",
-      "title": "DevOps Engineer - Cloud Platform (Kubernetes)",
-      "url": "https://app.aniday.com/vi/jobs/16533",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-02T00:30:55.841Z",
-      "status": "restricted"
-    },
-    {
       "id": 16512,
       "code": "technical-lead",
       "title": "Technical Lead",
@@ -1969,7 +2005,7 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-02T00:30:55.841Z",
+      "fetchedAt": "2026-12-04T00:31:00.260Z",
       "status": "restricted"
     },
     {
@@ -1981,7 +2017,7 @@
         "Ho Chi Minh",
         "Remote"
       ],
-      "fetchedAt": "2026-12-02T00:30:55.841Z",
+      "fetchedAt": "2026-12-04T00:31:00.260Z",
       "status": "ok",
       "company": {
         "name": "Surbana Jurong",
@@ -2032,7 +2068,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:57.114Z",
+      "fetchedAt": "2026-12-04T00:31:01.550Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -2072,66 +2108,8 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:30:58.364Z",
+      "fetchedAt": "2026-12-04T00:31:02.945Z",
       "status": "restricted"
-    },
-    {
-      "id": 16466,
-      "code": "qa-automation-engineer",
-      "title": "QA Automation Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16466",
-      "locations": [
-        "Vietnam"
-      ],
-      "fetchedAt": "2026-12-02T00:30:58.364Z",
-      "status": "ok",
-      "company": {
-        "name": "Impact Technical Resources",
-        "website": "http://itrvn.com/",
-        "size": "50-150",
-        "about": "ITR specializes in developing wearable medical devices that meet the highest standards of safety, performance, and clinical relevance. With a foundation rooted in Silicon Valley innovation and a global network of engineering excellence, we support health tech, medical device companies in bringing mission-critical solutions to life. As your strategic technology partner, we don’t just build products we co-develop the future of digital health"
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)",
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Tester",
-        "QA/QC"
-      ],
-      "skills": [
-        "API",
-        "Mobile App Testing",
-        "Playwright",
-        "QA QC",
-        "Cypress",
-        "Test Automation",
-        "GitLab",
-        "Testing"
-      ],
-      "industries": [
-        "Health/Medical Care",
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Vietnam",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 37000000,
-      "description": "- Build automated tests: APIs, web end-to-end, and mobile UI on iOS and Android.\n- Run tests in the build pipeline so no release ships with a failing critical test.\n- Create test data, such as fake patients, device readings and lab results.\n- Test accessibility for older users.\n- Write clear test plans, bug reports and release records.",
-      "requirements": "- From 4-7 years in QA, including 3+ years writing automated tests in code.\n- At least two of: Playwright or Cypress, Appium or Detox, Postman or REST Assured.\n- Tests running in CI/CD pipelines (GitHub Actions or GitLab CI).",
-      "niceToHave": "- Testing under an audit or quality process (ISO 13485, IEC 62304, SOC 2, HIPAA).\n- Testing AI features, such as checking chatbot answers.",
-      "benefits": "● Attractive Salary\n● 15days annual leave\n● 13th-month salary\n● Premium healthcare insurance benefits\n● Holiday bonuses such as Lunar New Year, wedding, holidays, birthday...\n● Provide lunch for the employee\n● Full of coffee, snacks, fruits, ... to help yourself during work time.\n● Many activities: Teambuilding, Company trip, football,...\n● Opportunity for personal development through professional courses\n● Annual health-check program to protect and care about your health",
-      "reportTo": "Project Lead",
-      "interviewProcess": "3 rounds and assignments (depends on interview)",
-      "jdFile": "/uploads/jd/fe0a650050324ba9a3d8ac25cc1d8aa4_20261030120942.pdf",
-      "updatedAt": "2026-11-06T03:56:00Z"
     },
     {
       "id": 16453,
@@ -2141,7 +2119,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-02T00:30:59.621Z",
+      "fetchedAt": "2026-12-04T00:31:02.945Z",
       "status": "ok",
       "company": {
         "name": "Impact Technical Resources",
@@ -2203,7 +2181,7 @@
         "Ho Chi Minh",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-02T00:31:01.030Z",
+      "fetchedAt": "2026-12-04T00:31:04.372Z",
       "status": "restricted"
     },
     {
@@ -2214,7 +2192,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:01.030Z",
+      "fetchedAt": "2026-12-04T00:31:04.373Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2256,17 +2234,6 @@
       "updatedAt": "2026-11-17T09:26:00Z"
     },
     {
-      "id": 16407,
-      "code": "engineering-manager-digital-banking",
-      "title": "Technical Architect (Digital Banking)",
-      "url": "https://app.aniday.com/vi/jobs/16407",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-02T00:31:02.285Z",
-      "status": "restricted"
-    },
-    {
       "id": 16366,
       "code": "qa-engineer",
       "title": "Senior QA Engineer",
@@ -2274,7 +2241,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:31:02.285Z",
+      "fetchedAt": "2026-12-04T00:31:05.675Z",
       "status": "restricted"
     },
     {
@@ -2285,7 +2252,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:31:02.285Z",
+      "fetchedAt": "2026-12-04T00:31:05.675Z",
       "status": "restricted"
     },
     {
@@ -2296,7 +2263,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-02T00:31:02.285Z",
+      "fetchedAt": "2026-12-04T00:31:05.675Z",
       "status": "restricted"
     },
     {
@@ -2308,7 +2275,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-02T00:31:02.285Z",
+      "fetchedAt": "2026-12-04T00:31:05.675Z",
       "status": "restricted"
     },
     {
@@ -2319,7 +2286,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:02.285Z",
+      "fetchedAt": "2026-12-04T00:31:05.675Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2373,7 +2340,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:03.578Z",
+      "fetchedAt": "2026-12-04T00:31:06.987Z",
       "status": "ok",
       "company": {
         "name": "Capgemini",
@@ -2424,7 +2391,40 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:04.824Z",
+      "fetchedAt": "2026-12-04T00:31:08.265Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16535,
+      "code": "implementation-specialist",
+      "title": "Implementation Specialist",
+      "url": "https://app.aniday.com/vi/jobs/16535",
+      "locations": [
+        "Ho Chi Minh"
+      ],
+      "fetchedAt": "2026-12-04T00:31:08.265Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16534,
+      "code": "customer-support-specialist",
+      "title": "Customer Support Specialist",
+      "url": "https://app.aniday.com/vi/jobs/16534",
+      "locations": [
+        "Ho Chi Minh"
+      ],
+      "fetchedAt": "2026-12-04T00:31:08.265Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16533,
+      "code": "devops-engineer-cloud-platform-kubernetes",
+      "title": "DevOps Engineer - Cloud Platform (Kubernetes)",
+      "url": "https://app.aniday.com/vi/jobs/16533",
+      "locations": [
+        "Ho Chi Minh"
+      ],
+      "fetchedAt": "2026-12-04T00:31:08.265Z",
       "status": "restricted"
     },
     {
@@ -2435,61 +2435,8 @@
       "locations": [
         "Remote"
       ],
-      "fetchedAt": "2026-12-02T00:31:04.824Z",
+      "fetchedAt": "2026-12-04T00:31:08.265Z",
       "status": "restricted"
-    },
-    {
-      "id": 16464,
-      "code": "4g5g-ran-engineer",
-      "title": "4G/5G RAN Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16464",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-02T00:31:04.824Z",
-      "status": "ok",
-      "company": {
-        "name": "Huawei Vietnam",
-        "website": "https://www.huawei.com/vn/",
-        "size": null,
-        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Junior (1-3 YOE)",
-        "Middle (3-5 YOE)"
-      ],
-      "roles": [
-        "Engineering"
-      ],
-      "skills": [
-        "Programming",
-        "Powerpoint",
-        "Excel",
-        "Microsoft Office"
-      ],
-      "industries": [
-        "Telecommunications",
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Taisei Square, 289 Khuat Duy Tien Street, Cau Giay, Hanoi",
-      "openings": 3,
-      "salary": null,
-      "referralBonusVnd": 30000000,
-      "description": "Huawei is a leading global provider of information and communications technology (ICT) infrastructure and smart devices. We have 207,000+ employees and operate in over 170 countries and regions, serving more than three billion people around the world. We are committed to bringing digital to every person, home and organization for a fully connected, intelligent world.\nKEY RESPONSIBILITIES OF THIS ROLE\n- Work follow project manager and team leader arrangement\n- Involve in RAN site engineering design (HLD/LLD), integration, commissioning\n- Involve OSS server installation, integration\n- Support for new site configuration and service verification, acceptance test\n- Support new / expansion / swap project\n- Network fault rectification, software upgrade, customer support request handling",
-      "requirements": "- Education Background Requirements: Bachelor or higher.\n- Bachelor's degree in Telecommunication, Computer Engineering or related field of study\n- Good knowledge at mobile system architecture, radio interface, protocols and signaling of state-of-the-art RAN technology (NR, LTE, UMTS...)\n- At least 2 years of experience working for major 3G/4G/5G RAN vendors.\n- Network design for transmission bearer such as S1\n- eNodeB, gNodeB commissioning and integration capability\n- Able to communicate effectively in English\n- Family with Microsoft office, Excel, Power point\n- Ability to adapt quickly to changing environments and manage parallel time-critical tasks\n- Ability to multi-task in a fast-paced environment\n- Ability to Travel as needed",
-      "niceToHave": "- Knowledge of databases, programming, AI, ML is a plus",
-      "benefits": "* Working time and benefits:\n- Monday to Friday (08:30-18:00).\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities. Cultural and sports activities, taking care of employees' health and life are organized periodically...\n- Salary: negotiable.",
-      "reportTo": "Head of Department (TBC)",
-      "interviewProcess": "1-2 rounds with the department and HR (same day)",
-      "jdFile": "/uploads/jd/3e3da352f3b24459a2a0889c102e39fc_20261029162219.pdf",
-      "updatedAt": "2026-11-26T06:51:00Z"
     },
     {
       "id": 16415,
@@ -2499,7 +2446,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:06.074Z",
+      "fetchedAt": "2026-12-04T00:31:08.265Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -2549,7 +2496,7 @@
         "Ha Noi",
         "Remote"
       ],
-      "fetchedAt": "2026-12-02T00:31:07.331Z",
+      "fetchedAt": "2026-12-04T00:31:09.540Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -2589,7 +2536,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:08.582Z",
+      "fetchedAt": "2026-12-04T00:31:10.812Z",
       "status": "ok",
       "company": {
         "name": "Papaya Insurtech",
@@ -2640,163 +2587,6 @@
       "updatedAt": "2026-11-27T02:32:00Z"
     },
     {
-      "id": 16465,
-      "code": "rf-engineer",
-      "title": "RF Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16465",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-02T00:31:09.895Z",
-      "status": "ok",
-      "company": {
-        "name": "Huawei Vietnam",
-        "website": "https://www.huawei.com/vn/",
-        "size": null,
-        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)"
-      ],
-      "roles": [
-        "Engineering",
-        "Research & Development"
-      ],
-      "skills": [
-        "Excel",
-        "Powerpoint",
-        "Programming",
-        "AI/ML",
-        "Microsoft Office"
-      ],
-      "industries": [
-        "Telecommunications",
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Keangnam Hanoi Landmark 72, Pham Hung St, Hanoi",
-      "openings": 8,
-      "salary": null,
-      "referralBonusVnd": 20000000,
-      "description": "- Work follow project manager and team leader arrangement\n- Involve in radio network planning task: site survey audit, coverage planning, ...\n- Support for new site configuration and service verification\n- OSS statistic key performance indicator (KPI) monitoring and report",
-      "requirements": "- Education Background Requirements: Bachelor or higher, major: Telecommunications technology, Computer science.\n- 2 - 8 years of working experience in the similiar position.\n- Strong knowledge at mobile system architecture such as 3G/4G/5G network topology, network element\n- Has knowledge on radio interface, protocols and signaling, system parameters in at least one technology (NR, LTE, UMTS...)\n- Able to communicate effectively in English\n- Family with Microsoft office, Excel, Power point\n- Ability to adapt quickly to changing environments and manage parallel time-critical tasks\n- Ability to multi-task in a fast-paced environment\n- Ability to Travel as needed",
-      "niceToHave": "- Knowledge of databases, programming, AI, ML is a plus",
-      "benefits": "- Monday to Friday (08:30-18:00).\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities. Cultural and sports activities, taking care of employees' health and life are organized periodically...\n- Salary: negotiable.",
-      "reportTo": "Head of Department (TBC)",
-      "interviewProcess": "1-2 rounds with the department and HR (same day)",
-      "jdFile": "/uploads/jd/2633cfe830d6477e907fd21e7d1d8980_20261029162931.pdf",
-      "updatedAt": "2026-11-26T06:50:00Z"
-    },
-    {
-      "id": 16367,
-      "code": "project-manager",
-      "title": "Project Manager",
-      "url": "https://app.aniday.com/vi/jobs/16367",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-02T00:31:11.148Z",
-      "status": "ok",
-      "company": {
-        "name": "Huawei Vietnam",
-        "website": "https://www.huawei.com/vn/",
-        "size": null,
-        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Project Management"
-      ],
-      "skills": [
-        "Project Management",
-        "Telecoms Engineering",
-        "Project Manager"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English",
-        "Chinese"
-      ],
-      "address": "15th Floor, Taisei Square Hanoi, 289 Khuat Duy Tien street, Dai Mo Ward, Ha Noi,",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 40000000,
-      "description": "About Company:\nA leading global information and communications technology (ICT) solutions provider. Through our dedication to customer-centric innovation and strong partnerships over the years we have established end-to-end advantages in building and supporting telecom networks, devices and cloud computing. As an\norganization we are committed to create collaborative Value proposition fortelecom operators,  enterprises and consumers by providing competitive solutions and services. With successfully deploying our products and solutions in more than 170+ countries, we today serve more than one third of the\nworld’s population.\nWe are looking for dynamic and synergetic talent to join our team in the position Project Manager with the responsibilities and requirements as below:\n- Project integration: Plan and schedule management, make detailed project management master plan and implementation plan; task breakdown and allocation.\n- Project scope management, project quality and EHS management, align deliverable quality standard with customer and subcontractor before project start.\n- Customer relationship management and customer satisfaction management.\n- Project communication management, communicate with external (customer and subcontractor) and internal stakeholders (sales, technical, finance, HR, procurement, admin, contract team). Lead daily/weekly stand-ups and meetings in triple level)\n- Project change management, beyond contract delivery negotiate with customer find potential sale opportunity or contract change\n- Risk management, find and fix the project dependency and issues, risk identify, prevent, reduce, transfer etc.\n- Pre-sales bidding management, support sales teams for project bidding (prepare RM, master plan, implementation schedule, scope of work, service contract and acceptance standard....)\n- Subcontract management, subcontract resource training, selection, align delivery strategy, project, and time schedule, from procurement till payment management;",
-      "requirements": "- 3+ years of working experience in Project Management role in Telecommunication industries\n- Experience on project deployment for Telecom Operators in Vietnam\n- Have a good systematic thinking and view of overall situation, strong communication, comprehension and execution capability, positive and optimistic, strong compression ability and resilient.\n- Familiar with PMP knowledge and workflow, PMP certificate is preferred;\n- PC and office application skills, also office project; office viso ;\n- Telecommunications, computer, electronics is preferred, bachelor's degree and above is required.\n- Fluency English speaking, licensing, read and writing.",
-      "niceToHave": "- PMP certificate is preferred.\n- Fluency in Chinese is an advantage\n- Telecommunications, computer, electronics degree is preferred.",
-      "benefits": "- Monday to Friday (08:00-18:00).\n- Competitive Salary and Performance bonus. Full salary in 2 months of probation.\n- Short term and long-term awards\n- Huawei online and offline aboard training\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities. Cultural and sports activities, taking care of employees health and life are organized periodically...",
-      "reportTo": "Head of Department",
-      "interviewProcess": "1-2 rounds with the department and HR (same day)",
-      "jdFile": "/uploads/jd/071daeeb996d423197f580844a8186b3_20261005093715.pdf",
-      "updatedAt": "2026-11-26T06:53:00Z"
-    },
-    {
-      "id": 16372,
-      "code": "site-solution-engineer",
-      "title": "Site Quality and Solutions Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16372",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-02T00:31:12.397Z",
-      "status": "ok",
-      "company": {
-        "name": "Huawei Vietnam",
-        "website": "https://www.huawei.com/vn/",
-        "size": null,
-        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)",
-        "Junior (1-3 YOE)"
-      ],
-      "roles": [
-        "Engineering",
-        "QA/QC",
-        "Quality control"
-      ],
-      "skills": [
-        "Site Engineering",
-        "QA"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "15th Floor, Taisei Square Hanoi, 289 Khuat Duy Tien street, Dai Mo Ward, Ha Noi",
-      "openings": 3,
-      "salary": null,
-      "referralBonusVnd": 25000000,
-      "description": "Position: DQA/EHS/Site Solution Engineer\n- Main responsibilities of DQA:\n\t• As the customer quality interface, push the project team to carry out the quality planning, define the objectives, identify quality risks, clear responsibilities, implement key measurements and management mechanism of quality, drive the closure of issues or risks by daily visualized quality and evaluation of KCPs during project delivery, to assure achievement of quality objectives.\n\t• 1. Customer quality interface\n\t• 2. Quality planning\n\t• 3. Key point quality assessment\n\t• 4. Quality Visualization\n- Main responsibilities of site QC:\n\t• 1. Spot check on the delivery site quality, subcontractor qualification (check subcontractor training certificate), and EHS.\n\t• 2. Perform batch spot check, output quality spot check report, and trigger acceptance.\n\t• 3. Track issue improvement and closure.\n\t• 4. Perform process KCP self-check at the project level and output the QC checklist.\n\t• 5. Adapt the SOP in the project and promote the implementation\n- Main responsibilities of on-site solution:\n\t• 1. Work follow project manager and team leader arrangement\n\t• 2. Involve in RAN site survey, design for hardware installation (indoor & outdoor installation solution) such as BBU, RRU, antenna, power, grounding installation.\n\t• 3. Output site auxiliary material solution such as power cable, optical cable, grounding cable, grounding bar, mechanical antenna bracket",
-      "requirements": "- Bachelor’s degree in Telecommunication, Computer Engineering or related field of study\n- Good knowledge at mobile network site structure, such as indoor site, outdoor site, CRAN site.\n- Good background of site tower structure such as GMT, self-supported, rooftop towers\n- Able to use computer assisted drawing software such as AutoCAD, draw site layout, telecom equipment installation layout.\n- At least 2 years of experience working for major 3G/4G/5G RAN vendors\n- Have good background of low voltage electricity knowledge and experience and electricity safety.\n- Able to communicate effectively in English\n- Family with Microsoft office, Excel, Power point\n- Ability to adapt quickly to changing environments and manage parallel time-critical tasks\n- Ability to multi-task in a fast-paced environment\n- Ability to Travel as needed\n- Hard working & possible to work at weekend (in necessary case)",
-      "niceToHave": "- Candidates who possesses a Tower Climber working safety certificate have a great advantage",
-      "benefits": "- Monday to Friday (08:30-18:00).\n- Short term and long-term award\n- Huawei online and offline aboard training.\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities.\n- Cultural and sports activities, taking care of employees health and life are organized periodically...",
-      "reportTo": "Head of Department",
-      "interviewProcess": "1-2 rounds with the department and HR (same day)",
-      "jdFile": "/uploads/jd/66855e5dec9a40f2bbc6ea73ac7e7dd2_20261005104750.pdf",
-      "updatedAt": "2026-11-26T06:52:00Z"
-    },
-    {
       "id": 13594,
       "code": "sap-plant-maintenance-service-management",
       "title": "SAP Plant Maintenance & Service Management",
@@ -2804,7 +2594,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:13.647Z",
+      "fetchedAt": "2026-12-04T00:31:12.134Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2853,7 +2643,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-02T00:31:14.922Z",
+      "fetchedAt": "2026-12-04T00:31:13.393Z",
       "status": "ok",
       "company": {
         "name": "Papaya Insurtech",
@@ -2895,58 +2685,6 @@
       "interviewProcess": "Home test (5 days deadline) -> Technical interview",
       "jdFile": "/uploads/jd/2aa517ddaa2b4f0aa95d05bde91a17ff_20260616095330.pdf",
       "updatedAt": "2026-11-27T02:32:00Z"
-    },
-    {
-      "id": 15849,
-      "code": "senior-backend-developer-nights-shift-python",
-      "title": "Senior Backend Engineer (Python)",
-      "url": "https://app.aniday.com/vi/jobs/15849",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-02T00:31:16.211Z",
-      "status": "ok",
-      "company": {
-        "name": "ST Engineering",
-        "website": "https://www.stengg.com/",
-        "size": "10K+ ",
-        "about": "ST Engineering là một tập đoàn hàng đầu thế giới trong lĩnh vực công nghệ và kỹ thuật, nổi bật với những áp dụng tiên tiến trong hàng không vũ trụ, điện tử, hệ thống đất và hàng hải. Với sự hiện diện mạnh mẽ tại Việt Nam, ST Engineering đã không ngừng mở rộng và phát triển, mang đến cơ hội việc làm hấp dẫn cho người lao động Việt Nam.\n\nVới đội ngũ hơn 23.000 nhân viên trên toàn cầu, ST Engineering đã chứng tỏ sức mạnh của mình qua những con số ấn tượng. Doanh thu hàng năm của tập đoàn lên tới 7,7 tỷ đô la Singapore, khẳng định vị thế vững chắc trên thị trường quốc tế. Đặc biệt, ST Engineering luôn chú trọng đến phát triển bền vững và cam kết mang lại những giá trị tối ưu cho khách hàng, đối tác và nhân viên.\n\nGia nhập ST Engineering Việt Nam, bạn sẽ có cơ hội làm việc trong môi trường chuyên nghiệp, sáng tạo và đầy thử thách, nơi bạn có thể phát huy tối đa khả năng của mình. Tập đoàn luôn chú trọng công tác đào tạo và phát triển nguồn nhân lực, tạo điều kiện để bạn học hỏi và thăng tiến trong sự nghiệp. Đừng bỏ lỡ cơ hội trở thành một phần của ST Engineering – nơi bạn có thể đóng góp và phát triển tương lai công nghệ tiên tiến cùng một đội ngũ chuyên nghiệp và nhiệt huyết."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Backend",
-        "Software Development"
-      ],
-      "skills": [
-        "Python",
-        "AWS",
-        "Backend",
-        "Node.js"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Halo Signature - 257 Dien Bien Phu Street, Xuan Hoa Ward (District 3), Ho Chi Minh City, Vietnam",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 30000000,
-      "description": "- Backend Architecture & Development:\n\t• Design and implement a headless, API-first backend for Unbound Central.\n\t• Build multi-tenant services handling:\n\t• Service catalog & offer configuration\n\t• Pricing, discounting, and approval logic\n\t• Quoting and order orchestration\n\t• Subscription lifecycle engine (renewals, upsells, downgrades, cancellations)\n\t• Billing & invoicing integration\n\t• Provisioning, activation, and asset-tracking workflows\n\t• Develop secure, scalable data models supporting customer, subscription, asset, and fulfillment domains.\n- Integrations:\n\t• Integrate with:\n\t• CRM & billing platforms\n\t• SATCOM networks and modem APIs\n\t• Deployment, logistics, and asset management systems\n\t• AIOps engines for alerting and monitoring\n\t• Design robust integration patterns (webhooks, events, async workers, ETL pipelines).\n- Platform Engineering:\n\t• Implement identity, roles/permissions, and access control models.\n\t• Build event-driven workflows for notifications, subscription changes, and fulfillment updates.\n\t• Own CI/CD pipelines, IaC, environment management, and deployment automation.\n- Reliability, Security & Observability:\n\t• Build highly reliable services with 99.9%+ uptime goals.\n\t• Implement observability: logs, distributed tracing, metrics.\n\t• Apply strong security practices (encryption, secrets, tenant isolation).\n- Collaboration:\n\t• Define API contracts and service boundaries with the full-stack engineer.\n\t• Work closely with product leadership to translate the PRD into scalable backend systems.\n\t• Establish coding standards, architectural guidelines, and development best practices.",
-      "requirements": "- 7+ years backend development experience in a cloud-native environment.\n- Strong proficiency with Python (Node.js, Go, or similar are okay).\n- Deep experience with AWS/Azure/GCP services (serverless, containers, databases, queues).\n- Strong knowledge of multi-tenant system design and distributed systems.\n- Experience designing APIs that support complex UI workflows.\n- Expertise in relational or document databases (PostgreSQL, DynamoDB, MongoDB).\n- Demonstrated ability to integrate with third-party systems at scale.\n- Subscription management systems (Zuora, Stripe Billing, Chargebee)\n- CPQ engines or complex pricing systems\n- Event-driven architectures (Kafka, EventBridge, SNS/SQS, Pub/Sub)\n- Telecom / network management systems\n- Knowledge of DevSecOps best practices.\n- Experience owning mission-critical systems end-to-end.",
-      "niceToHave": "- Experience owning mission-critical systems end-to-end.",
-      "benefits": "ST Engineering is one of Asia's largest defense and engineering groups. It has also diversified over the years, and now supplies both military customers and commercial ones in over 100 countries, which cover its four core businesses -- aerospace, land systems, electronics and marine.\n\n- Meal allowance & transportation allowance\n- Private insurance for employees from probation\n- Laptop\n- 100% salary from probation\n- Training from probation\n- Free learning of all courses on LinkedIn e-learning\n- SHUI is paid on total Gross Base salary\n- Annual performance review\n- Annual salary review\n- Lots of periodic company gatherings and events.",
-      "reportTo": "Senior Management",
-      "interviewProcess": "2-3 rounds of interview",
-      "jdFile": "/uploads/jd/084c6e83bf70413483c6eb1069af516b_20260417072128.pdf",
-      "updatedAt": "2026-11-26T07:52:00Z"
     }
   ]
 }
