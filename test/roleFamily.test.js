@@ -11,12 +11,19 @@ const cases = [
   ["AI Solution Architect", "DEVELOPER"],
   ["SAP ABAP Consultant (US hrs)", "DEVELOPER"],
   ["Data Engineer", "DEVELOPER"],
+  ["IP Engineer", "DEVELOPER"],
   ["Cloud Project Manager", "IT_MIDDLE_MANAGER"],
   ["Engineering Manager - Digital Banking", "IT_MIDDLE_MANAGER"],
   ["IT Manager", "IT_MIDDLE_MANAGER"],
   ["Product Owner", "IT_MIDDLE_MANAGER"],
   ["Senior Business Analyst (PO)", "IT_MIDDLE_MANAGER"],
   ["TRƯỞNG PHÒNG CÔNG NGHỆ & QUẢN LÝ DỰ ÁN CHUYỂN ĐỔI SỐ", "IT_MIDDLE_MANAGER"],
+  ["AI Solution Specialist", "IT_MIDDLE_MANAGER"],
+  ["AI Computing Solution Sales", "IT_MIDDLE_MANAGER"],
+  ["CTO", "IT_MIDDLE_MANAGER"],
+  ["Scrum Master", "IT_MIDDLE_MANAGER"],
+  ["Delivery Manager", "IT_MIDDLE_MANAGER"],
+  ["Technical Director", "IT_MIDDLE_MANAGER"],
 ];
 
 for (const [title, expected] of cases) {
@@ -31,7 +38,6 @@ for (const title of [
   "RF Engineer",
   "4G/5G RAN Engineer",
   "DWDM Engineer",
-  "IP Engineer",
   "Site Quality and Solutions Engineer",
   "Client Success Manager",
   "Full Cycle Account Executive (USA)",

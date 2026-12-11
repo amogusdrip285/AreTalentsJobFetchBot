@@ -1,12 +1,63 @@
 {
   "summary": {
-    "listed": 78,
-    "ok": 46,
-    "restricted": 32,
+    "listed": 71,
+    "ok": 42,
+    "restricted": 29,
     "failed": 0
   },
   "accountRef": "aniday-account-79995",
   "jobs": [
+    {
+      "id": 16552,
+      "code": "ai-computing-solution-sales",
+      "title": "AI Computing Solution Sales",
+      "url": "https://app.aniday.com/vi/jobs/16552",
+      "locations": [
+        "Ha Noi"
+      ],
+      "fetchedAt": "2026-12-11T00:30:11.968Z",
+      "status": "ok",
+      "company": {
+        "name": "Huawei Vietnam",
+        "website": "https://www.huawei.com/vn/",
+        "size": null,
+        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Senior (5-10 YOE)"
+      ],
+      "roles": [
+        "Technical Sales",
+        "Product Management"
+      ],
+      "skills": [
+        "Cloud",
+        "AI/Artificial Intelligence"
+      ],
+      "industries": [
+        "Telecommunications",
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "HN: 15th Floor, Taisei Square Hanoi, 289 Khuat Duy Tien street, Dai Mo Ward, Ha Noi, Vietnam",
+      "openings": 2,
+      "salary": null,
+      "referralBonusVnd": 30000000,
+      "description": "The employee will work closely with account representatives together, to achieve market objectives.\nThe employee will mostly focus on:\n- Design IT solution offering including technical proposal and commercial quotation.\n- Hosting technical workshops as well as presenting Technical and commercial proposals.\n- Routine visit customer, collect customer requirements, and feedback to customer on time.\n- Tracking and driving the progress of internal project details.",
+      "requirements": "- More than 3 years of working experience in IT solution design, including Data Center facility/server/storage/cloud computing/etc.\n- Familiarity with server products and an understanding of AI technology.\n- Eagerness to learn and actively participate in cross-team collaborations.\n- Fluency in English is must,\n- Bachelor's degree or higher in Computer Science, or equivalent.",
+      "niceToHave": "Chinese language skills are an advantage.",
+      "benefits": "- High performance, higher rewards: competitive salary plus unlimited bonus potential. Full salary in 2 months of probation.\n- Online and onsite China - Shenzhen / Malaysia/ Thailand etc training.\n- Broad chance of career development to become Team Leaders or Manager positions\n- Participating in full insurance benefits, the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities.",
+      "reportTo": "Head of Department",
+      "interviewProcess": "1-2 rounds with the department and HR (same day)",
+      "jdFile": "/uploads/jd/6338c0d0727d467890e191e2778c37bb_20261204173210.pdf",
+      "updatedAt": "2026-12-04T10:38:00Z"
+    },
     {
       "id": 16466,
       "code": "qa-automation-engineer",
@@ -15,7 +66,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-04T00:30:13.357Z",
+      "fetchedAt": "2026-12-11T00:30:13.652Z",
       "status": "ok",
       "company": {
         "name": "Impact Technical Resources",
@@ -73,7 +124,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:16.610Z",
+      "fetchedAt": "2026-12-11T00:30:15.130Z",
       "status": "restricted"
     },
     {
@@ -84,7 +135,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:16.610Z",
+      "fetchedAt": "2026-12-11T00:30:15.131Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -141,7 +192,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:18.040Z",
+      "fetchedAt": "2026-12-11T00:30:16.694Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -193,7 +244,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-04T00:30:19.323Z",
+      "fetchedAt": "2026-12-11T00:30:18.172Z",
       "status": "restricted"
     },
     {
@@ -204,7 +255,7 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-04T00:30:19.324Z",
+      "fetchedAt": "2026-12-11T00:30:18.172Z",
       "status": "restricted"
     },
     {
@@ -215,7 +266,7 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-04T00:30:19.324Z",
+      "fetchedAt": "2026-12-11T00:30:18.172Z",
       "status": "restricted"
     },
     {
@@ -226,7 +277,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:19.324Z",
+      "fetchedAt": "2026-12-11T00:30:18.172Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -279,7 +330,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:20.727Z",
+      "fetchedAt": "2026-12-11T00:30:19.898Z",
       "status": "ok",
       "company": {
         "name": "Capgemini",
@@ -333,7 +384,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:22.001Z",
+      "fetchedAt": "2026-12-11T00:30:21.521Z",
       "status": "ok",
       "company": {
         "name": "Capgemini",
@@ -384,7 +435,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:23.275Z",
+      "fetchedAt": "2026-12-11T00:30:23.011Z",
       "status": "ok",
       "company": {
         "name": "Khóa Cửa Homekit",
@@ -429,57 +480,6 @@
       "updatedAt": "2026-12-01T04:43:00Z"
     },
     {
-      "id": 15648,
-      "code": "outsystems-developer-technical-leads",
-      "title": "OutSystems Technical Leads",
-      "url": "https://app.aniday.com/vi/jobs/15648",
-      "locations": [
-        "Ho Chi Minh",
-        "Remote"
-      ],
-      "fetchedAt": "2026-12-04T00:30:24.544Z",
-      "status": "ok",
-      "company": {
-        "name": "Surbana Jurong",
-        "website": "https://www.sjgroup.com/",
-        "size": null,
-        "about": "Surbana Jurong Group is a global urban, infrastructure and managed services consulting firm, with over 70 years of track record in successful project delivery. Headquartered in Singapore, the group has a global talent pool of 16,000 across Surbana Jurong and our member companies AETOS, Atelier Ten, B+H, KTP, Prostruct, RBG, SAA, Sino-Sun and SMEC, based in more than 120 offices in over 40 countries. They include architects, designers, planners, engineers and other specialists driven by progressive thinking and creative ideas to help shape a better future.\n\nOur technical experts deliver sustainable solutions that cover the entire project life cycle from planning and design, through to delivery and management, as well as decommissioning and closure. We provide a full suite of multidisciplinary consultancy services across a diverse range of sectors that includes aviation, healthcare, hospitality, transport, energy, water and environment.\n\nSurbana Jurong has built more than a million homes in Singapore, created master plans for more than 30 countries and developed over 100 industrial parks globally. Our tag line “Building Cities, Shaping Lives” expresses how every project or undertaking is, for the Group, an opportunity to fulfil aspirations and enrich lives. By designing and delivering quality housing, work spaces, roads, rail, hydropower, dams, underground and coastal protections and other critical infrastructure needed by our clients, we are redefining cities and transforming them into sustainable and liveable spaces where communities and businesses, present and future, can thrive."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Developer"
-      ],
-      "skills": [
-        "IT Development",
-        "Developer",
-        "OutSystems"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Remote",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 45000000,
-      "description": "- Design, develop, and deploy applications using the OutSystems platform.\n- Participate in the full software development lifecycle, from storyboard and design, develop to testing and deployment\n- Develop user interfaces, application logic, and integrations with external systems.\n- Optimize applications for performance, scalability, and security.\n- Troubleshoot, debug, and resolve application issues in a timely manner.\n- Follow best practices for coding, testing, and version control within the OutSystems environment.\n- Create and maintain technical documentation for application design, functionality, and development processes.\n- Participate in code reviews with Technical Leads to ensure quality and adherence to standards.\n- Work within an Agile development framework, contributing to sprint planning and retrospectives.",
-      "requirements": "- 5+ years of experience in IT, with hands-on development experience.\n- Experience in OutSystems development.\n- Strong understanding of application design principles and UI/UX best practices.\n- Experience with integrating third-party APIs and web services (e.g., RESTful).\n- Experience in HTML, CSS, JavaScript, and SQL queries for relational databases (e.g., SQL Server).\n- Able to speak and write well in English for easier communication with others.\n- Ability to write clean, maintainable, and well-documented code.\n- Familiarity with Agile/Scrum methodologies.\n- Have prior team lead experience",
-      "niceToHave": "- Able to work after office hours in case of emergency events",
-      "benefits": "- This position will sign with the candidate on a contractor basis\n- Fully remote work\n- 12 months salary\n- 14 annual leave days",
-      "reportTo": "PM",
-      "interviewProcess": "2 rounds (1st round - with Hiring Manager, 2nd round - technical interview & case study)",
-      "jdFile": "/uploads/jd/789d08fa8da142d19d55e8dab04bf971_20251124073023.pdf",
-      "updatedAt": "2026-11-18T04:04:00Z"
-    },
-    {
       "id": 14464,
       "code": "senior-fullstack-web-developer-tieng-nhat-n1-n4",
       "title": "Senior Fullstack Web Developer (Tiếng Nhật)",
@@ -487,7 +487,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-04T00:30:25.802Z",
+      "fetchedAt": "2026-12-11T00:30:24.475Z",
       "status": "ok",
       "company": {
         "name": "GMO Holdings",
@@ -541,7 +541,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-04T00:30:27.058Z",
+      "fetchedAt": "2026-12-11T00:30:25.907Z",
       "status": "ok",
       "company": {
         "name": "GMO Holdings",
@@ -595,7 +595,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-04T00:30:28.334Z",
+      "fetchedAt": "2026-12-11T00:30:27.352Z",
       "status": "restricted"
     },
     {
@@ -607,7 +607,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-04T00:30:28.334Z",
+      "fetchedAt": "2026-12-11T00:30:27.352Z",
       "status": "restricted"
     },
     {
@@ -619,7 +619,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-04T00:30:28.334Z",
+      "fetchedAt": "2026-12-11T00:30:27.352Z",
       "status": "restricted"
     },
     {
@@ -630,7 +630,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:28.334Z",
+      "fetchedAt": "2026-12-11T00:30:27.352Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -679,7 +679,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:29.591Z",
+      "fetchedAt": "2026-12-11T00:30:28.869Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -729,7 +729,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:30.894Z",
+      "fetchedAt": "2026-12-11T00:30:30.401Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -771,7 +771,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:32.161Z",
+      "fetchedAt": "2026-12-11T00:30:31.791Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -820,18 +820,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:33.483Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16461,
-      "code": "full-cycle-account-executive-usa",
-      "title": "Full Cycle Account Executive (USA)",
-      "url": "https://app.aniday.com/vi/jobs/16461",
-      "locations": [
-        "The United States"
-      ],
-      "fetchedAt": "2026-12-04T00:30:33.483Z",
+      "fetchedAt": "2026-12-11T00:30:33.273Z",
       "status": "restricted"
     },
     {
@@ -842,7 +831,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:33.483Z",
+      "fetchedAt": "2026-12-11T00:30:33.273Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -887,58 +876,6 @@
       "updatedAt": "2026-12-01T03:28:00Z"
     },
     {
-      "id": 16458,
-      "code": "middle-electrical-engineer",
-      "title": "Middle Electrical Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16458",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-04T00:30:34.773Z",
-      "status": "ok",
-      "company": {
-        "name": "ST Engineering",
-        "website": "https://www.stengg.com/",
-        "size": "10K+ ",
-        "about": "ST Engineering là một tập đoàn hàng đầu thế giới trong lĩnh vực công nghệ và kỹ thuật, nổi bật với những áp dụng tiên tiến trong hàng không vũ trụ, điện tử, hệ thống đất và hàng hải. Với sự hiện diện mạnh mẽ tại Việt Nam, ST Engineering đã không ngừng mở rộng và phát triển, mang đến cơ hội việc làm hấp dẫn cho người lao động Việt Nam.\n\nVới đội ngũ hơn 23.000 nhân viên trên toàn cầu, ST Engineering đã chứng tỏ sức mạnh của mình qua những con số ấn tượng. Doanh thu hàng năm của tập đoàn lên tới 7,7 tỷ đô la Singapore, khẳng định vị thế vững chắc trên thị trường quốc tế. Đặc biệt, ST Engineering luôn chú trọng đến phát triển bền vững và cam kết mang lại những giá trị tối ưu cho khách hàng, đối tác và nhân viên.\n\nGia nhập ST Engineering Việt Nam, bạn sẽ có cơ hội làm việc trong môi trường chuyên nghiệp, sáng tạo và đầy thử thách, nơi bạn có thể phát huy tối đa khả năng của mình. Tập đoàn luôn chú trọng công tác đào tạo và phát triển nguồn nhân lực, tạo điều kiện để bạn học hỏi và thăng tiến trong sự nghiệp. Đừng bỏ lỡ cơ hội trở thành một phần của ST Engineering – nơi bạn có thể đóng góp và phát triển tương lai công nghệ tiên tiến cùng một đội ngũ chuyên nghiệp và nhiệt huyết."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)"
-      ],
-      "roles": [
-        "Engineering"
-      ],
-      "skills": [
-        "Teamwork",
-        "3D Modeling",
-        "CAD",
-        "Electrical",
-        "Problem Solving",
-        "Technical Documentation"
-      ],
-      "industries": [
-        "Marine",
-        "Electrical/Electronics"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": null,
-      "openings": 3,
-      "salary": null,
-      "referralBonusVnd": 16000000,
-      "description": "Position Summary\nThe Electrical Engineer is responsible for performing detailed electrical and automation design/engineering work of ship construction and retrofitting projects. This position requires the candidates to perform and ensures electrical solutions implement can comply with contractual specifications, marine classification requirements, and international regulatory standards. The successful candidate will require to collaborate across different engineering disciplines to support the design of vessels, from the basic design information into production implementation.\nResponsibilities\n- Thực hiện mô hình hóa 3D, thiết kế công nghệ (production design) và/hoặc thiết kế chi tiết cho hệ thống điện và tự động hóa trong các dự án đóng tàu và kỹ thuật.\n- Hỗ trợ bố trí khoang/phòng (compartment arrangement) và lập quy hoạch lắp đặt cho các thiết bị và phụ kiện điện theo đúng yêu cầu thiết kế của tàu.\n- Triển khai các công tác kỹ thuật chi tiết bao gồm: định tuyến cáp (cable route), lập hồ sơ/bản vẽ công nghệ 3D/2D, sơ đồ nguyên lý điện và bản vẽ đấu nối đầu cáp (cable termination drawings).\n- Thực hiện tính toán chọn tiết diện cáp toàn diện, lập bảng thống kê cáp (cable schedules) và thiết kế phụ kiện điện kèm theo tính toán chiếu sáng.\n- Đánh giá và phát triển các giải pháp kỹ thuật tuân thủ đặc tính kỹ thuật hợp đồng (contract specifications) và quy phạm đăng kiểm hàng hải.\n- Tham gia các cuộc họp tích hợp trang thiết bị nội bộ và các buổi thẩm định thiết kế nhằm đảm bảo tính đồng bộ liên bộ môn.\n- Xuất bản vẽ công nghệ đáp ứng tiến độ sản xuất, các yêu cầu hợp đồng và tiêu chuẩn của tổ chức đăng kiểm hàng hải.\n- Hỗ trợ xử lý các vướng mắc trong thiết kế điện và triển khai các giải pháp khắc phục.\n- Hỗ trợ bám sát tiến độ dự án và duy trì các tiêu chuẩn về hồ sơ tài liệu trong suốt quá trình thiết kế.\n- Phối hợp với bộ phận sản xuất/thi công, quản lý dự án và các bộ môn kỹ thuật khác nhằm tối ưu hóa hiệu suất hệ thống điện.\n- Có thể phát sinh tăng ca (OT) trong các giai đoạn trọng điểm của dự án.",
-      "requirements": "- Tốt nghiệp Đại học chuyên ngành Kỹ thuật Điện hoặc các chuyên ngành kỹ thuật liên quan.\n- Tối thiểu 2 năm kinh nghiệm chuyên môn trong lĩnh vực thiết kế tàu hoặc kỹ thuật điện hàng hải.\n- Thành thạo phần mềm CAD và có khả năng làm việc tốt trên môi trường thiết kế dựa trên mô hình 3D.\n- Nắm vững các nguyên lý thiết kế chi tiết và thiết kế công nghệ hệ thống điện hàng hải.\n- Am hiểu quy phạm của các tổ chức đăng kiểm hàng hải và các quy định pháp lý hàng hải quốc tế.\n- Kỹ năng giao tiếp tiếng Anh kỹ thuật (cả nói và viết) tốt.\n- Sinh viên mới tốt nghiệp có thành tích học tập xuất sắc và thể hiện được năng lực phù hợp với mảng thiết kế chi tiết điện hàng hải vẫn sẽ được xem xét.\n- Ứng viên chưa có bằng Đại học vẫn có thể được đánh giá nếu sở hữu kinh nghiệm làm việc thực tế tương đương trong lĩnh vực thiết kế chi tiết điện hàng hải.\n\nTechnical Skills\n- Thiết kế CAD, mô hình hóa 3D, triển khai sơ đồ nguyên lý điện, thiết kế quản lý tuyến cáp, thực hiện các tính toán liên quan đến hệ thống điện.\nProfessional Skills:\n- Giải quyết vấn đề, cẩn trọng/chú trọng đến chi tiết, điều phối dự án, lập hồ sơ tài liệu kỹ thuật.\n- Kỹ năng giao tiếp và ứng xử (Interpersonal Skills): Làm việc nhóm, phối hợp liên bộ phận, giao tiếp rõ ràng, tương tác với các bên liên quan.\n- Tố chất cá nhân (Personal Attributes): Tinh thần tự giác/chủ động thúc đẩy bản thân, đáng tin cậy, chủ động trong công việc, khả năng thích ứng với sự thay đổi của yêu cầu dự án.",
-      "niceToHave": "- Experience with marine automation systems and power distribution design\n- Knowledge of SOLAS, and other applicable maritime standards\n- Familiarity with electrical equipment specification development\n- Experience in integrated ship design environments\n- Additional certifications in marine engineering disciplines",
-      "benefits": "Working Conditions\n- Môi trường làm việc văn phòng được trang bị đầy đủ máy trạm chuyên dụng cho CAD (CAD workstations).\n- Có thể cần đi công tác thực địa định kỳ/đột xuất đến các cơ sở nhà máy đóng tàu tại Singapore.\n- Thời gian làm việc theo giờ hành chính tiêu chuẩn, có thể làm việc tại nhà (WFH) 1 ngày/tuần sau khi chứng minh được tinh thần tự giác và năng lực hoàn thành tốt nhiệm vụ cũng như tiến độ dự án được giao.\nOther benefits\n- 14 days Annual leaves + 3 Sick leaves\n- Private Health Insurance\n- Annual Salary Review\n- Performance Bonus\n- 100% salary in probation period\n- Free LinkedIn Learning Account\n- Company Events & Team Building\n- Growth and learning opportunities\n- Social and Health insurance under Vietnamese Labor Law (Full social insurance)",
-      "reportTo": "Team Leader",
-      "interviewProcess": "2 rounds",
-      "jdFile": "/uploads/jd/573945562b544cc2a1d7d3b8ed16be20_20261029112428.pdf",
-      "updatedAt": "2026-11-17T09:15:00Z"
-    },
-    {
       "id": 16456,
       "code": "middel-hull-detailed-production-designer",
       "title": "Middle Hull Detailed & Production Designer",
@@ -946,7 +883,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:36.042Z",
+      "fetchedAt": "2026-12-11T00:30:34.951Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -997,7 +934,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-04T00:30:37.312Z",
+      "fetchedAt": "2026-12-11T00:30:36.406Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1045,7 +982,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:38.560Z",
+      "fetchedAt": "2026-12-11T00:30:37.852Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1095,7 +1032,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:39.822Z",
+      "fetchedAt": "2026-12-11T00:30:39.511Z",
       "status": "restricted"
     },
     {
@@ -1106,7 +1043,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-04T00:30:39.822Z",
+      "fetchedAt": "2026-12-11T00:30:39.511Z",
       "status": "ok",
       "company": {
         "name": "Panasonic Corporation",
@@ -1156,18 +1093,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:41.098Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16395,
-      "code": "senior-technical-consultant",
-      "title": "Senior Technical Consultant",
-      "url": "https://app.aniday.com/vi/jobs/16395",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-04T00:30:41.098Z",
+      "fetchedAt": "2026-12-11T00:30:41.027Z",
       "status": "restricted"
     },
     {
@@ -1178,7 +1104,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:41.098Z",
+      "fetchedAt": "2026-12-11T00:30:41.027Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1229,7 +1155,7 @@
         "Ho Chi Minh",
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-04T00:30:42.351Z",
+      "fetchedAt": "2026-12-11T00:30:42.474Z",
       "status": "ok",
       "company": {
         "name": "Huawei Vietnam",
@@ -1279,7 +1205,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-04T00:30:43.608Z",
+      "fetchedAt": "2026-12-11T00:30:43.775Z",
       "status": "ok",
       "company": {
         "name": "Huawei Vietnam",
@@ -1329,7 +1255,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.111Z",
       "status": "restricted"
     },
     {
@@ -1340,7 +1266,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.112Z",
       "status": "restricted"
     },
     {
@@ -1351,7 +1277,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.112Z",
       "status": "restricted"
     },
     {
@@ -1362,7 +1288,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.112Z",
       "status": "restricted"
     },
     {
@@ -1373,7 +1299,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.112Z",
       "status": "restricted"
     },
     {
@@ -1384,7 +1310,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.112Z",
       "status": "restricted"
     },
     {
@@ -1395,7 +1321,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.112Z",
       "status": "restricted"
     },
     {
@@ -1406,7 +1332,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:44.865Z",
+      "fetchedAt": "2026-12-11T00:30:45.112Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1455,7 +1381,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:46.144Z",
+      "fetchedAt": "2026-12-11T00:30:46.584Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1503,7 +1429,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:47.396Z",
+      "fetchedAt": "2026-12-11T00:30:48.763Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1552,7 +1478,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:48.662Z",
+      "fetchedAt": "2026-12-11T00:30:50.158Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1598,7 +1524,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:49.928Z",
+      "fetchedAt": "2026-12-11T00:30:51.456Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1648,7 +1574,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:51.339Z",
+      "fetchedAt": "2026-12-11T00:30:52.992Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1694,7 +1620,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:52.604Z",
+      "fetchedAt": "2026-12-11T00:30:54.575Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1738,17 +1664,6 @@
       "updatedAt": "2026-08-27T03:33:00Z"
     },
     {
-      "id": 16126,
-      "code": "senior-defence-security-engineer",
-      "title": "Senior Defence Security Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16126",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-04T00:30:53.936Z",
-      "status": "restricted"
-    },
-    {
       "id": 15896,
       "code": "product-specialist",
       "title": "Product Specialist",
@@ -1756,7 +1671,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-04T00:30:53.936Z",
+      "fetchedAt": "2026-12-11T00:30:55.950Z",
       "status": "ok",
       "company": {
         "name": "Việt Nét Distribution",
@@ -1805,7 +1720,7 @@
       "locations": [
         "Bac Ninh"
       ],
-      "fetchedAt": "2026-12-04T00:30:55.193Z",
+      "fetchedAt": "2026-12-11T00:30:57.413Z",
       "status": "ok",
       "company": {
         "name": "Colibri Technologies",
@@ -1855,7 +1770,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:56.450Z",
+      "fetchedAt": "2026-12-11T00:30:58.720Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1905,7 +1820,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:57.712Z",
+      "fetchedAt": "2026-12-11T00:31:00.339Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1956,7 +1871,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:30:59.016Z",
+      "fetchedAt": "2026-12-11T00:31:01.766Z",
       "status": "ok",
       "company": {
         "name": "Mindlab AI",
@@ -1998,6 +1913,17 @@
       "updatedAt": "2026-03-26T10:50:00Z"
     },
     {
+      "id": 16551,
+      "code": "quant-researcher",
+      "title": "Quant Researcher",
+      "url": "https://app.aniday.com/vi/jobs/16551",
+      "locations": [
+        "Remote"
+      ],
+      "fetchedAt": "2026-12-11T00:31:03.260Z",
+      "status": "restricted"
+    },
+    {
       "id": 16512,
       "code": "technical-lead",
       "title": "Technical Lead",
@@ -2005,60 +1931,8 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-04T00:31:00.260Z",
+      "fetchedAt": "2026-12-11T00:31:03.260Z",
       "status": "restricted"
-    },
-    {
-      "id": 15378,
-      "code": "outsystems-developer",
-      "title": "OutSystems Developer",
-      "url": "https://app.aniday.com/vi/jobs/15378",
-      "locations": [
-        "Ho Chi Minh",
-        "Remote"
-      ],
-      "fetchedAt": "2026-12-04T00:31:00.260Z",
-      "status": "ok",
-      "company": {
-        "name": "Surbana Jurong",
-        "website": "https://www.sjgroup.com/",
-        "size": null,
-        "about": "Surbana Jurong Group is a global urban, infrastructure and managed services consulting firm, with over 70 years of track record in successful project delivery. Headquartered in Singapore, the group has a global talent pool of 16,000 across Surbana Jurong and our member companies AETOS, Atelier Ten, B+H, KTP, Prostruct, RBG, SAA, Sino-Sun and SMEC, based in more than 120 offices in over 40 countries. They include architects, designers, planners, engineers and other specialists driven by progressive thinking and creative ideas to help shape a better future.\n\nOur technical experts deliver sustainable solutions that cover the entire project life cycle from planning and design, through to delivery and management, as well as decommissioning and closure. We provide a full suite of multidisciplinary consultancy services across a diverse range of sectors that includes aviation, healthcare, hospitality, transport, energy, water and environment.\n\nSurbana Jurong has built more than a million homes in Singapore, created master plans for more than 30 countries and developed over 100 industrial parks globally. Our tag line “Building Cities, Shaping Lives” expresses how every project or undertaking is, for the Group, an opportunity to fulfil aspirations and enrich lives. By designing and delivering quality housing, work spaces, roads, rail, hydropower, dams, underground and coastal protections and other critical infrastructure needed by our clients, we are redefining cities and transforming them into sustainable and liveable spaces where communities and businesses, present and future, can thrive."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)",
-        "Junior (1-3 YOE)"
-      ],
-      "roles": [
-        "Developer"
-      ],
-      "skills": [
-        "Agile",
-        "Developer",
-        "OutSystems"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Remote",
-      "openings": 2,
-      "salary": null,
-      "referralBonusVnd": 27000000,
-      "description": "- Design, develop, and deploy applications using the OutSystems platform.\n- Participate in the full software development lifecycle, from storyboard and design, develop to testing and deployment\n- Develop user interfaces, application logic, and integrations with external systems.\n- Optimize applications for performance, scalability, and security.\n- Troubleshoot, debug, and resolve application issues in a timely manner.\n- Follow best practices for coding, testing, and version control within the OutSystems environment.\n- Create and maintain technical documentation for application design, functionality, and development processes.\n- Participate in code reviews with Technical Leads to ensure quality and adherence to standards.\n- Work within an Agile development framework, contributing to sprint planning and retrospectives.",
-      "requirements": "- 3+ years of experience in IT, with hands-on development experience.\n- Experience in OutSystems development.\n- Strong understanding of application design principles and UI/UX best practices.\n- Experience with integrating third-party APIs and web services (e.g., RESTful).\n- Experience in HTML, CSS, JavaScript, and SQL queries for relational databases (e.g., SQL Server).\n- Able to speak and write well in English for easier communication with others.\n- Ability to write clean, maintainable, and well-documented code.\n- Familiarity with Agile/Scrum methodologies.",
-      "niceToHave": "- Able to work after office hours in case of emergency events",
-      "benefits": "- This position will sign with the candidate on a contractor basis\n- Fully remote work\n- 12 months salary\n- 14 annual leave days",
-      "reportTo": "Technical Leads",
-      "interviewProcess": "2 rounds (1st round - with Hiring Manager, 2nd round - technical interview & case study)",
-      "jdFile": "/uploads/jd/789d08fa8da142d19d55e8dab04bf971_20251124073023.pdf",
-      "updatedAt": "2026-11-18T04:05:00Z"
     },
     {
       "id": 16328,
@@ -2068,7 +1942,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:01.550Z",
+      "fetchedAt": "2026-12-11T00:31:03.260Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -2108,7 +1982,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:02.945Z",
+      "fetchedAt": "2026-12-11T00:31:04.693Z",
       "status": "restricted"
     },
     {
@@ -2119,7 +1993,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-04T00:31:02.945Z",
+      "fetchedAt": "2026-12-11T00:31:04.693Z",
       "status": "ok",
       "company": {
         "name": "Impact Technical Resources",
@@ -2181,7 +2055,7 @@
         "Ho Chi Minh",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-04T00:31:04.372Z",
+      "fetchedAt": "2026-12-11T00:31:06.504Z",
       "status": "restricted"
     },
     {
@@ -2192,7 +2066,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:04.373Z",
+      "fetchedAt": "2026-12-11T00:31:06.505Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2241,7 +2115,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:31:05.675Z",
+      "fetchedAt": "2026-12-11T00:31:08.299Z",
       "status": "restricted"
     },
     {
@@ -2252,7 +2126,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:31:05.675Z",
+      "fetchedAt": "2026-12-11T00:31:08.299Z",
       "status": "restricted"
     },
     {
@@ -2263,19 +2137,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-04T00:31:05.675Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16292,
-      "code": "copy-of-associate-product-manager-core",
-      "title": "Associate Product Manager, Marketplace",
-      "url": "https://app.aniday.com/vi/jobs/16292",
-      "locations": [
-        "Ha Noi",
-        "Da Nang"
-      ],
-      "fetchedAt": "2026-12-04T00:31:05.675Z",
+      "fetchedAt": "2026-12-11T00:31:08.299Z",
       "status": "restricted"
     },
     {
@@ -2286,7 +2148,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:05.675Z",
+      "fetchedAt": "2026-12-11T00:31:08.299Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2340,7 +2202,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:06.987Z",
+      "fetchedAt": "2026-12-11T00:31:10.001Z",
       "status": "ok",
       "company": {
         "name": "Capgemini",
@@ -2391,118 +2253,25 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:08.265Z",
+      "fetchedAt": "2026-12-11T00:31:11.312Z",
       "status": "restricted"
     },
     {
-      "id": 16535,
-      "code": "implementation-specialist",
-      "title": "Implementation Specialist",
-      "url": "https://app.aniday.com/vi/jobs/16535",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-04T00:31:08.265Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16534,
-      "code": "customer-support-specialist",
-      "title": "Customer Support Specialist",
-      "url": "https://app.aniday.com/vi/jobs/16534",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-04T00:31:08.265Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16533,
-      "code": "devops-engineer-cloud-platform-kubernetes",
-      "title": "DevOps Engineer - Cloud Platform (Kubernetes)",
-      "url": "https://app.aniday.com/vi/jobs/16533",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-04T00:31:08.265Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16383,
-      "code": "senior-smart-contract-engineer",
-      "title": "Senior Smart Contract Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16383",
-      "locations": [
-        "Remote"
-      ],
-      "fetchedAt": "2026-12-04T00:31:08.265Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16415,
-      "code": "copy-of-ai-engineer-lead",
-      "title": "AI Solution Architect",
-      "url": "https://app.aniday.com/vi/jobs/16415",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-04T00:31:08.265Z",
-      "status": "ok",
-      "company": {
-        "name": "LARION",
-        "website": "https://larion.com/",
-        "size": "51-200",
-        "about": "LARION has been providing innovative outsourcing services and business solutions to many successful clients in more than 15 countries for over 23 years now. Our wide range of services includes Big Data – Data Analytics, Securities Trading Solutions, SurroundCore Banking Solutions, E-commerce/Social Network App Development, and Web App Development. We focus on today’s trends of Big Data, Cloud Computing, Social Network, Mobility, and Internet of Things.\n\nOUR CORE VALUES\n\nCollaboration\n\nLARION knows and believes that the best talent of one person when added to another produces results far beyond what any one person might have done alone.\n\nHENCE\nWe foster collaboration and cooperation internally across units, individuals and externally with our partners, our customers and the community.\n\nSuccess\n\nCustomers: At LARION, customer success is our happiness and is the key to our success and prosperity.\nPartners: Win-win relationship is the center of all our activities with partners.\n\nEmployees: We believe that inside every employee is more potential than even the employee himself realizes. Our goal is to help employees unlock that potential to succeed.\n\nLARION: We keep in mind that with all our effort, we can reach the sustainable long-term success and greatest profitability.\n\nCommunities: At LARION, we play an active role in making communities success and prosperity.\n\nTrust\n\nWe believe that trust is a very important ingredient in the success formula. Great things really start happening when you have a trust combined with talent.\nAt LARION, trust is placed at the center of all our relationships with clients, partners, employees, and the communities we serve.\n\nQuality\n\nWe offer values to our customers by providing them with outstanding quality products to meet and exceed customers’ expectations.\nWe strive to achieve excellence in whatever we do with highest principle of “Never stop improving quality”.\n\nSatisfaction\n\nCustomers: At LARION, we believe that customers are the lifeblood of our businesses. When we can get on top of customer satisfaction, we will have the best possible chance for a lasting success.\nPartners: We commit that LARION’s partners will get the highest satisfaction when doing business with us.\n\nEmployees: We consider people are our greatest asset and the most important resource to be developed. One of the most important goals of LARION is to ensure deep satisfaction of our employees."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)",
-        "Lead"
-      ],
-      "roles": [
-        "Software Architect",
-        "Developer"
-      ],
-      "skills": [],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "QTSC1 Building, Quang Trung Software City, Trung My Tay Ward, (District 12), Ho Chi Minh City",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 70000000,
-      "description": "- Lead client discovery and solution workshops, assess AI use cases, and translate business needs into feasible technical approaches.\n- Design secure, scalable, and cost-aware architectures using LLMs, RAG, agents, data integrations, and cloud services.\n- Build or guide PoCs, review designs and code, and support critical technical decisions during delivery.\n- Support solution scoping, technical proposals, presentations, and estimation for selected client opportunities.\n- Lead AI enablement by coaching teams on AI-assisted development, coding agents, evaluation practices, and reusable engineering workflows.\n- Define reference architectures, reusable patterns, governance principles, and success measures across AI projects.",
-      "requirements": "- Bachelor's degree in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience.\n- 7+ years of experience in software engineering, solution architecture, or a related technical role, including recent hands-on Generative AI experience.\n- Have experience with client facing roles\n- Personally built and delivered at least  2 LLM, RAG, or agent-based applications from start to production.\n- Working knowledge of RAG, vector search, agentic workflows, tool calling, model selection, and AI system limitations.\n- Experience designing cloud-based architectures, APIs, integrations, data flows, and CI/CD practices.\n- Understanding of AI evaluation, observability, security, privacy, performance, and cost trade-offs.\n- Experience using AI coding tools and the ability to coach engineers in practical AI-assisted software development.\n- Client-facing experience in discovery, requirement translation, architecture presentations, and stakeholder communication.\n- Strong English communication, facilitation, presentation, and technical documentation skills.",
-      "niceToHave": "- Experience with technical presales, proposals, RFP/RFI responses, or delivery estimation.\n- Multi-agent systems, MCP, knowledge graphs, multimodal AI, or document intelligence.\n- Experience designing technical training, engineering standards, or reusable solution accelerators.\n- Spec-driven development, AI governance frameworks, or relevant cloud and AI certifications.",
-      "benefits": "1. Workplace\n- Join a vibrant, young and dynamic team working on cutting-edge projects & emerging technologies.\n- Collaborate with global experts & top tech talent to enhance your skills.\n- Thrive in a culture of openness, forward-thinking and innovation-driven team while encouraging your full potential.\n\n2. Benefits Comprise\n- Competitive salary, 13th month salary and attractive performance bonuses.\n- Flexible hybrid working model between working at office and working at home (WFH 2 days per week)\n- Premium Healthcare and Accident insurance.\n- Annual health check package.\n- Free parking and allowances: Lunch, Marriage, Newborn baby, Bereavement and others applied.\n- A spacious pantry that is fully equipped with coffee maker, fridge, microwave and more for your most comfortable lunch time.\n- A wide range of sport and social activities: Yoga, Football, Badminton, Tech clubs, etc.\n- Annual company trip and teambuilding.\n- Chance to be honored quarterly and annually with recognition awards for individuals, teams, long-term service, etc.\n- Advanced English and appropriate soft skills training to assist your career development.\n- Engaging monthly events: Happy Gathering, Mini Game, Team Birthday Celebrations, Company’s Year-end party, etc.\n- Exclusive company supporting funds to ease your personal loans of Home, Vehicle, Tuition, etc.",
-      "reportTo": "Senior Management",
-      "interviewProcess": "1st round: Internal Technical Interview with Sr. SA -> 2nd round: Interview with CEO/CDO -> 3rd round: Interview with Client",
-      "jdFile": "/uploads/jd/46c45448bbca4710928a8f6a535bd7f7_20261021143331.pdf",
-      "updatedAt": "2026-12-01T06:50:00Z"
-    },
-    {
-      "id": 16326,
-      "code": "copy-of-senior-software-engineer-c-python-aillm",
-      "title": "Senior C++ Developer (C++, Algorithms, Linux)",
-      "url": "https://app.aniday.com/vi/jobs/16326",
+      "id": 15648,
+      "code": "outsystems-developer-technical-leads",
+      "title": "OutSystems Technical Leads",
+      "url": "https://app.aniday.com/vi/jobs/15648",
       "locations": [
         "Ho Chi Minh",
-        "Ha Noi",
         "Remote"
       ],
-      "fetchedAt": "2026-12-04T00:31:09.540Z",
+      "fetchedAt": "2026-12-11T00:31:11.312Z",
       "status": "ok",
       "company": {
-        "name": "LARION",
-        "website": "https://larion.com/",
-        "size": "51-200",
-        "about": "LARION has been providing innovative outsourcing services and business solutions to many successful clients in more than 15 countries for over 23 years now. Our wide range of services includes Big Data – Data Analytics, Securities Trading Solutions, SurroundCore Banking Solutions, E-commerce/Social Network App Development, and Web App Development. We focus on today’s trends of Big Data, Cloud Computing, Social Network, Mobility, and Internet of Things.\n\nOUR CORE VALUES\n\nCollaboration\n\nLARION knows and believes that the best talent of one person when added to another produces results far beyond what any one person might have done alone.\n\nHENCE\nWe foster collaboration and cooperation internally across units, individuals and externally with our partners, our customers and the community.\n\nSuccess\n\nCustomers: At LARION, customer success is our happiness and is the key to our success and prosperity.\nPartners: Win-win relationship is the center of all our activities with partners.\n\nEmployees: We believe that inside every employee is more potential than even the employee himself realizes. Our goal is to help employees unlock that potential to succeed.\n\nLARION: We keep in mind that with all our effort, we can reach the sustainable long-term success and greatest profitability.\n\nCommunities: At LARION, we play an active role in making communities success and prosperity.\n\nTrust\n\nWe believe that trust is a very important ingredient in the success formula. Great things really start happening when you have a trust combined with talent.\nAt LARION, trust is placed at the center of all our relationships with clients, partners, employees, and the communities we serve.\n\nQuality\n\nWe offer values to our customers by providing them with outstanding quality products to meet and exceed customers’ expectations.\nWe strive to achieve excellence in whatever we do with highest principle of “Never stop improving quality”.\n\nSatisfaction\n\nCustomers: At LARION, we believe that customers are the lifeblood of our businesses. When we can get on top of customer satisfaction, we will have the best possible chance for a lasting success.\nPartners: We commit that LARION’s partners will get the highest satisfaction when doing business with us.\n\nEmployees: We consider people are our greatest asset and the most important resource to be developed. One of the most important goals of LARION is to ensure deep satisfaction of our employees."
+        "name": "Surbana Jurong",
+        "website": "https://www.sjgroup.com/",
+        "size": null,
+        "about": "Surbana Jurong Group is a global urban, infrastructure and managed services consulting firm, with over 70 years of track record in successful project delivery. Headquartered in Singapore, the group has a global talent pool of 16,000 across Surbana Jurong and our member companies AETOS, Atelier Ten, B+H, KTP, Prostruct, RBG, SAA, Sino-Sun and SMEC, based in more than 120 offices in over 40 countries. They include architects, designers, planners, engineers and other specialists driven by progressive thinking and creative ideas to help shape a better future.\n\nOur technical experts deliver sustainable solutions that cover the entire project life cycle from planning and design, through to delivery and management, as well as decommissioning and closure. We provide a full suite of multidisciplinary consultancy services across a diverse range of sectors that includes aviation, healthcare, hospitality, transport, energy, water and environment.\n\nSurbana Jurong has built more than a million homes in Singapore, created master plans for more than 30 countries and developed over 100 industrial parks globally. Our tag line “Building Cities, Shaping Lives” expresses how every project or undertaking is, for the Group, an opportunity to fulfil aspirations and enrich lives. By designing and delivering quality housing, work spaces, roads, rail, hydropower, dams, underground and coastal protections and other critical infrastructure needed by our clients, we are redefining cities and transforming them into sustainable and liveable spaces where communities and businesses, present and future, can thrive."
       },
       "jobType": "IT",
       "employmentType": "Full Time",
@@ -2512,60 +2281,12 @@
       "roles": [
         "Developer"
       ],
-      "skills": [],
-      "industries": [],
-      "languages": [],
-      "address": "QTSC1 Building, Quang Trung Software City, Trung My Tay Ward, (District 12), Ho Chi Minh City",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 40000000,
-      "description": "We are looking for a dedicated and proficient Senior C++ Developer. You will be one of the key contributors in our organization and develop high quality system solution following well-known workflows and best practices. Being our developer, you will focus to:\n\n- Contribute to the development and enhancement of the platform to meet high performance and scalability requirements\n- Participate in the multi-year initiative to upgrade and expand the platform’s capabilities for future growth\n- Assist users in resolving technical challenges encountered while using the backtesting / simulation software\n- Diagnose and troubleshoot issues related to the performance and throughput of the platform\n- Provide technical support and guidance to ensure optimal use of the platform by thousands of users\n- Communicate effectively with stakeholders to understand their needs and provide appropriate technical solutions\n- Document and share knowledge on best practices and solutions for common technical issues encountered by users\n- Work closely with quantitative researchers and other technical teams to ensure seamless integration and operation of the platform\n- Continuously monitor and analyze platform performance to identify areas for improvement and optimization",
-      "requirements": "- 5+ years of production-quality C++ development (C++11 above), at least 3 years of experience on Linux\n- Strong knowledge of Linux system programming, memory management, and multithreading\n- Comfortable working with legacy code (review, debug, maintain)\n- Deep understanding of data structures, algorithms, high-performance application design, and concurrency patterns\n- Self-motivated, proactive, and able to work independently\n- Fluent in English for daily technical communication and documentation",
-      "niceToHave": "- Experience with Python for scripting, prototyping, or tool support\n- Knowledge of distributed systems or large-scale system architecture\n- Experience with graph data processing or streaming/dataflow systems\n- Familiarity with quantitative finance platforms, back-testing, or simulation frameworks",
-      "benefits": "1. Workplace\n- Join a vibrant, young and dynamic team working on cutting-edge projects & emerging technologies.\n- Collaborate with global experts & top tech talent to enhance your skills.\n- Thrive in a culture of openness, forward-thinking and innovation-driven team while encouraging your full potential.\n\n2. Benefits Comprise\n- Competitive salary, 13th month salary and attractive performance bonuses.\n- Flexible hybrid working model between working at office and working at home (WFH 2 days per week)\n- Premium Healthcare and Accident insurance.\n- Annual health check package.\n- Free parking and allowances: Lunch, Marriage, Newborn baby, Bereavement and others applied.\n- A spacious pantry that is fully equipped with coffee maker, fridge, microwave and more for your most comfortable lunch time.\n- A wide range of sport and social activities: Yoga, Football, Badminton, Tech clubs, etc.\n- Annual company trip and teambuilding.\n- Chance to be honored quarterly and annually with recognition awards for individuals, teams, long-term service, etc.\n- Advanced English and appropriate soft skills training to assist your career development.\n- Engaging monthly events: Happy Gathering, Mini Game, Team Birthday Celebrations, Company’s Year-end party, etc.\n- Exclusive company supporting funds to ease your personal loans of Home, Vehicle, Tuition, etc.",
-      "reportTo": "US client",
-      "interviewProcess": "Internal Screening → Internal ITV → Client CV Screen → 2-3 rounds",
-      "jdFile": null,
-      "updatedAt": "2026-12-01T10:15:00Z"
-    },
-    {
-      "id": 16470,
-      "code": "devsecops-devops",
-      "title": "DevSecOps Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16470",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-04T00:31:10.812Z",
-      "status": "ok",
-      "company": {
-        "name": "Papaya Insurtech",
-        "website": "papaya.asia",
-        "size": "30-50",
-        "about": "Papaya is created to protect the financial assets for millions of people across South East Asia through insurance products. We use data and technology to improve the century old industry and provide valuable safety nets for customers. We are focused on pioneering new ways of creating, distributing, and servicing insurance products for the digital age. Papaya is backed by global funds and strong partnerships with top tier insurers."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "DevOps",
-        "Software Development",
-        "Engineering"
-      ],
       "skills": [
-        "AWS",
-        "Software Development",
-        "DevOps",
-        "GCP",
-        "CI/CD",
-        "Infrastructure",
-        "Security",
-        "Kubernetes"
+        "IT Development",
+        "Developer",
+        "OutSystems"
       ],
       "industries": [
-        "Insurance",
         "High Technology (IT",
         "Software",
         "...)"
@@ -2573,28 +2294,91 @@
       "languages": [
         "English"
       ],
-      "address": "2nd Floor Sun Village, 31-33 Nguyen Van Dau, Binh Loi Trung Ward, Ho Chi Minh City.",
+      "address": "Remote",
       "openings": 1,
       "salary": null,
-      "referralBonusVnd": 30000000,
-      "description": "- Own the infrastructure, monitoring, security and site reliability of all Papaya products - a GenAI-powered enterprise platform for the insurance industry (Claim, Underwriting, Policy Servicing, FWA) serving partners across SEA and Asia.\n- Use Claude Code as your primary tool to build, operate and secure infrastructure (Papaya provides a Claude Code Team Premium account).\n- Manage our cloud infrastructure, mainly on AWS (using most of the common AWS services), plus workloads on GCP.\n- Manage our Kubernetes infrastructure.\n- Build and own monitoring, alerting and incident response; drive reliability across all products.\n- Support the implementation of, and ensure ongoing compliance with, ISO 27001, HIPAA and regional data-protection regulations.\n- Build and operate infrastructure for AI agents.",
-      "requirements": "- Bachelor's degree in Computer Science, a similar technical field of study or equivalent practical experience.\n- At least 6 years of total experience in software development, of which at least 4 years in a DevOps, DevSecOps or Cloud Engineering role OR at least at least 6 years of experience in DevSecOps positions\n- Hands-on experience with AWS.\n- Experience managing Kubernetes.\n- Experience in system security and data security.\n- Experience with Infrastructure as Code and CI/CD.\n- Experience using a coding agent (Claude Code, Codex, Cursor or similar) in your daily work, and willing to work with Claude Code as the standard tool at Papaya.\n- Articulate in verbal and text communications.\n- Love writing. Enjoy languages.",
-      "niceToHave": "- Experience with GCP.\n- Experience in Site Reliability Engineering.\n- Experience implementing ISO 27001 or SOC 2.\n- Experience deploying infrastructure for AI agents.\n- Experience working in regulated industries (insurance, healthcare, finance).\n- Experience in technical leadership.",
-      "benefits": "- Competitive salary with 13th-month salary.\n- 20 days of paid leave a year: 14 annual leave, 4 sick leave, 1 day off extra with company, and 1 day off in the birthday month.\n- Participate in insurance by the law, private premium health insurance\n- Participate in the well-being activities of the company: team-building, annual travel ...\n- Work in a young and active environment in a fast-growing insurtech startup.\n- Opportunities to work with top leadership and expand networks in insurance.\n- Working from Monday to Friday, from 9 am - 06 pm (1 hour for lunch break).\n\nWhy work with Papaya:\nTech: We believe in cloud computing, and we are fully integrated with AWS. We believe the future is serverless (Lambda, ECS, Aurora), and many other SaaS, FaaS, and IaaS. We believe infrastructure should be code, security should be built in rather than bolted on, and AI agents will fundamentally change how infrastructure is operated — and we want you to help define how.\nImpact: the products we build at Papaya will impact millions of lives. We strive to change lives and give people equal access to healthcare and financial protection.\nTeam: We are a talented team with a well-picked board of advisors who have worked at amazing companies & deeply experienced in both tech and business: Citi, FWD, AIA, Prudential, Tiki, BCG, Forbes 30under30 Asia, Top100 Echelon Asia, featured on VTV1. Papaya cares for its people with the warmest hearts.\nCTO Message to you coming to Papaya:\n- You will be constantly challenged with generating user values while performing well technically.\n- You will be encouraged to make decisions on your own while being pressed for what is right.\n- You will be stretched not in your ability to deliver big but in your attention to detail.\n- You will be expected to be a team player while being a leader in your own right.\n- Your ownership will be valued, your obsession will be worshiped.\n- Work gets more done. Intelligent work in long hours generates incredible results.\n- We strongly believe net user values matter more than any technical achievement.",
-      "reportTo": "Head of Engineering",
-      "interviewProcess": "Home test (5 days deadline) -> Technical interview",
-      "jdFile": "/uploads/jd/1499ca6e44fd45828133a7da23769186_20261102141716.pdf",
-      "updatedAt": "2026-11-27T02:32:00Z"
+      "referralBonusVnd": 45000000,
+      "description": "- Design, develop, and deploy applications using the OutSystems platform.\n- Participate in the full software development lifecycle, from storyboard and design, develop to testing and deployment\n- Develop user interfaces, application logic, and integrations with external systems.\n- Optimize applications for performance, scalability, and security.\n- Troubleshoot, debug, and resolve application issues in a timely manner.\n- Follow best practices for coding, testing, and version control within the OutSystems environment.\n- Create and maintain technical documentation for application design, functionality, and development processes.\n- Participate in code reviews with Technical Leads to ensure quality and adherence to standards.\n- Work within an Agile development framework, contributing to sprint planning and retrospectives.",
+      "requirements": "- 5+ years of experience in IT, with hands-on development experience.\n- Experience in OutSystems development.\n- Strong understanding of application design principles and UI/UX best practices.\n- Experience with integrating third-party APIs and web services (e.g., RESTful).\n- Experience in HTML, CSS, JavaScript, and SQL queries for relational databases (e.g., SQL Server).\n- Able to speak and write well in English for easier communication with others.\n- Ability to write clean, maintainable, and well-documented code.\n- Familiarity with Agile/Scrum methodologies.\n- Have prior team lead experience",
+      "niceToHave": "- Able to work after office hours in case of emergency events",
+      "benefits": "- This position will sign with the candidate on a contractor basis\n- Fully remote work\n- 12 months salary\n- 14 annual leave days",
+      "reportTo": "PM",
+      "interviewProcess": "2 rounds (1st round - with Hiring Manager, 2nd round - technical interview & case study)",
+      "jdFile": "/uploads/jd/789d08fa8da142d19d55e8dab04bf971_20251124073023.pdf",
+      "updatedAt": "2026-12-09T09:34:00Z"
     },
     {
-      "id": 13594,
-      "code": "sap-plant-maintenance-service-management",
-      "title": "SAP Plant Maintenance & Service Management",
-      "url": "https://app.aniday.com/vi/jobs/13594",
+      "id": 15378,
+      "code": "outsystems-developer",
+      "title": "OutSystems Developer",
+      "url": "https://app.aniday.com/vi/jobs/15378",
+      "locations": [
+        "Ho Chi Minh",
+        "Remote"
+      ],
+      "fetchedAt": "2026-12-11T00:31:12.579Z",
+      "status": "ok",
+      "company": {
+        "name": "Surbana Jurong",
+        "website": "https://www.sjgroup.com/",
+        "size": null,
+        "about": "Surbana Jurong Group is a global urban, infrastructure and managed services consulting firm, with over 70 years of track record in successful project delivery. Headquartered in Singapore, the group has a global talent pool of 16,000 across Surbana Jurong and our member companies AETOS, Atelier Ten, B+H, KTP, Prostruct, RBG, SAA, Sino-Sun and SMEC, based in more than 120 offices in over 40 countries. They include architects, designers, planners, engineers and other specialists driven by progressive thinking and creative ideas to help shape a better future.\n\nOur technical experts deliver sustainable solutions that cover the entire project life cycle from planning and design, through to delivery and management, as well as decommissioning and closure. We provide a full suite of multidisciplinary consultancy services across a diverse range of sectors that includes aviation, healthcare, hospitality, transport, energy, water and environment.\n\nSurbana Jurong has built more than a million homes in Singapore, created master plans for more than 30 countries and developed over 100 industrial parks globally. Our tag line “Building Cities, Shaping Lives” expresses how every project or undertaking is, for the Group, an opportunity to fulfil aspirations and enrich lives. By designing and delivering quality housing, work spaces, roads, rail, hydropower, dams, underground and coastal protections and other critical infrastructure needed by our clients, we are redefining cities and transforming them into sustainable and liveable spaces where communities and businesses, present and future, can thrive."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Middle (3-5 YOE)",
+        "Junior (1-3 YOE)"
+      ],
+      "roles": [
+        "Developer"
+      ],
+      "skills": [
+        "Agile",
+        "Developer",
+        "OutSystems"
+      ],
+      "industries": [
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "Remote",
+      "openings": 2,
+      "salary": null,
+      "referralBonusVnd": 27000000,
+      "description": "- Design, develop, and deploy applications using the OutSystems platform.\n- Participate in the full software development lifecycle, from storyboard and design, develop to testing and deployment\n- Develop user interfaces, application logic, and integrations with external systems.\n- Optimize applications for performance, scalability, and security.\n- Troubleshoot, debug, and resolve application issues in a timely manner.\n- Follow best practices for coding, testing, and version control within the OutSystems environment.\n- Create and maintain technical documentation for application design, functionality, and development processes.\n- Participate in code reviews with Technical Leads to ensure quality and adherence to standards.\n- Work within an Agile development framework, contributing to sprint planning and retrospectives.",
+      "requirements": "- 3+ years of experience in IT, with hands-on development experience.\n- Experience in OutSystems development.\n- Strong understanding of application design principles and UI/UX best practices.\n- Experience with integrating third-party APIs and web services (e.g., RESTful).\n- Experience in HTML, CSS, JavaScript, and SQL queries for relational databases (e.g., SQL Server).\n- Able to speak and write well in English for easier communication with others.\n- Ability to write clean, maintainable, and well-documented code.\n- Familiarity with Agile/Scrum methodologies.",
+      "niceToHave": "- Able to work after office hours in case of emergency events",
+      "benefits": "- This position will sign with the candidate on a contractor basis\n- Fully remote work\n- 12 months salary\n- 14 annual leave days",
+      "reportTo": "Technical Leads",
+      "interviewProcess": "2 rounds (1st round - with Hiring Manager, 2nd round - technical interview & case study)",
+      "jdFile": "/uploads/jd/789d08fa8da142d19d55e8dab04bf971_20251124073023.pdf",
+      "updatedAt": "2026-12-09T09:34:00Z"
+    },
+    {
+      "id": 16461,
+      "code": "full-cycle-account-executive-usa",
+      "title": "Full Cycle Account Executive (USA)",
+      "url": "https://app.aniday.com/vi/jobs/16461",
+      "locations": [
+        "The United States"
+      ],
+      "fetchedAt": "2026-12-11T00:31:14.110Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16458,
+      "code": "middle-electrical-engineer",
+      "title": "Middle Electrical Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16458",
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:12.134Z",
+      "fetchedAt": "2026-12-11T00:31:14.110Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2605,86 +2389,72 @@
       "jobType": "IT",
       "employmentType": "Full Time",
       "levels": [
-        "Senior (5-10 YOE)",
-        "Expert (10+ YOE)"
+        "Middle (3-5 YOE)"
       ],
       "roles": [
-        "Consultant"
+        "Engineering"
       ],
       "skills": [
-        "SAP"
+        "Teamwork",
+        "3D Modeling",
+        "CAD",
+        "Electrical",
+        "Problem Solving",
+        "Technical Documentation"
       ],
       "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
+        "Marine",
+        "Electrical/Electronics"
       ],
       "languages": [
         "English"
       ],
-      "address": "Halo Signature - 257 Dien Bien Phu Street, Xuan Hoa Ward (District 3), Ho Chi Minh City, Vietnam",
-      "openings": 2,
+      "address": null,
+      "openings": 3,
       "salary": null,
-      "referralBonusVnd": 35000000,
-      "description": "We are seeking a capable and motivated SAP Consultant with expertise in Plant Maintenance (PM) and Service Management (SM) to join our SAP team. The successful candidate will be involved in the implementation and support of SAP solutions that enable efficient internal maintenance operations and external customer service processes. The ideal candidate must have completed at least two full-cycle SAP implementation projects involving Plant Maintenance and Service Management. The role also requires some hands-on involvement in ABAP and Fiori tasks to support project requirements.\n\nAbout ST Engineering Vietnam (VCC)\nST Engineering is a leading global technology, defense, and engineering conglomerate headquartered in Singapore. Established in 1997, the company has grown into a powerhouse, offering innovative solutions across aerospace, defense, urban solutions, and satellite communications. With a strong presence in over 50 cities worldwide, ST Engineering delivers cutting-edge technologies to industries such as aerospace, defense, and smart cities. The company is committed to creating sustainable solutions that address both current and future challenges. Backed by a dedicated workforce, ST Engineering continues to lead in\nproviding mission-critical systems and services to customers around the world.\nVisit us at: https://www.stengg.com/\n\nResponsibilities\n✓ Participate in and support the design, configuration, and implementation of SAP Plant Maintenance and Service Management modules.\n✓ Assist in gathering and analyzing business requirements and translating them into system-based solutions.\n✓ Support the configuration of SAP Plant Maintenance components such as maintenance notifications, work orders, equipment, functional locations, and task lists.\n • Support the configuration of SAP Service Management components, including service orders, service contracts, warranties, and customer equipment.\n✓ Ensure integration with related SAP modules such as MM, FI/CO, and PS for seamless business operations.\n✓ Prepare and maintain functional documentation, including configuration guides, test scripts, and training materials.\n✓ Provide hands-on support for ABAP enhancements and Fiori app configurations where required to support project functionality.\n✓ Conduct system testing, coordinate UAT, and provide training to end users.\n✓ Provide post-implementation support and contribute to continuous process improvements.",
-      "requirements": "✓ Bachelor’s degree in information technology, Engineering, or a related field.\n✓ Minimum of two full-cycle SAP implementation projects involving Plant Maintenance and Service Management.\n✓ Strong functional knowledge of SAP Plant Maintenance and Service Management in S/4HANA, including:\n • Preventive and corrective maintenance processes\n • Equipment and asset management\n • Service order and contract management\n • Warranty and customer service processes\n✓ Working knowledge of ABAP and SAP Fiori, with the ability to support development and configuration tasks.",
-      "niceToHave": "✓ Strong communication and analytical skills, with the ability to engage effectively with business stakeholders.",
-      "benefits": "ST Engineering is one of Asia's largest defense and engineering groups. It has also diversified over the years, and now supplies both military customers and commercial ones in over 100 countries, which cover its four core businesses -- aerospace, land systems, electronics and marine.\n\n- Meal allowance & transportation allowance\n- Laptop\n- 100% salary from probation\n- Training from probation\n- Free learning of all courses on LinkedIn e-learning\n- Private insurance for employees from probation\n- SHUI is paid on total Gross Base salary\n- Annual performance review\n- Annual salary review\n- Lots of periodic company gatherings and events.",
-      "reportTo": "SAP Team",
-      "interviewProcess": "2-3 rounds with SAP team",
-      "jdFile": "/uploads/jd/63b556a8f7e644f58e09771de9825e3e_20250626102117.pdf",
-      "updatedAt": "2026-12-01T03:25:00Z"
+      "referralBonusVnd": 16000000,
+      "description": "Position Summary\nThe Electrical Engineer is responsible for performing detailed electrical and automation design/engineering work of ship construction and retrofitting projects. This position requires the candidates to perform and ensures electrical solutions implement can comply with contractual specifications, marine classification requirements, and international regulatory standards. The successful candidate will require to collaborate across different engineering disciplines to support the design of vessels, from the basic design information into production implementation.\nResponsibilities\n- Thực hiện mô hình hóa 3D, thiết kế công nghệ (production design) và/hoặc thiết kế chi tiết cho hệ thống điện và tự động hóa trong các dự án đóng tàu và kỹ thuật.\n- Hỗ trợ bố trí khoang/phòng (compartment arrangement) và lập quy hoạch lắp đặt cho các thiết bị và phụ kiện điện theo đúng yêu cầu thiết kế của tàu.\n- Triển khai các công tác kỹ thuật chi tiết bao gồm: định tuyến cáp (cable route), lập hồ sơ/bản vẽ công nghệ 3D/2D, sơ đồ nguyên lý điện và bản vẽ đấu nối đầu cáp (cable termination drawings).\n- Thực hiện tính toán chọn tiết diện cáp toàn diện, lập bảng thống kê cáp (cable schedules) và thiết kế phụ kiện điện kèm theo tính toán chiếu sáng.\n- Đánh giá và phát triển các giải pháp kỹ thuật tuân thủ đặc tính kỹ thuật hợp đồng (contract specifications) và quy phạm đăng kiểm hàng hải.\n- Tham gia các cuộc họp tích hợp trang thiết bị nội bộ và các buổi thẩm định thiết kế nhằm đảm bảo tính đồng bộ liên bộ môn.\n- Xuất bản vẽ công nghệ đáp ứng tiến độ sản xuất, các yêu cầu hợp đồng và tiêu chuẩn của tổ chức đăng kiểm hàng hải.\n- Hỗ trợ xử lý các vướng mắc trong thiết kế điện và triển khai các giải pháp khắc phục.\n- Hỗ trợ bám sát tiến độ dự án và duy trì các tiêu chuẩn về hồ sơ tài liệu trong suốt quá trình thiết kế.\n- Phối hợp với bộ phận sản xuất/thi công, quản lý dự án và các bộ môn kỹ thuật khác nhằm tối ưu hóa hiệu suất hệ thống điện.\n- Có thể phát sinh tăng ca (OT) trong các giai đoạn trọng điểm của dự án.",
+      "requirements": "- Tốt nghiệp Đại học chuyên ngành Kỹ thuật Điện hoặc các chuyên ngành kỹ thuật liên quan.\n- Tối thiểu 2 năm kinh nghiệm chuyên môn trong lĩnh vực thiết kế tàu hoặc kỹ thuật điện hàng hải.\n- Thành thạo phần mềm CAD và có khả năng làm việc tốt trên môi trường thiết kế dựa trên mô hình 3D.\n- Nắm vững các nguyên lý thiết kế chi tiết và thiết kế công nghệ hệ thống điện hàng hải.\n- Am hiểu quy phạm của các tổ chức đăng kiểm hàng hải và các quy định pháp lý hàng hải quốc tế.\n- Kỹ năng giao tiếp tiếng Anh kỹ thuật (cả nói và viết) tốt.\n- Sinh viên mới tốt nghiệp có thành tích học tập xuất sắc và thể hiện được năng lực phù hợp với mảng thiết kế chi tiết điện hàng hải vẫn sẽ được xem xét.\n- Ứng viên chưa có bằng Đại học vẫn có thể được đánh giá nếu sở hữu kinh nghiệm làm việc thực tế tương đương trong lĩnh vực thiết kế chi tiết điện hàng hải.\n\nTechnical Skills\n- Thiết kế CAD, mô hình hóa 3D, triển khai sơ đồ nguyên lý điện, thiết kế quản lý tuyến cáp, thực hiện các tính toán liên quan đến hệ thống điện.\nProfessional Skills:\n- Giải quyết vấn đề, cẩn trọng/chú trọng đến chi tiết, điều phối dự án, lập hồ sơ tài liệu kỹ thuật.\n- Kỹ năng giao tiếp và ứng xử (Interpersonal Skills): Làm việc nhóm, phối hợp liên bộ phận, giao tiếp rõ ràng, tương tác với các bên liên quan.\n- Tố chất cá nhân (Personal Attributes): Tinh thần tự giác/chủ động thúc đẩy bản thân, đáng tin cậy, chủ động trong công việc, khả năng thích ứng với sự thay đổi của yêu cầu dự án.",
+      "niceToHave": "- Experience with marine automation systems and power distribution design\n- Knowledge of SOLAS, and other applicable maritime standards\n- Familiarity with electrical equipment specification development\n- Experience in integrated ship design environments\n- Additional certifications in marine engineering disciplines",
+      "benefits": "Working Conditions\n- Môi trường làm việc văn phòng được trang bị đầy đủ máy trạm chuyên dụng cho CAD (CAD workstations).\n- Có thể cần đi công tác thực địa định kỳ/đột xuất đến các cơ sở nhà máy đóng tàu tại Singapore.\n- Thời gian làm việc theo giờ hành chính tiêu chuẩn, có thể làm việc tại nhà (WFH) 1 ngày/tuần sau khi chứng minh được tinh thần tự giác và năng lực hoàn thành tốt nhiệm vụ cũng như tiến độ dự án được giao.\nOther benefits\n- 14 days Annual leaves + 3 Sick leaves\n- Private Health Insurance\n- Annual Salary Review\n- Performance Bonus\n- 100% salary in probation period\n- Free LinkedIn Learning Account\n- Company Events & Team Building\n- Growth and learning opportunities\n- Social and Health insurance under Vietnamese Labor Law (Full social insurance)",
+      "reportTo": "Team Leader",
+      "interviewProcess": "2 rounds",
+      "jdFile": "/uploads/jd/573945562b544cc2a1d7d3b8ed16be20_20261029112428.pdf",
+      "updatedAt": "2026-12-08T08:06:00Z"
     },
     {
-      "id": 16017,
-      "code": "fullstack-software-engineer",
-      "title": "Senior Fullstack Software Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16017",
+      "id": 16395,
+      "code": "senior-technical-consultant",
+      "title": "Senior Technical Consultant",
+      "url": "https://app.aniday.com/vi/jobs/16395",
+      "locations": [
+        "Ha Noi"
+      ],
+      "fetchedAt": "2026-12-11T00:31:15.450Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16292,
+      "code": "copy-of-associate-product-manager-core",
+      "title": "Associate Product Manager, Marketplace",
+      "url": "https://app.aniday.com/vi/jobs/16292",
+      "locations": [
+        "Ha Noi",
+        "Da Nang"
+      ],
+      "fetchedAt": "2026-12-11T00:31:15.450Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16126,
+      "code": "senior-defence-security-engineer",
+      "title": "Senior Defence Security Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16126",
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-04T00:31:13.393Z",
-      "status": "ok",
-      "company": {
-        "name": "Papaya Insurtech",
-        "website": "papaya.asia",
-        "size": "30-50",
-        "about": "Papaya is created to protect the financial assets for millions of people across South East Asia through insurance products. We use data and technology to improve the century old industry and provide valuable safety nets for customers. We are focused on pioneering new ways of creating, distributing, and servicing insurance products for the digital age. Papaya is backed by global funds and strong partnerships with top tier insurers."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Fullstack",
-        "Software Development"
-      ],
-      "skills": [
-        "Full Stack",
-        "TypeScript",
-        "AI/ML"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "31-33 Nguyễn Văn Đậu, Phường 5, Quận Bình Thạnh, TP.HCM",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 21000000,
-      "description": "-  Member of a team to build a modern GenAI-powered enterprise system for the insurance industry including but not limited to: Claim, Underwriting, Policy Servicing for Life, Non-life.\n-  Build best in class insurance FWA (Fraud/Waste/Abuse) engine.\n-  Work with regional partners in SEA and ASIA for their success.",
-      "requirements": "-  Bachelor's degree in Computer Science, a similar technical field of study, or equivalent practical\nexperience.\n-  6+ years of professional experience in software development.\n- Strong knowledge in DevOps and system infrastructure development\n- Experience in software development using TypeScript/Python/Golang/Java (any of these is acceptable)\n-  Experience in building software applications using LLM for code assistance.\n-  Articulate in verbal and text communications.\n-  Love writing. Enjoy languages.",
-      "niceToHave": "-  Experience architecting and developing solutions to ambiguous problems with significant impact.\n-  Experience in technical leadership, leading project teams and setting direction.\n-  Building whole or part of software applications using Claude Code/Codex/Cursor Agent or similar tools.",
-      "benefits": "- 20 days of paid leave a year: 14 annual leave, 4 sick leave, 1 day off extra with the company, and 1 day off in the birthday month.\n- Competitive salary with 13th-month salary and performance bonus.\n- Participate in insurance by law, private premium health insurance\n- Participate in the well-being activities of the company: team-building, annual travel ...\n- Work in a young and active environment in a fast-growing insurtech startup.\n- Opportunities to work with top leadership and expand networks in insurance",
-      "reportTo": "Head of Engineering ",
-      "interviewProcess": "Home test (5 days deadline) -> Technical interview",
-      "jdFile": "/uploads/jd/2aa517ddaa2b4f0aa95d05bde91a17ff_20260616095330.pdf",
-      "updatedAt": "2026-11-27T02:32:00Z"
+      "fetchedAt": "2026-12-11T00:31:15.450Z",
+      "status": "restricted"
     }
   ]
 }
