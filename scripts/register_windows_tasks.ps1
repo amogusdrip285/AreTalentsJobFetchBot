@@ -14,20 +14,25 @@ $Settings = New-ScheduledTaskSettingsSet `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 20) `
     -MultipleInstances IgnoreNew
 
-# 1. Daily Sync Task (at 07:30)
+# 1. Daily Sync Task (4 times daily, just before each AutoPost window)
 $SyncAction = New-ScheduledTaskAction `
     -Execute $PowerShellExe `
     -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$DailySyncScript`"" `
     -WorkingDirectory $ProjectDir
 
-$SyncTrigger = New-ScheduledTaskTrigger -Daily -At "07:30"
+$SyncTriggers = @(
+    (New-ScheduledTaskTrigger -Daily -At "07:30"),
+    (New-ScheduledTaskTrigger -Daily -At "11:15"),
+    (New-ScheduledTaskTrigger -Daily -At "17:00"),
+    (New-ScheduledTaskTrigger -Daily -At "20:15")
+)
 
 Register-ScheduledTask `
     -TaskName "AreTalents_DailySync" `
     -Action $SyncAction `
-    -Trigger $SyncTrigger `
+    -Trigger $SyncTriggers `
     -Settings $Settings `
-    -Description "Fetches jobs from AniDay and publishes to AreTalents daily at 07:30" `
+    -Description "Fetches jobs from AniDay and publishes to AreTalents 4 times daily before AutoPost" `
     -Force
 
 Write-Host "Registered AreTalents_DailySync successfully."

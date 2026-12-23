@@ -25,11 +25,15 @@ const cases = [
   ["Scrum Master", "IT_MIDDLE_MANAGER"],
   ["Delivery Manager", "IT_MIDDLE_MANAGER"],
   ["Technical Director", "IT_MIDDLE_MANAGER"],
+  ["Data Analyst", "DEVELOPER"],
+  ["IT Security Specialist", "DEVELOPER"],
+  ["Product Designer", "IT_MIDDLE_MANAGER", ["Product Management"], ["Figma"]],
+  ["Tech Specialist", "DEVELOPER", ["Software Development"], ["Python", "AWS"]],
 ];
 
-for (const [title, expected] of cases) {
+for (const [title, expected, roles, skills] of cases) {
   test(`classifies "${title}" as ${expected}`, () => {
-    assert.equal(classifyRoleFamily({ title }), expected);
+    assert.equal(classifyRoleFamily({ title, roles, skills }), expected);
   });
 }
 
