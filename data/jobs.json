@@ -1,12 +1,178 @@
 {
   "summary": {
-    "listed": 71,
+    "listed": 68,
     "ok": 42,
-    "restricted": 29,
+    "restricted": 26,
     "failed": 0
   },
   "accountRef": "aniday-account-79995",
   "jobs": [
+    {
+      "id": 16611,
+      "code": "uiux-designer",
+      "title": "UX/UI Designer",
+      "url": "https://app.aniday.com/vi/jobs/16611",
+      "locations": [
+        "China"
+      ],
+      "fetchedAt": "2026-12-23T14:11:56.962Z",
+      "status": "ok",
+      "company": {
+        "name": "ST Engineering",
+        "website": "https://www.stengg.com/",
+        "size": "10K+ ",
+        "about": "ST Engineering là một tập đoàn hàng đầu thế giới trong lĩnh vực công nghệ và kỹ thuật, nổi bật với những áp dụng tiên tiến trong hàng không vũ trụ, điện tử, hệ thống đất và hàng hải. Với sự hiện diện mạnh mẽ tại Việt Nam, ST Engineering đã không ngừng mở rộng và phát triển, mang đến cơ hội việc làm hấp dẫn cho người lao động Việt Nam.\n\nVới đội ngũ hơn 23.000 nhân viên trên toàn cầu, ST Engineering đã chứng tỏ sức mạnh của mình qua những con số ấn tượng. Doanh thu hàng năm của tập đoàn lên tới 7,7 tỷ đô la Singapore, khẳng định vị thế vững chắc trên thị trường quốc tế. Đặc biệt, ST Engineering luôn chú trọng đến phát triển bền vững và cam kết mang lại những giá trị tối ưu cho khách hàng, đối tác và nhân viên.\n\nGia nhập ST Engineering Việt Nam, bạn sẽ có cơ hội làm việc trong môi trường chuyên nghiệp, sáng tạo và đầy thử thách, nơi bạn có thể phát huy tối đa khả năng của mình. Tập đoàn luôn chú trọng công tác đào tạo và phát triển nguồn nhân lực, tạo điều kiện để bạn học hỏi và thăng tiến trong sự nghiệp. Đừng bỏ lỡ cơ hội trở thành một phần của ST Engineering – nơi bạn có thể đóng góp và phát triển tương lai công nghệ tiên tiến cùng một đội ngũ chuyên nghiệp và nhiệt huyết."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Senior (5-10 YOE)",
+        "Middle (3-5 YOE)"
+      ],
+      "roles": [
+        "Designer"
+      ],
+      "skills": [
+        "PowerBI",
+        "UI / UX",
+        "figma",
+        "HTML",
+        "CSS",
+        "Agile Development",
+        "CRM"
+      ],
+      "industries": [
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "Raffles city, Chongqing",
+      "openings": 1,
+      "salary": null,
+      "referralBonusVnd": 40000000,
+      "description": "You will be responsible for the design of user interfaces and experiences for our digital products. You will work with other UI/UX designers and multiple cross-functional teams, including product managers, developers, and stakeholders, to create intuitive and user-centered designs that elevate our products.\n\nUser-Centered Design:\n- Translate high level requirements into well considered and designed wireframes, and translating wireframes into highly intuitive and compelling user experiences\n- Create wireframes, prototypes, and user flows to communicate design concepts.\n- Conduct user research, interviews, and usability testing to gather insights and understand user needs.\n\nUser Interface Design:\n- Develop and maintain a consistent visual design language, systems and frameworks\n- Create high quality UI designs and high-fidelity prototypes\n- Design user interfaces that align with product design language and project objectives.\n- Collaborate with developers to ensure the implementation of designs meets design specifications.\n\nInteraction Design:\n- Define and design interactions and animations that enhance the user experience.\n- Ensure seamless navigation and intuitive user journeys throughout the digital product.\n\nCross-Functional Collaboration:\n- Collaborate closely with product managers, developers, and other stakeholders to understand project requirements and constraints and develop innovative solutions for product direction and experiences\n- Advocate for user-centric design principles and provide design guidance during the development process.\n\nPrototyping and Testing:\n- Create interactive prototypes to demonstrate design concepts and user flows.\n- Conduct usability testing and gather feedback to iterate and refine designs.\n\nDesign Documentation:\n- Prepare design documentation, including design specifications, style guides, and design assets for development teams.\n- Maintain organized design files and version control.",
+      "requirements": "- Bachelor's degree in Graphic Design, User Experience Design, or a related field.\n- 4+ years of proven experience as a UI/UX Designer with a strong portfolio, preferably with showcasing work related to software for productivity.\n- Must have domain knowledge of CRM, Productivity systems (PowerBI, Visualization,...)\n- Proficiency in design and prototyping tools such as Figma.\n- Strong understanding of user-centered design principles and usability best practices.\n- Excellent visual design skills with an eye for detail and aesthetics.\n- Solid understanding of front-end development technologies (HTML, CSS, etc.).\n- High English language proficiency.",
+      "niceToHave": "- Experience with agile development methodologies is a plus.",
+      "benefits": "- Meal allowance & transportation allowance\n- Laptop\n- 100% salary from probation\n- Training from probation\n- Free learning of all courses on LinkedIn e-learning\n- Private insurance for employees from probation\n- SHUI is paid on total Gross Base salary\n- Annual performance review\n- Annual salary review\n- Lots of periodic company gatherings and events.",
+      "reportTo": "Team Lead",
+      "interviewProcess": "HR Call (to check English) + Online Test + 1st round technical (online) + final round (can be offline or online)",
+      "jdFile": "/uploads/jd/39901a17c15b419da2b975579508f143_20261221162445.pdf",
+      "updatedAt": "2026-12-21T09:38:00Z"
+    },
+    {
+      "id": 16605,
+      "code": "head-of-engineering",
+      "title": "Head of Engineering",
+      "url": "https://app.aniday.com/vi/jobs/16605",
+      "locations": [
+        "Ha Noi",
+        "Da Nang"
+      ],
+      "fetchedAt": "2026-12-23T14:11:58.263Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16603,
+      "code": "engineering-manager",
+      "title": "Engineering Manager",
+      "url": "https://app.aniday.com/vi/jobs/16603",
+      "locations": [
+        "Ha Noi",
+        "Da Nang"
+      ],
+      "fetchedAt": "2026-12-23T14:11:58.263Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16580,
+      "code": "motion-planning-algorithm-tech-lead",
+      "title": "Motion Planning Algorithm Tech Lead",
+      "url": "https://app.aniday.com/vi/jobs/16580",
+      "locations": [
+        "Japan"
+      ],
+      "fetchedAt": "2026-12-23T14:11:58.263Z",
+      "status": "ok",
+      "company": {
+        "name": "Career Executive",
+        "website": "https://www.linkedin.com/company/career-executive-inc-/",
+        "size": null,
+        "about": "Career Executive is a human resources solutions provider specializing in mid-to-senior-level recruitment and global talent solutions. Founded in 2012, the company combines local market expertise with international capabilities to help organizations attract top talent, expand into new markets, and build high-performing teams. With a presence across major cities in China and key international markets, including Japan, Singapore, Hong Kong, the Middle East, Europe, and North America, Career Executive supports businesses in navigating the complexities of global expansion and local talent acquisition. Its comprehensive service portfolio includes global and local recruitment, talent mapping, payroll and employee management, Employer of Record (EOR) and visa processing, onsite workforce deployment, and global market intelligence and advisory services. With expertise spanning technology, fintech, automotive, manufacturing, new consumer industries, and other key sectors, Career Executive is committed to delivering reliable, tailored talent solutions that empower clients to achieve sustainable business growth.\n\nJob Openings at Career Executive\n\nInterested in Open Positions posted by Career Executive? Explore our current opportunities and share them with friends who may be a great fit. We look forward to connecting with talented professionals who are passionate about making an impact."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Middle (3-5 YOE)",
+        "Senior (5-10 YOE)"
+      ],
+      "roles": [],
+      "skills": [
+        "C++"
+      ],
+      "industries": [],
+      "languages": [
+        "English"
+      ],
+      "address": "tokyo",
+      "openings": 1,
+      "salary": null,
+      "referralBonusVnd": 370000000,
+      "description": "About the Role：\nThis role leads the development of optimization-based planning algorithms for autonomous trucks. The position owns the design, implementation, and continuous improvement of the planning module, with close integration across perception, prediction, control, simulation, and on-vehicle testing.\nResponsibilities：\n1. Lead the design, implementation, and optimization of decision-making, path planning, trajectory generation, and speed planning algorithms for autonomous trucking scenarios.\n2. Build planning solutions based on model predictive control, convex optimization, numerical optimization, search-based planning, and related algorithmic methods.\n3. Define the architecture, interfaces, data contracts, and performance requirements of the planning module from a full-system perspective.\n4. Collaborate with perception, prediction, and control teams to improve planning robustness under perception uncertainty, dynamic traffic interaction, and vehicle dynamics constraints.\n5. Drive algorithm iteration through simulation, log replay, closed-course testing, and road-test feedback, including metric design, issue diagnosis, and performance regression analysis.\n6. Lead a team of planning engineers, including technical direction setting, design review, code review, task decomposition, and engineering quality control.\n7. Translate research or prototype-level methods into production-quality C++ software that can be tested, debugged, integrated, and maintained in a real-time autonomous driving stack.",
+      "requirements": "Mandatory Requirements：\n- Strong experience in autonomous driving planning, including motion planning, path planning, behavior planning, trajectory optimization, or speed planning.\n- Deep understanding of MPC, convex optimization, and numerical optimization, with hands-on experience applying optimization methods to real autonomous driving or robotics systems.\n- Strong C++ programming capability, with the ability to build reliable, maintainable, and performance-aware algorithm software.\n- Experience defining module boundaries and interfaces across perception, prediction, planning, and control in a complex robotics or autonomous driving system.\n- Proven experience as a Tech Lead or engineering manager, including leading a team, reviewing technical designs, mentoring engineers, and driving delivery quality.\n- Solid mathematical foundation in optimization, control, probability, linear algebra, or related areas.\n- Ability to debug planning behavior using simulation results, logs, vehicle data, and system-level signals rather than relying only on offline algorithm metrics.",
+      "niceToHave": "Preferred Qualifications:\n- Experience with autonomous trucks, commercial vehicles, or high-speed highway autonomous driving scenarios.\n- Experience with ROS or ROS2 development in robotics or autonomous driving systems.\n-Familiarity with search-based planning methods such as Hybrid A*, State Lattice, MCTS, or graph-search variants.\n- Familiarity with decision-making under uncertainty, including MDP, POMDP, reinforcement learning, inverse reinforcement learning, or probabilistic graphical models.\n- Experience with modern control methods, including nonlinear control, optimal control, and vehicle dynamics modeling.\n- CUDA or GPU acceleration experience for planning, optimization, simulation, or performance-critical workloads.\n- Experience building planning evaluation metrics, scenario libraries, simulation workflows, or road-test feedback loops.",
+      "benefits": "Benefits：\n- Comprehensive social insurance coverage\n- Transportation expenses reimbursed based on actual costs (subject to a maximum limit)",
+      "reportTo": null,
+      "interviewProcess": "1. Resume Screening; 2. Casual Interview; 3. First-Round Interview; 4. Second-Round Interview; 5. Final Interview",
+      "jdFile": null,
+      "updatedAt": "2026-12-14T09:26:00Z"
+    },
+    {
+      "id": 16579,
+      "code": "autonomous-driving-fusion-algorithm-engineer-mot-multi-sensor-fusion",
+      "title": "Autonomous Driving Fusion Algorithm Engineer (MOT / Multi-Sensor Fusion)",
+      "url": "https://app.aniday.com/vi/jobs/16579",
+      "locations": [
+        "Japan"
+      ],
+      "fetchedAt": "2026-12-23T14:11:59.913Z",
+      "status": "ok",
+      "company": {
+        "name": "Career Executive",
+        "website": "https://www.linkedin.com/company/career-executive-inc-/",
+        "size": null,
+        "about": "Career Executive is a human resources solutions provider specializing in mid-to-senior-level recruitment and global talent solutions. Founded in 2012, the company combines local market expertise with international capabilities to help organizations attract top talent, expand into new markets, and build high-performing teams. With a presence across major cities in China and key international markets, including Japan, Singapore, Hong Kong, the Middle East, Europe, and North America, Career Executive supports businesses in navigating the complexities of global expansion and local talent acquisition. Its comprehensive service portfolio includes global and local recruitment, talent mapping, payroll and employee management, Employer of Record (EOR) and visa processing, onsite workforce deployment, and global market intelligence and advisory services. With expertise spanning technology, fintech, automotive, manufacturing, new consumer industries, and other key sectors, Career Executive is committed to delivering reliable, tailored talent solutions that empower clients to achieve sustainable business growth.\n\nJob Openings at Career Executive\n\nInterested in Open Positions posted by Career Executive? Explore our current opportunities and share them with friends who may be a great fit. We look forward to connecting with talented professionals who are passionate about making an impact."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Middle (3-5 YOE)",
+        "Senior (5-10 YOE)"
+      ],
+      "roles": [],
+      "skills": [
+        "Python",
+        "C++"
+      ],
+      "industries": [],
+      "languages": [
+        "English"
+      ],
+      "address": "Tokyo",
+      "openings": 1,
+      "salary": null,
+      "referralBonusVnd": 248000000,
+      "description": "About the Role\nThis role focuses on multi-object tracking (MOT) and multi-sensor fusion for autonomous driving perception, covering both object-level fusion and early fusion. The position is responsible for advancing data association and state estimation algorithms, cross-sensor fusion architecture, evaluation methodology, and the deployment of robust, production-grade tracking and fusion modules on large-scale real-world driving data.\nResponsibilities\n- Design and iterate on multi-object tracking (MOT) algorithms for autonomous driving, including data association, state estimation (KF/EKF/UKF/IMM, etc.), track life cycle management, and handling of occlusions and ID switches, to improve tracking stability in complex urban and highway scenarios.\n- Develop object-level fusion algorithms that perform spatio-temporal alignment, cross-sensor association, and confidence fusion of detection results from Camera / LiDAR / Radar, producing a unified and stable object list.\n- Participate in the design and deployment of early fusion solutions, including spatio-temporal synchronization of multi-modal data and alignment/fusion strategies for raw or feature-level data.\n - Analyze fusion and tracking bad cases from real-world road tests and simulation data, build evaluation metrics and automated bench-marking pipelines, and continuously improve algorithm performance.\n- Own the engineering, performance optimization, and mass-production delivery of algorithms on embedded automotive platforms.\n- Collaborate closely with perception, localization, calibration, planning&control, and data platform teams to define interface specifications for the fusion module.",
+      "requirements": "Mandatory Requirements\n -Master's degree or above in Computer Science, Automation, Electronic Engineering, Control, Robotics, or a related field.\n- 2+ years of R&D experience in perception/fusion algorithms for autonomous driving or robotics, with a solid foundation in probability theory, state estimation, and optimization.\n- Deep understanding of multi-object tracking and multi-sensor fusion methods; familiar with the Kalman filter family, IMM, and data association algorithms such as JPDA, MHT, and the Hungarian algorithm.\n- Familiar with the characteristics and error models of Camera, LiDAR, and Radar sensors; experienced in spatio-temporal synchronization and extrinsic calibration.\n - Proficient in C++ and familiar with Python, with strong coding standards and engineering skills; experienced with common libraries such as Eigen, PCL, and OpenCV.\n - Familiar with ROS/ROS2 or autonomous driving middleware (e.g., Apollo, Autoware, CyberRT) development workflows.\n- Strong analytical and problem-solving skills, good communication and teamwork, and a strong sense of ownership.",
+      "niceToHave": "Preferred Qualifications\n-Hands-on MOT project experience (e.g., SORT, AB3DMOT), or ownership of the tracking module in a mass-production program.\n- Mass-production delivery experience with Camera + LiDAR + Radar object-level fusion. - Research or deployment experience in early fusion.\n- SLAM project experience (e.g., LIO-SAM, FAST-LIO, VINS) and familiarity with tightly coupled state estimation.\n- Publications at robotics/autonomous-driving conferences such as ICRA or IROS, or strong results on public tracking/detection benchmarks such as nuScenes, Waymo, or KITTI.",
+      "benefits": "Benefits：\n- Comprehensive social insurance coverage\n- Transportation expenses reimbursed based on actual costs (subject to a maximum limit)",
+      "reportTo": null,
+      "interviewProcess": "1. Resume Screening; 2. Casual Interview; 3. First-Round Interview; 4. Second-Round Interview; 5. Final Interview",
+      "jdFile": null,
+      "updatedAt": "2026-12-14T09:26:00Z"
+    },
     {
       "id": 16552,
       "code": "ai-computing-solution-sales",
@@ -15,7 +181,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-11T00:30:11.968Z",
+      "fetchedAt": "2026-12-23T14:12:01.693Z",
       "status": "ok",
       "company": {
         "name": "Huawei Vietnam",
@@ -66,7 +232,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-11T00:30:13.652Z",
+      "fetchedAt": "2026-12-23T14:12:03.004Z",
       "status": "ok",
       "company": {
         "name": "Impact Technical Resources",
@@ -124,7 +290,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:15.130Z",
+      "fetchedAt": "2026-12-23T14:12:04.744Z",
       "status": "restricted"
     },
     {
@@ -135,7 +301,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:15.131Z",
+      "fetchedAt": "2026-12-23T14:12:04.744Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -192,7 +358,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:16.694Z",
+      "fetchedAt": "2026-12-23T14:12:06.238Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -237,17 +403,6 @@
       "updatedAt": "2026-12-01T11:07:00Z"
     },
     {
-      "id": 16489,
-      "code": "cto",
-      "title": "Chief Technology Officer",
-      "url": "https://app.aniday.com/vi/jobs/16489",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-11T00:30:18.172Z",
-      "status": "restricted"
-    },
-    {
       "id": 16523,
       "code": "technical-product-manager",
       "title": "Technical Product Manager",
@@ -255,7 +410,7 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-11T00:30:18.172Z",
+      "fetchedAt": "2026-12-23T14:12:07.686Z",
       "status": "restricted"
     },
     {
@@ -266,7 +421,7 @@
       "locations": [
         "Japan"
       ],
-      "fetchedAt": "2026-12-11T00:30:18.172Z",
+      "fetchedAt": "2026-12-23T14:12:07.686Z",
       "status": "restricted"
     },
     {
@@ -277,7 +432,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:18.172Z",
+      "fetchedAt": "2026-12-23T14:12:07.686Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -323,111 +478,6 @@
       "updatedAt": "2026-11-24T14:17:00Z"
     },
     {
-      "id": 16318,
-      "code": "senior-java-developer",
-      "title": "Senior Java Fullstack Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16318",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-11T00:30:19.898Z",
-      "status": "ok",
-      "company": {
-        "name": "Capgemini",
-        "website": "https://www.capgemini.com/",
-        "size": null,
-        "about": "With more than 190,000 people, Capgemini is present in over 40 countries and celebrates its 50th Anniversary year in 2017. A global leader in consulting, technology and outsourcing services, the Group reported 2016 global revenues of EUR 12.5 billion. Together with its clients, Capgemini creates and delivers business, technology and digital solutions that fit their needs, enabling them to achieve innovation and competitiveness. A deeply multicultural organization, Capgemini has developed its own way of working, the Collaborative Business ExperienceTM, and draws on Rightshore®, its worldwide delivery model.\n\nA global organization dedicated to the Financial Services Sector.\nFinancial Services Global Business Unit (FS SBU), a network of more than 26,000 professionals in India, US, France, Vietnam and abroad, collaborates with more than 900 clients worldwide - leading banks, insurance and capital market companies- to deliver business and IT solutions.\n\nCapgemini Vietnam is a large office situated on the 2nd floor of Center Point building, 106 Nguyen Van Troi in Phu Nhuan, Ho Chi Minh. At Capgemini Vietnam, in addition to being a trusted provider of web-application services, we deliver IT services to the biggest banks and insurance companies in the world.\n\nYou enjoy a challenge? You have a thirst for knowledge and a desire to be one of the best? Then benefit from the Capgemini culture. At Capgemini, we draw on each other’s capacities and experiences, to inspire and motivate one another."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Software Development",
-        "Fullstack"
-      ],
-      "skills": [
-        "Java",
-        "Spring Boot",
-        "Spring",
-        "Backend"
-      ],
-      "industries": [
-        "Banking",
-        "Finance/Investment",
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "The Hallmark 15 Trần Bạch Đằng, Phường An Khánh, (Thủ Đức)",
-      "openings": 2,
-      "salary": null,
-      "referralBonusVnd": 27000000,
-      "description": "- Analyse business requirements and architecture, design, develop/write code, unit test, implement features that Identify opportunities to improve engineering and Squad’s delivery process.\n- Participate in and provide quality assurance activities, including code reviews, white-box unit testing, test coverage for own work, and test framework maintenance. Debugging and fixing code defects.\n- Take ownership and accountability for production services, including fix on fail, problem investigation, root cause determination and resolution.\n- Participate in delivery of production change and releases, understanding change content, executing change control procedures, appropriate technical and business verifications, and communications.\n- Implement monitoring and alerts.\n- Production Support and rostering as a primary support for critical applications.\n- Maintain Risk Hygiene including vulnerabilities remediation, DB backups, restoration",
-      "requirements": "- Experience with Java React, Spring boot , microservices, SQL Database, CI/CD, Cloud (AWS), React , JavaScript, Github, Jenkins, Harness.\n- Effective English written & verbal communication skills.\n- Work with stakeholders in Agile environment.\n- 7-10 years experience as a Java full stack + AWS.\n- Banking and/or Finance industry exposure.\n- Degree in Computer Science/IT or equivalent\n- Databases Knowledge such as MySQL, PgSQL . Relational DB concepts/ tools/ code connections.\n- React, Apollo client, AWS Experience",
-      "niceToHave": "- Writing well designed, clean, readable and testable code using Java. Understands design patterns and new microservices frameworks.\n- Redesign legacy data flows with modern event publishing and stream processing patterns.\n- Understanding of partitioning message sequencing and error handling.\n- Ability to perform data-related benchmarking, performance analysis, and tuning.",
-      "benefits": "- Competitive salary, health insurance covered for employee and dependents\n- Working on international projects. Professional and dynamic working environment\n- Achieving valuable experience with variety projects, new technologies and hundreds of talents\n- Receiving training opportunities, including many technical seminars and soft skill training courses\n- Good opportunity for promotion through the regular performance review system.\n- Full social insurance\n- 13th-month salary\n- AL: 15 days\n- Working devices provided",
-      "reportTo": "Delivery Lead",
-      "interviewProcess": "Profile screening -> Technical interview with Capgemini -> Technical interview with client",
-      "jdFile": "/uploads/jd/644b6889f6cc457999eba9bfb03385c8_20260916154709.pdf",
-      "updatedAt": "2026-11-16T09:27:00Z"
-    },
-    {
-      "id": 16159,
-      "code": "lead-java-backend-developer",
-      "title": "Lead Java Backend Developer",
-      "url": "https://app.aniday.com/vi/jobs/16159",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-11T00:30:21.521Z",
-      "status": "ok",
-      "company": {
-        "name": "Capgemini",
-        "website": "https://www.capgemini.com/",
-        "size": null,
-        "about": "With more than 190,000 people, Capgemini is present in over 40 countries and celebrates its 50th Anniversary year in 2017. A global leader in consulting, technology and outsourcing services, the Group reported 2016 global revenues of EUR 12.5 billion. Together with its clients, Capgemini creates and delivers business, technology and digital solutions that fit their needs, enabling them to achieve innovation and competitiveness. A deeply multicultural organization, Capgemini has developed its own way of working, the Collaborative Business ExperienceTM, and draws on Rightshore®, its worldwide delivery model.\n\nA global organization dedicated to the Financial Services Sector.\nFinancial Services Global Business Unit (FS SBU), a network of more than 26,000 professionals in India, US, France, Vietnam and abroad, collaborates with more than 900 clients worldwide - leading banks, insurance and capital market companies- to deliver business and IT solutions.\n\nCapgemini Vietnam is a large office situated on the 2nd floor of Center Point building, 106 Nguyen Van Troi in Phu Nhuan, Ho Chi Minh. At Capgemini Vietnam, in addition to being a trusted provider of web-application services, we deliver IT services to the biggest banks and insurance companies in the world.\n\nYou enjoy a challenge? You have a thirst for knowledge and a desire to be one of the best? Then benefit from the Capgemini culture. At Capgemini, we draw on each other’s capacities and experiences, to inspire and motivate one another."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Backend"
-      ],
-      "skills": [
-        "Spring Boot",
-        "Spring",
-        "Java",
-        "Backend"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "The Hallmark 15 Trần Bạch Đằng, Phường An Khánh, (Thủ Đức)",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 45000000,
-      "description": "About the Role/position\nIn this role, you will a Lead Java backend developer of a team. You will help Java back-end team and work in project team with other sub-teams (front-end, mobile, DevOps, BA) and partner closely with our clients on a wide variety of collaborative and innovative engagements. One should be a phenomenal teammate with a forward-thinking mindset, ability and confidence to challenge the status quo to define future visions.\nResponsibilities:\n- Translate application User Stories into functional applications\n- Design, build, and maintain efficient, reusable, reliable, testable and secure Java code\n- Design and build API following microservices principles\n- Ensure the best possible performance, quality, and responsiveness of the applications\n- Identify bottlenecks and bugs, and find solutions to fix issues\n- Help team to maintain code quality, organization, and automatization\n- Lead and mentor backend team members, overseeing task allocation, code reviews, and technical guidance",
-      "requirements": "Primary Skills:\n- Language: Java, SQL\n- Frameworks: SpringMVC, SpringBoot, Hibernate, Junit, Mockito\n- API specification: Spectral, Swagger\n- Java API Security: Authentication, Authorization, common security standards\n- Database: SQL server, MariaDB, MySQL, PostgreSQL\n- Tools: Gradle, Maven, GIT, JIRA/Confluence\n- At least basic knowledge of AWS Cloud and deployment\nSecondary Skills:\n- Basic of advanced knowledge of an alternate cloud provider (AWS, GCP…)\n- Kubernetes on one cloud provider\n- CI/CD tools (Harness, Jenkins)\n- BS/MS degree in Computer Science, Engineering or a related subject\n- Good English communication is a must\n- Minimum 7+ years of relevant experience primarily in Java backend development\n- Proven experience leading a backend development team, including hands-on mentorship and driving technical standards across the squad\n- Proficient in Java, with a good knowledge of its ecosystems\n- Proficient in writing efficient, reusable, reliable, testable and secure Java code\n- Excellent in popular Java frameworks: Spring MVC, Spring Boot, Hibernate\n- Familiarity with concepts of MVC, JDBC, and RESTful, micro service\n- Familiarity with security aspects of backend API: authentication, authorization, OAuth, OpenID, JWT, SAML, SSO\n- Object Oriented analysis and design using common design patterns\n- Familiarity with common integration patterns: REST, Messaging, Streaming, SOAP\n- Knowledge of concurrency patterns in Java\n- Excellent knowledge of Relational Databases, SQL and ORM technologies (JPA2, Hibernate)\n- Proficient understanding of code versioning tools, such as Git\n- Familiarity with build tools such as Gradle, Maven, Ant\n- Familiarity with other languages for backend is a plus: NodeJS, dotNET, Kotlin\n- Knowledge of the business domains is a plus: Insurance (Life/Non-life), Banking\n- Experience working in an agile team, practicing Scrum, Kanban\n- Good communication skills, interpersonal and teamworking skills\n- Pro-active and flexible working approach\n- Team-player with experience working with international and multi-functional teams\n- Self-development skills to keep up to date with fast-changing trends",
-      "niceToHave": "- Familiarity with continuous integration and basic cloud services on one cloud provider is a plus",
-      "benefits": "- Competitive salary, health insurance covered for employee and dependents\n- Working on international projects. Professional and dynamic working environment\n- Achieving valuable experience with variety projects, new technologies and hundreds of talents\n- Receiving training opportunities, including many technical seminars and soft skill training courses\n- Good opportunity for promotion through the regular performance review system.\n- Full social insurance\n- 13th-month salary\n- AL: 15 days\n- Working devices provided",
-      "reportTo": "Delivery Lead",
-      "interviewProcess": "Profile screening -> Technical interview with Capgemini -> Technical interview with client",
-      "jdFile": "/uploads/jd/e39c3b8811214a9997ab028a21b57a46_20260114082147.pdf",
-      "updatedAt": "2026-11-16T09:27:00Z"
-    },
-    {
       "id": 16493,
       "code": "technical-support",
       "title": "Chuyên viên hỗ trợ kỹ thuật",
@@ -435,7 +485,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:23.011Z",
+      "fetchedAt": "2026-12-23T14:12:09.602Z",
       "status": "ok",
       "company": {
         "name": "Khóa Cửa Homekit",
@@ -487,7 +537,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-11T00:30:24.475Z",
+      "fetchedAt": "2026-12-23T14:12:10.902Z",
       "status": "ok",
       "company": {
         "name": "GMO Holdings",
@@ -541,7 +591,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-11T00:30:25.907Z",
+      "fetchedAt": "2026-12-23T14:12:12.235Z",
       "status": "ok",
       "company": {
         "name": "GMO Holdings",
@@ -587,30 +637,6 @@
       "updatedAt": "2026-11-17T03:07:00Z"
     },
     {
-      "id": 16339,
-      "code": "copy-of-machine-learning-engineer",
-      "title": "Applied AI Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16339",
-      "locations": [
-        "Ha Noi",
-        "Da Nang"
-      ],
-      "fetchedAt": "2026-12-11T00:30:27.352Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16336,
-      "code": "copy-of-associate-product-manager-marketplace",
-      "title": "Machine Learning Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16336",
-      "locations": [
-        "Ha Noi",
-        "Da Nang"
-      ],
-      "fetchedAt": "2026-12-11T00:30:27.352Z",
-      "status": "restricted"
-    },
-    {
       "id": 16174,
       "code": "copy-of-senior-frontend-reactjs-developer",
       "title": "Technical Lead (SaaS Core Platform)",
@@ -619,7 +645,7 @@
         "Ha Noi",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-11T00:30:27.352Z",
+      "fetchedAt": "2026-12-23T14:12:13.767Z",
       "status": "restricted"
     },
     {
@@ -630,7 +656,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:27.352Z",
+      "fetchedAt": "2026-12-23T14:12:13.767Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -679,7 +705,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:28.869Z",
+      "fetchedAt": "2026-12-23T14:12:15.037Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -693,12 +719,12 @@
         "Senior (5-10 YOE)"
       ],
       "roles": [
-        "Product Management",
-        "Business Analyst"
-      ],
-      "skills": [
         "Business Analyst",
         "Product Management"
+      ],
+      "skills": [
+        "Product Management",
+        "Business Analyst"
       ],
       "industries": [
         "High Technology (IT",
@@ -712,14 +738,14 @@
       "openings": 1,
       "salary": null,
       "referralBonusVnd": 30000000,
-      "description": "- Work closely with stakeholders to gather, analyze, and document business requirements.\n- Translate business requirements into functional specifications and user stories.\n- Collaborate with developers and QA teams to ensure product delivery meets business goals.\n- Act as a Product Owner in Agile teams: maintain and prioritize product backlog, define acceptance criteria, and align deliverables with business needs.\n- Conduct market and competitor analysis to identify trends and opportunities.\n- Evaluate business processes, identify gaps, and propose solutions for improvement.\n- Prepare reports and presentations for senior management, providing data-driven insights.",
-      "requirements": "- Bachelor’s degree in Business, IT, Economics, or related field.\n- At least 5 years of experience as a Business Analyst, with a minimum of 2 years working as a Product Owner.\n- Skills: product workshop\n- Preferred domain: digital transformation\n- Strong understanding of software development lifecycle (SDLC) and Agile methodologies.\n- Excellent problem-solving and critical-thinking skills.\n- Strong interpersonal and communication skills to work effectively with cross- functional teams.\n- Proficiency in tools such as JIRA, Confluence, and MS Office.\n- Strong analytical skills with the ability to interpret complex datasets.",
-      "niceToHave": "- Professional certifications such as CBAP, CSPO, or PMI-PBA are a plus.",
+      "description": "- Work closely with stakeholders to gather, analyze, and document business requirements.\n- Translate business requirements into functional specifications and user stories.\n- Collaborate with developers and QA teams to ensure product delivery meets business goals.\n- Act as a Product Owner in Agile teams: maintain and prioritize product backlog, define acceptance criteria, and align deliverables with business needs.\n- Conduct market and competitor analysis to identify trends and opportunities.\n- Evaluate business processes, identify gaps, and propose solutions for improvement.\n- Prepare reports and presentations for senior management, providing data-driven insights.\n- Own the product vision and roadmap; prioritize features based on business value/ROI and define clear success criteria together with business owners.\n- Define system integration and data flow requirements with internal and external systems (APIs, third-party platforms).",
+      "requirements": "- Bachelor’s degree in Business, IT, Economics, or related field.\n- At least 5 years of experience as a Business Analyst, with a minimum of 2 years working as a Product Owner.\n- Skills: product workshop (proven experience designing and facilitating workshops to align stakeholders on product vision, scope, and priorities).\n- Preferred domain: digital transformation\n- Strong understanding of software development lifecycle (SDLC) and Agile methodologies.\n- Excellent problem-solving and critical-thinking skills.\n- Strong interpersonal and communication skills to work effectively with cross- functional teams.\n- Proficiency in tools such as JIRA, Confluence, and MS Office.\n- Strong analytical skills with the ability to interpret complex datasets.",
+      "niceToHave": "- Professional certifications such as CBAP, CSPO, or PMI-PBA are a plus.\n- Experience working in products that operate under multiple regulatory requirements (e.g., compliance, data privacy).\n- Experience with large-scale products (e.g., high user volume, large transaction volume, or many integrated systems).",
       "benefits": "ST Engineering is one of Asia's largest defense and engineering groups. It has also diversified over the years, and now supplies both military customers and commercial ones in over 100 countries, which cover its four core businesses -- aerospace, land systems, electronics and marine.\n\n- Meal allowance & transportation allowance\n- Laptop\n- 100% salary from probation\n- Training from probation\n- Free learning of all courses on LinkedIn e-learning\n- Private insurance for employees from probation\n- SHUI is paid on total Gross Base salary\n- Annual performance review\n- Annual salary review\n- Lots of periodic company gatherings and events.",
       "reportTo": "Delivery Manager",
       "interviewProcess": "HR Meeting (Online) + Technical Offline Interview",
       "jdFile": "/uploads/jd/3b408812f9d740f88e1cdd1f65248a07_20250910040419.pdf",
-      "updatedAt": "2026-11-06T03:18:00Z"
+      "updatedAt": "2026-12-21T07:32:00Z"
     },
     {
       "id": 16422,
@@ -729,7 +755,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:30.401Z",
+      "fetchedAt": "2026-12-23T14:12:16.450Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -771,7 +797,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:31.791Z",
+      "fetchedAt": "2026-12-23T14:12:17.841Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -820,7 +846,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:33.273Z",
+      "fetchedAt": "2026-12-23T14:12:19.113Z",
       "status": "restricted"
     },
     {
@@ -831,7 +857,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:33.273Z",
+      "fetchedAt": "2026-12-23T14:12:19.113Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -883,7 +909,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:34.951Z",
+      "fetchedAt": "2026-12-23T14:12:20.684Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -934,7 +960,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-11T00:30:36.406Z",
+      "fetchedAt": "2026-12-23T14:12:22.175Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -982,7 +1008,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:37.852Z",
+      "fetchedAt": "2026-12-23T14:12:23.435Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1032,7 +1058,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:39.511Z",
+      "fetchedAt": "2026-12-23T14:12:24.774Z",
       "status": "restricted"
     },
     {
@@ -1043,7 +1069,7 @@
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-11T00:30:39.511Z",
+      "fetchedAt": "2026-12-23T14:12:24.774Z",
       "status": "ok",
       "company": {
         "name": "Panasonic Corporation",
@@ -1093,7 +1119,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:41.027Z",
+      "fetchedAt": "2026-12-23T14:12:26.262Z",
       "status": "restricted"
     },
     {
@@ -1104,7 +1130,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:41.027Z",
+      "fetchedAt": "2026-12-23T14:12:26.262Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1147,107 +1173,6 @@
       "updatedAt": "2026-10-20T09:36:00Z"
     },
     {
-      "id": 16374,
-      "code": "dwdmtransmission-engineer",
-      "title": "DWDM Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16374",
-      "locations": [
-        "Ho Chi Minh",
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-11T00:30:42.474Z",
-      "status": "ok",
-      "company": {
-        "name": "Huawei Vietnam",
-        "website": "https://www.huawei.com/vn/",
-        "size": null,
-        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)",
-        "Middle (3-5 YOE)"
-      ],
-      "roles": [
-        "Engineering"
-      ],
-      "skills": [
-        "Network Operations",
-        "Network Operations"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "15th Floor, Taisei Square, 289 Khuat Duy Tien St, Hanoi",
-      "openings": 5,
-      "salary": null,
-      "referralBonusVnd": 30000000,
-      "description": "- Plan, deploy, and maintain DWDM, OTN, NMS transmission systems in core and metro networks.\n- Perform commissioning, integration, cut-over, and acceptance testing for DWDM equipment.\n- Monitor and optimize network performance, ensuring high availability and low latency.\n- Troubleshoot transmission issues, perform root-cause analysis, and coordinate with operator for resolution.\n- Support capacity planning and migration projects to meet growing bandwidth demands.\n- Document network designs, maintenance activities, and troubleshooting procedures.\n- Collaborate with cross-functional teams (IP Core/Metro, GPON) for end-to-end service delivery.",
-      "requirements": "- Education Background Requirements: Bachelor or higher, major: Telecommunications technology, or related fields.\n- Hands-on experience (3-7 years of experience) with DWDM/OTN equipment (Huawei OSN 9800/8800/1800, etc. or similar).\n- Strong understanding of optical transmission technologies (DWDM, OTN, ROADM, EDFA, RAMAN, ASON, CDCF, coherent optics).\n- Experience with NMS platforms (Huawei U2000/NCE-T, etc.).\n- Able to communicate effectively in English both spoken and written\n- Family with Microsoft office, Excel, Power point\n- Ability to adapt quickly to changing environments and manage parallel time-critical tasks\n- Ability to multi-task in a fast-paced environment\n- Ability to Travel as needed",
-      "niceToHave": "- Huawei HCIP-Transmission or HCIE-Transmission.\n- Optical networking certifications (e.g., Ciena, Nokia).",
-      "benefits": "- Monday to Friday (08:30-18:00).\n- Short term and long-term award\n- Huawei online and offline aboard training.\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities.\n- Cultural and sports activities, taking care of employees health and life are organized periodically...",
-      "reportTo": "Head of Department",
-      "interviewProcess": "1-2 rounds with the department and HR (same day)",
-      "jdFile": "/uploads/jd/d31b57bd9f3c48edb344fc730a59c6e5_20261005112032.pdf",
-      "updatedAt": "2026-10-21T04:34:00Z"
-    },
-    {
-      "id": 16370,
-      "code": "ip-engineer",
-      "title": "IP Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16370",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-11T00:30:43.775Z",
-      "status": "ok",
-      "company": {
-        "name": "Huawei Vietnam",
-        "website": "https://www.huawei.com/vn/",
-        "size": null,
-        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)",
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Engineering"
-      ],
-      "skills": [
-        "Network Programming",
-        "Network Security"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "15th Floor, Taisei Square Hanoi, 289 Khuat Duy Tien street, Dai Mo Ward, Ha Noi",
-      "openings": 5,
-      "salary": null,
-      "referralBonusVnd": 30000000,
-      "description": "- Design, implement Huawei enterprise network solutions (Backbone, Metro, WAN, SRV6, DCN).\n- Provide technical support for post-sales activities, including Design, deployment and migration.\n- Perform installation, configuration, commissioning, and troubleshooting of Huawei enterprise products (Router, Switches, iMaster NCE, etc.).\n- Proficient in core IP routing protocols, including OSPF, IS-IS, and BGP.\n- Capable of solution design, deployment, and service migration based on the aforementioned IP protocols.\n- Support enterprise customers in incident response, problem resolution, and performance tuning.\n- Collaborate with R&D and GTAC teams for complex issue escalation and product improvements.\n- Conduct training, workshops, and knowledge transfer sessions for customers and partners.\n- Prepare and maintain technical documentation, including design guides, operation manuals, and change records.",
-      "requirements": "- Bachelor or higher, major: Telecommunications technology, or related fields.\n- 3–5 years of experience in enterprise networking or security solutions.\n- Solid knowledge of routing, switching, wireless, and security technologies.\n- Familiar with network automation and SDN platforms.\n- Ability to perform complex troubleshooting and root cause analysis.\n- Able to communicate effectively in English both speaking and writing.\n- Familiar with Microsoft office, Excel, Power point.\n- Ability to adapt quickly to changing environments and manage parallel time-critical tasks.\n- Ability to multi-task in a fast-paced environment.\n- Ability to Travel as needed.",
-      "niceToHave": "- Huawei iMaster NCE is a plus.",
-      "benefits": "- Monday to Friday (08:30-18:00).\n- Short term and long-term award.\n- Huawei online and offline aboard training.\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities.\n- Cultural and sports activities, taking care of employees health and life are organized periodically.",
-      "reportTo": "Head of Department",
-      "interviewProcess": "1-2 rounds with the department and HR (same day)",
-      "jdFile": "/uploads/jd/f86804b7fe5d483ca065fbe8bcc66ee9_20261005103544.pdf",
-      "updatedAt": "2026-10-21T04:34:00Z"
-    },
-    {
       "id": 16364,
       "code": "ai-solution-specialist",
       "title": "AI Solutions Specialist",
@@ -1255,7 +1180,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.111Z",
+      "fetchedAt": "2026-12-23T14:12:27.623Z",
       "status": "restricted"
     },
     {
@@ -1266,7 +1191,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.112Z",
+      "fetchedAt": "2026-12-23T14:12:27.623Z",
       "status": "restricted"
     },
     {
@@ -1277,7 +1202,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.112Z",
+      "fetchedAt": "2026-12-23T14:12:27.623Z",
       "status": "restricted"
     },
     {
@@ -1288,7 +1213,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.112Z",
+      "fetchedAt": "2026-12-23T14:12:27.623Z",
       "status": "restricted"
     },
     {
@@ -1299,7 +1224,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.112Z",
+      "fetchedAt": "2026-12-23T14:12:27.623Z",
       "status": "restricted"
     },
     {
@@ -1310,7 +1235,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.112Z",
+      "fetchedAt": "2026-12-23T14:12:27.623Z",
       "status": "restricted"
     },
     {
@@ -1321,8 +1246,46 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.112Z",
-      "status": "restricted"
+      "fetchedAt": "2026-12-23T14:12:27.623Z",
+      "status": "ok",
+      "company": {
+        "name": "Ricoh Vietnam",
+        "website": "https://www.ricoh.com.vn",
+        "size": null,
+        "about": "Ricoh Vietnam - Digital Services Company\nRicoh empowers digital workplaces using innovative technologies and services enabling individuals to work smarter. Headquartered in Tokyo, Ricoh Group was established in 1936 and operates in approximately 200 countries and regions.\n\nRicoh Vietnam has been in the Vietnam market since 2011 and is a subsidiary of Ricoh Group. Today, we’re creating agile work experiences, bringing teams together wherever work is done. As a Digital Services Company, we provide a range of services including:\n\n1/ Hybrid Workplace\n2/ Workflow & Automation\n3/ Cloud & IT Infrastructure\n4/ Cybersecurity"
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Middle (3-5 YOE)",
+        "Senior (5-10 YOE)"
+      ],
+      "roles": [
+        "Software Development",
+        "Consultant"
+      ],
+      "skills": [],
+      "industries": [
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "Vietnamese",
+        "English"
+      ],
+      "address": "Tầng 17, E.Town Central, số 11 Đoàn Văn Bơ, Phường Xóm Chiếu, TP. Hồ Chí Minh, Việt Nam; Tầng 3, TOONG – Indochina Plaza Hanoi, số 241 Xuân Thủy, Quận Cầu Giấy, Hà Nội, Việt Nam",
+      "openings": 1,
+      "salary": null,
+      "referralBonusVnd": 28000000,
+      "description": "Chịu trách nhiệm tư vấn, thiết kế và phát triển các giải pháp Auto ID, Barcode, RFID và\nTraceability cho khách hàng trong lĩnh vực sản xuất, kho vận và logistics. Vị trí này kết hợp giữa\nnăng lực kinh doanh và kỹ thuật nhằm phân tích quy trình vận hành của khách hàng, so sánh và\nđề xuất giải pháp tối ưu giúp nâng cao hiệu quả sản xuất, quản lý hàng tồn kho, truy xuất nguồn\ngốc và chuyển đổi số nhà máy\n\n- 1. Tư vấn giải pháp trước bán hàng\n\t• Khảo sát hiện trạng vận hành tại nhà máy sản xuất, kho hàng và trung tâm logistics.\n\t• Phân tích yêu cầu nghiệp vụ của khách hàng liên quan đến: Quản lý nguyên vật liệu, WIP (Work In Process), Thành phẩm, Quản lý tài sản, Truy xuất nguồn gốc (Traceability), Quản lý kho và logistics.\n\t• Thiết kế và tư vấn giải pháp Auto ID & Barcode phù hợp với từng mô hình sản xuất.\n\t• Thực hiện Demo, Proof of Concept (POC) và trình bày giải pháp cho khách hàng.\n\t• Xây dựng tài liệu đề xuất giải pháp (Proposal), sơ đồ vận hành và tài liệu kỹ thuật.\n- 2. Đánh giá Kỹ thuật và Thiết kế Giải pháp\n\t• Đánh giá và so sánh các công nghệ: Barcode 1D/2D, RFID, QR Code, Machine Vision, Mobile Computing, Labeling & Printing Solutions.\n\t• Đề xuất phương án tối ưu giữa hiệu quả vận hành, chi phí đầu tư và khả năng mở rộng.\n\t• Tích hợp giải pháp với: ERP, MES, WMS, SAP, Oracle, Microsoft Dynamics.\n\t• Hỗ trợ triển khai và xử lý các vấn đề kỹ thuật phát sinh cùng với sales và các đối tác.\n- 3. Các tư vấn về chuyên môn\n\t• Tư vấn, test mẫu để đánh giá chất lượng các sản phẩm khác nhau.\n\t• Hỗ trợ sales các vấn đề khiếu nại liên quan kỹ thuật và chất lượng sản phẩm ribbon (core business).\n\t• Có khả năng tư vấn và lựa chọn thiết bị, vật tư in ấn phù hợp với môi trường sản xuất.",
+      "requirements": "- Học vấn: Tốt nghiệp Đại học chuyên ngành: Công nghệ Thông tin, Điện tử Viễn thông, Tự động hóa, Kỹ thuật Công nghiệp, Quản trị Kinh doanh hoặc các ngành liên quan.\n- Kinh nghiệm: Tối thiểu 3-5 năm kinh nghiệm trong lĩnh vực: Auto ID, Barcode, RFID, Industrial Solutions, Manufacturing Solutions.\n- Có kinh nghiệm làm việc với nhà máy sản xuất là lợi thế lớn.\n- Đã tham gia tư vấn hoặc triển khai các dự án Barcode/RFID/Traceability.\n- Có kinh nghiệm với các dòng máy in mã vạch công nghiệp, máy quét mã vạch và thiết bị di động công nghiệp.",
+      "niceToHave": "- Experience in IT and digital service knowledge.",
+      "benefits": "- Làm việc trong môi trường quốc tế, năng động và thân thiện\n- Chế độ lương và phụ cấp hấp dẫn\n- Đóng bảo hiểm theo quy định của Luật Lao động Việt Nam & bảo hiểm tai nạn/sức khỏe bổ sung\n- Lương tháng 13 và xét tăng lương hàng năm\n- Các phúc lợi khác và chế độ du lịch cùng công ty\n- Cơ hội học hỏi và nâng cao kỹ năng theo tiêu chuẩn quốc tế\n- Cơ hội thăng tiến và phát triển",
+      "reportTo": "Sales Manager",
+      "interviewProcess": "- 1st round: JKA Sales Manager - 2nd round: Sales General Manager",
+      "jdFile": "/uploads/jd/4549b357f9554998b1ea364109c59f36_20261002104214.pdf",
+      "updatedAt": "2026-12-16T07:36:00Z"
     },
     {
       "id": 13388,
@@ -1332,7 +1295,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:45.112Z",
+      "fetchedAt": "2026-12-23T14:12:29.049Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1381,7 +1344,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:46.584Z",
+      "fetchedAt": "2026-12-23T14:12:30.348Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1429,7 +1392,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:48.763Z",
+      "fetchedAt": "2026-12-23T14:12:31.696Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1478,7 +1441,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:50.158Z",
+      "fetchedAt": "2026-12-23T14:12:33.036Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1524,7 +1487,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:51.456Z",
+      "fetchedAt": "2026-12-23T14:12:34.354Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1574,7 +1537,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:52.992Z",
+      "fetchedAt": "2026-12-23T14:12:35.993Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1620,7 +1583,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:54.575Z",
+      "fetchedAt": "2026-12-23T14:12:37.470Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1664,55 +1627,6 @@
       "updatedAt": "2026-08-27T03:33:00Z"
     },
     {
-      "id": 15896,
-      "code": "product-specialist",
-      "title": "Product Specialist",
-      "url": "https://app.aniday.com/vi/jobs/15896",
-      "locations": [
-        "Ha Noi"
-      ],
-      "fetchedAt": "2026-12-11T00:30:55.950Z",
-      "status": "ok",
-      "company": {
-        "name": "Việt Nét Distribution",
-        "website": "https://vietnetco.vn/",
-        "size": null,
-        "about": "Founded in 2011, VIETNET Distribution JSC is a professional distributor for many leading technology companies in the world with a team of well-trained personnel and a scientifically organized company. VIETNET has built its reputation as a reputable Distributor, recognized by the market, and highly appreciated by many technology companies, especially in the field of information security. In addition to the headquarters in Ho Chi Minh (Vietnam), the company has offices in Hanoi (Vietnam), Kuala Lumpur and Penang, and sales representatives in some countries in the ASEAN region."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)",
-        "Junior (1-3 YOE)"
-      ],
-      "roles": [
-        "Technical Sales",
-        "Developer"
-      ],
-      "skills": [],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English",
-        "Vietnamese"
-      ],
-      "address": "Tầng 9, CIC Tower, số 2 Nguyễn Thị Duệ, P. Yên Hòa, Hà Nội",
-      "openings": 4,
-      "salary": null,
-      "referralBonusVnd": 18000000,
-      "description": "-Triển khai các giải pháp, sản phẩm trong phạm vi công ty phân phối.\n-Thực hiện các buổi chuyển giao công nghệ cho khách hàng/ đối tác.\n-Tham gia hỗ trợ kỹ thuật cho khách hàng khi có sự cố hay các vấn\nđề phát sinh liên quan đến sản phẩm mà công ty cung cấp.\n-Phối hợp với Presales thực hiện demo/ Proof-Of-Concept (POC) sản phẩm, giải pháp.\n-Hỗ trợ trình bày giải pháp kỹ thuật/ workshop theo yêu cầu\n-Nghiên cứu, tìm hiểu các sản phẩm mới theo sự phân công từ\nTrưởng Bộ Phận Kỹ Thuật.\nThực hiện các công việc khác theo sự phân công từ Trưởng Bộ Phận Kỹ Thuật",
-      "requirements": "-Tốt nghiệp Đại Học/ Cao Đẳng chuyên ngành công nghệ thông tin,\nkhoa học máy tính hoặc có chứng chỉ tương đương.\n-Có kiến thức vững chắc về thiết kế kiến trúc bảo mật mạng & hệ\nthống, mô hình OSI, TCP/IP, các giao thức truyền thông mạng và an ninh thông tin.\n-Có 2-3 năm kinh nghiệm triển khai các giải pháp bảo mật, đặc biệt là Firewall và DDoS Protection.\n-Khả năng cộng tác/ làm việc nhóm hiệu quả, nhưng hoàn toàn có thể hoàn thành công việc độc lập.\n-Kỹ năng giao tiếp tiếng Anh: tương đương TOEIC 500 hoặc trở lên\n+ Đọc & Nghe: Khá trở lên.\n+ Nói & Viết: Trung bình trở lên.",
-      "niceToHave": "- Kinh nghiệm làm tại các công ty với solutions tương tự là điểm cộng lớn",
-      "benefits": "-Package: 13 – 16 tháng lương;\n-Được đào tạo bài bản, tài trợ toàn bộ chi phí để học và thi các chứng chỉ chuyên ngành;\n-Có môi trường để thực hành chuyên môn;\n-Thời gian làm việc linh động;\n-Môi trường làm việc chuyên nghiệp, năng động;\n- Du lịch trong và ngoài nước hàng năm.",
-      "reportTo": null,
-      "interviewProcess": "2 vòng",
-      "jdFile": "/uploads/jd/a7fbc62d7e8343768e57ea9fe85ead8e_20260508070503.pdf",
-      "updatedAt": "2026-05-12T08:23:00Z"
-    },
-    {
       "id": 15851,
       "code": "electrical-control-engineer-k-su-tu-dong-hoa",
       "title": "Electrical Control Engineer (Malaysian Chinese)",
@@ -1720,7 +1634,7 @@
       "locations": [
         "Bac Ninh"
       ],
-      "fetchedAt": "2026-12-11T00:30:57.413Z",
+      "fetchedAt": "2026-12-23T14:12:39.098Z",
       "status": "ok",
       "company": {
         "name": "Colibri Technologies",
@@ -1770,7 +1684,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:30:58.720Z",
+      "fetchedAt": "2026-12-23T14:12:40.362Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1820,7 +1734,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:00.339Z",
+      "fetchedAt": "2026-12-23T14:12:41.643Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -1871,7 +1785,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:01.766Z",
+      "fetchedAt": "2026-12-23T14:12:42.977Z",
       "status": "ok",
       "company": {
         "name": "Mindlab AI",
@@ -1920,19 +1834,113 @@
       "locations": [
         "Remote"
       ],
-      "fetchedAt": "2026-12-11T00:31:03.260Z",
+      "fetchedAt": "2026-12-23T14:12:44.254Z",
       "status": "restricted"
     },
     {
-      "id": 16512,
-      "code": "technical-lead",
-      "title": "Technical Lead",
-      "url": "https://app.aniday.com/vi/jobs/16512",
+      "id": 16318,
+      "code": "senior-java-developer",
+      "title": "Senior Java Fullstack Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16318",
       "locations": [
-        "Japan"
+        "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:03.260Z",
-      "status": "restricted"
+      "fetchedAt": "2026-12-23T14:12:44.254Z",
+      "status": "ok",
+      "company": {
+        "name": "Capgemini",
+        "website": "https://www.capgemini.com/",
+        "size": null,
+        "about": "With more than 190,000 people, Capgemini is present in over 40 countries and celebrates its 50th Anniversary year in 2017. A global leader in consulting, technology and outsourcing services, the Group reported 2016 global revenues of EUR 12.5 billion. Together with its clients, Capgemini creates and delivers business, technology and digital solutions that fit their needs, enabling them to achieve innovation and competitiveness. A deeply multicultural organization, Capgemini has developed its own way of working, the Collaborative Business ExperienceTM, and draws on Rightshore®, its worldwide delivery model.\n\nA global organization dedicated to the Financial Services Sector.\nFinancial Services Global Business Unit (FS SBU), a network of more than 26,000 professionals in India, US, France, Vietnam and abroad, collaborates with more than 900 clients worldwide - leading banks, insurance and capital market companies- to deliver business and IT solutions.\n\nCapgemini Vietnam is a large office situated on the 2nd floor of Center Point building, 106 Nguyen Van Troi in Phu Nhuan, Ho Chi Minh. At Capgemini Vietnam, in addition to being a trusted provider of web-application services, we deliver IT services to the biggest banks and insurance companies in the world.\n\nYou enjoy a challenge? You have a thirst for knowledge and a desire to be one of the best? Then benefit from the Capgemini culture. At Capgemini, we draw on each other’s capacities and experiences, to inspire and motivate one another."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Senior (5-10 YOE)"
+      ],
+      "roles": [
+        "Software Development",
+        "Fullstack"
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Spring",
+        "Backend"
+      ],
+      "industries": [
+        "Banking",
+        "Finance/Investment",
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "The Hallmark 15 Trần Bạch Đằng, Phường An Khánh, (Thủ Đức)",
+      "openings": 2,
+      "salary": null,
+      "referralBonusVnd": 27000000,
+      "description": "- Analyse business requirements and architecture, design, develop/write code, unit test, implement features that Identify opportunities to improve engineering and Squad’s delivery process.\n- Participate in and provide quality assurance activities, including code reviews, white-box unit testing, test coverage for own work, and test framework maintenance. Debugging and fixing code defects.\n- Take ownership and accountability for production services, including fix on fail, problem investigation, root cause determination and resolution.\n- Participate in delivery of production change and releases, understanding change content, executing change control procedures, appropriate technical and business verifications, and communications.\n- Implement monitoring and alerts.\n- Production Support and rostering as a primary support for critical applications.\n- Maintain Risk Hygiene including vulnerabilities remediation, DB backups, restoration",
+      "requirements": "- Experience with Java React, Spring boot , microservices, SQL Database, CI/CD, Cloud (AWS), React , JavaScript, Github, Jenkins, Harness.\n- Effective English written & verbal communication skills.\n- Work with stakeholders in Agile environment.\n- 7-10 years experience as a Java full stack + AWS.\n- Banking and/or Finance industry exposure.\n- Degree in Computer Science/IT or equivalent\n- Databases Knowledge such as MySQL, PgSQL . Relational DB concepts/ tools/ code connections.\n- React, Apollo client, AWS Experience",
+      "niceToHave": "- Writing well designed, clean, readable and testable code using Java. Understands design patterns and new microservices frameworks.\n- Redesign legacy data flows with modern event publishing and stream processing patterns.\n- Understanding of partitioning message sequencing and error handling.\n- Ability to perform data-related benchmarking, performance analysis, and tuning.",
+      "benefits": "- Competitive salary, health insurance covered for employee and dependents\n- Working on international projects. Professional and dynamic working environment\n- Achieving valuable experience with variety projects, new technologies and hundreds of talents\n- Receiving training opportunities, including many technical seminars and soft skill training courses\n- Good opportunity for promotion through the regular performance review system.\n- Full social insurance\n- 13th-month salary\n- AL: 15 days\n- Working devices provided",
+      "reportTo": "Delivery Lead",
+      "interviewProcess": "Profile screening -> Technical interview with Capgemini -> Technical interview with client",
+      "jdFile": "/uploads/jd/644b6889f6cc457999eba9bfb03385c8_20260916154709.pdf",
+      "updatedAt": "2026-12-22T04:12:00Z"
+    },
+    {
+      "id": 16159,
+      "code": "lead-java-backend-developer",
+      "title": "Lead Java Backend Developer",
+      "url": "https://app.aniday.com/vi/jobs/16159",
+      "locations": [
+        "Ho Chi Minh"
+      ],
+      "fetchedAt": "2026-12-23T14:12:46.082Z",
+      "status": "ok",
+      "company": {
+        "name": "Capgemini",
+        "website": "https://www.capgemini.com/",
+        "size": null,
+        "about": "With more than 190,000 people, Capgemini is present in over 40 countries and celebrates its 50th Anniversary year in 2017. A global leader in consulting, technology and outsourcing services, the Group reported 2016 global revenues of EUR 12.5 billion. Together with its clients, Capgemini creates and delivers business, technology and digital solutions that fit their needs, enabling them to achieve innovation and competitiveness. A deeply multicultural organization, Capgemini has developed its own way of working, the Collaborative Business ExperienceTM, and draws on Rightshore®, its worldwide delivery model.\n\nA global organization dedicated to the Financial Services Sector.\nFinancial Services Global Business Unit (FS SBU), a network of more than 26,000 professionals in India, US, France, Vietnam and abroad, collaborates with more than 900 clients worldwide - leading banks, insurance and capital market companies- to deliver business and IT solutions.\n\nCapgemini Vietnam is a large office situated on the 2nd floor of Center Point building, 106 Nguyen Van Troi in Phu Nhuan, Ho Chi Minh. At Capgemini Vietnam, in addition to being a trusted provider of web-application services, we deliver IT services to the biggest banks and insurance companies in the world.\n\nYou enjoy a challenge? You have a thirst for knowledge and a desire to be one of the best? Then benefit from the Capgemini culture. At Capgemini, we draw on each other’s capacities and experiences, to inspire and motivate one another."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Senior (5-10 YOE)"
+      ],
+      "roles": [
+        "Backend"
+      ],
+      "skills": [
+        "Spring Boot",
+        "Spring",
+        "Java",
+        "Backend"
+      ],
+      "industries": [
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "The Hallmark 15 Trần Bạch Đằng, Phường An Khánh, (Thủ Đức)",
+      "openings": 1,
+      "salary": null,
+      "referralBonusVnd": 45000000,
+      "description": "About the Role/position\nIn this role, you will a Lead Java backend developer of a team. You will help Java back-end team and work in project team with other sub-teams (front-end, mobile, DevOps, BA) and partner closely with our clients on a wide variety of collaborative and innovative engagements. One should be a phenomenal teammate with a forward-thinking mindset, ability and confidence to challenge the status quo to define future visions.\nResponsibilities:\n- Translate application User Stories into functional applications\n- Design, build, and maintain efficient, reusable, reliable, testable and secure Java code\n- Design and build API following microservices principles\n- Ensure the best possible performance, quality, and responsiveness of the applications\n- Identify bottlenecks and bugs, and find solutions to fix issues\n- Help team to maintain code quality, organization, and automatization\n- Lead and mentor backend team members, overseeing task allocation, code reviews, and technical guidance",
+      "requirements": "Primary Skills:\n- Language: Java, SQL\n- Frameworks: SpringMVC, SpringBoot, Hibernate, Junit, Mockito\n- API specification: Spectral, Swagger\n- Java API Security: Authentication, Authorization, common security standards\n- Database: SQL server, MariaDB, MySQL, PostgreSQL\n- Tools: Gradle, Maven, GIT, JIRA/Confluence\n- At least basic knowledge of AWS Cloud and deployment\nSecondary Skills:\n- Basic of advanced knowledge of an alternate cloud provider (AWS, GCP…)\n- Kubernetes on one cloud provider\n- CI/CD tools (Harness, Jenkins)\n- BS/MS degree in Computer Science, Engineering or a related subject\n- Good English communication is a must\n- Minimum 7+ years of relevant experience primarily in Java backend development\n- Proven experience leading a backend development team, including hands-on mentorship and driving technical standards across the squad\n- Proficient in Java, with a good knowledge of its ecosystems\n- Proficient in writing efficient, reusable, reliable, testable and secure Java code\n- Excellent in popular Java frameworks: Spring MVC, Spring Boot, Hibernate\n- Familiarity with concepts of MVC, JDBC, and RESTful, micro service\n- Familiarity with security aspects of backend API: authentication, authorization, OAuth, OpenID, JWT, SAML, SSO\n- Object Oriented analysis and design using common design patterns\n- Familiarity with common integration patterns: REST, Messaging, Streaming, SOAP\n- Knowledge of concurrency patterns in Java\n- Excellent knowledge of Relational Databases, SQL and ORM technologies (JPA2, Hibernate)\n- Proficient understanding of code versioning tools, such as Git\n- Familiarity with build tools such as Gradle, Maven, Ant\n- Familiarity with other languages for backend is a plus: NodeJS, dotNET, Kotlin\n- Knowledge of the business domains is a plus: Insurance (Life/Non-life), Banking\n- Experience working in an agile team, practicing Scrum, Kanban\n- Good communication skills, interpersonal and teamworking skills\n- Pro-active and flexible working approach\n- Team-player with experience working with international and multi-functional teams\n- Self-development skills to keep up to date with fast-changing trends",
+      "niceToHave": "- Familiarity with continuous integration and basic cloud services on one cloud provider is a plus",
+      "benefits": "- Competitive salary, health insurance covered for employee and dependents\n- Working on international projects. Professional and dynamic working environment\n- Achieving valuable experience with variety projects, new technologies and hundreds of talents\n- Receiving training opportunities, including many technical seminars and soft skill training courses\n- Good opportunity for promotion through the regular performance review system.\n- Full social insurance\n- 13th-month salary\n- AL: 15 days\n- Working devices provided",
+      "reportTo": "Delivery Lead",
+      "interviewProcess": "Profile screening -> Technical interview with Capgemini -> Technical interview with client",
+      "jdFile": "/uploads/jd/e39c3b8811214a9997ab028a21b57a46_20260114082147.pdf",
+      "updatedAt": "2026-12-22T05:12:00Z"
     },
     {
       "id": 16328,
@@ -1942,7 +1950,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:03.260Z",
+      "fetchedAt": "2026-12-23T14:12:47.481Z",
       "status": "ok",
       "company": {
         "name": "LARION",
@@ -1982,7 +1990,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:04.693Z",
+      "fetchedAt": "2026-12-23T14:12:48.801Z",
       "status": "restricted"
     },
     {
@@ -1993,7 +2001,7 @@
       "locations": [
         "Vietnam"
       ],
-      "fetchedAt": "2026-12-11T00:31:04.693Z",
+      "fetchedAt": "2026-12-23T14:12:48.801Z",
       "status": "ok",
       "company": {
         "name": "Impact Technical Resources",
@@ -2055,57 +2063,8 @@
         "Ho Chi Minh",
         "Da Nang"
       ],
-      "fetchedAt": "2026-12-11T00:31:06.504Z",
+      "fetchedAt": "2026-12-23T14:12:50.536Z",
       "status": "restricted"
-    },
-    {
-      "id": 16411,
-      "code": "copy-of-senior-golang-engineer",
-      "title": "Senior Fullstack Golang Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16411",
-      "locations": [
-        "Ho Chi Minh"
-      ],
-      "fetchedAt": "2026-12-11T00:31:06.505Z",
-      "status": "ok",
-      "company": {
-        "name": "ST Engineering",
-        "website": "https://www.stengg.com/",
-        "size": "10K+ ",
-        "about": "ST Engineering là một tập đoàn hàng đầu thế giới trong lĩnh vực công nghệ và kỹ thuật, nổi bật với những áp dụng tiên tiến trong hàng không vũ trụ, điện tử, hệ thống đất và hàng hải. Với sự hiện diện mạnh mẽ tại Việt Nam, ST Engineering đã không ngừng mở rộng và phát triển, mang đến cơ hội việc làm hấp dẫn cho người lao động Việt Nam.\n\nVới đội ngũ hơn 23.000 nhân viên trên toàn cầu, ST Engineering đã chứng tỏ sức mạnh của mình qua những con số ấn tượng. Doanh thu hàng năm của tập đoàn lên tới 7,7 tỷ đô la Singapore, khẳng định vị thế vững chắc trên thị trường quốc tế. Đặc biệt, ST Engineering luôn chú trọng đến phát triển bền vững và cam kết mang lại những giá trị tối ưu cho khách hàng, đối tác và nhân viên.\n\nGia nhập ST Engineering Việt Nam, bạn sẽ có cơ hội làm việc trong môi trường chuyên nghiệp, sáng tạo và đầy thử thách, nơi bạn có thể phát huy tối đa khả năng của mình. Tập đoàn luôn chú trọng công tác đào tạo và phát triển nguồn nhân lực, tạo điều kiện để bạn học hỏi và thăng tiến trong sự nghiệp. Đừng bỏ lỡ cơ hội trở thành một phần của ST Engineering – nơi bạn có thể đóng góp và phát triển tương lai công nghệ tiên tiến cùng một đội ngũ chuyên nghiệp và nhiệt huyết."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)",
-        "Lead"
-      ],
-      "roles": [
-        "Developer",
-        "Fullstack",
-        "Software Development"
-      ],
-      "skills": [],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Halo Signature - 257 Dien Bien Phu Street, Xuan Hoa Ward (District 3), Ho Chi Minh City",
-      "openings": 20,
-      "salary": null,
-      "referralBonusVnd": 30000000,
-      "description": "- Lead Development team to Design, develop, and maintain full-stack applications using Golang (backend) and SvelteKit (frontend).\n- Build, optimize, and maintain GraphQL APIs for data-driven applications.\n- Implement microservices for modular, scalable, and resilient systems.\n- Familiar with PostgreSQL databases, including schema design and query tuning.\n- Collaborate cross-functionally with product, design, and operations teams to deliver high-quality software.\n- Ensure code quality through peer reviews, testing, and CI/CD practices.\n- Contribute to system architecture discussions and drive engineering best practices.\n- Support performance tuning of application systems.",
-      "requirements": "- Bachelor’s degree in Computer Science, Software Engineering, or a related field.\n- 7+ years of professional experience as a full stack or backend engineer.\n- Strong proficiency in Golang for backend development.\n- Proficient in SvelteKit or similar modern frontend frameworks (React, Vue, etc.).\n- Experience building and maintaining GraphQL APIs.\n- Deep understanding of microservices architecture and distributed systems.\n- Strong SQL skills with experience in MS SQL and PostgreSQL.\n- Familiarity with CI/CD pipelines, testing, and version control systems.\n- Excellent problem-solving, debugging, and communication skills.",
-      "niceToHave": "- AWS project experience (e.g., Lambda, ECS, RDS, S3, API Gateway).\n- Familiarity with Temporal Workflow or similar orchestration frameworks.\n- Experience with Node.js for backend or API development.\n- Experience with containerization/orchestration (Docker, Kubernetes).\n- Background in performance tuning, observability, and system optimization.\n- Experience mentoring or leading small engineering teams.",
-      "benefits": "- 14 days Annual leaves + 3 Sick leaves\n- Private Health Insurance\n- Annual Salary Review\n- Performance Bonus\n- 100% salary in probation period\n- Free LinkedIn Learning Account\n- Company Events & Team Building",
-      "reportTo": "Hiring Manager",
-      "interviewProcess": "1 HR call to check English skills (online) -> 1 offline/online interview with 1 Vietnam & Singapore Team -> 1 online interview with Singapore Team -> Offer",
-      "jdFile": "/uploads/jd/eca7c109be1b45a886b59365f37691cc_20261020162202.pdf",
-      "updatedAt": "2026-11-17T09:26:00Z"
     },
     {
       "id": 16366,
@@ -2115,7 +2074,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:31:08.299Z",
+      "fetchedAt": "2026-12-23T14:12:50.536Z",
       "status": "restricted"
     },
     {
@@ -2126,7 +2085,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:31:08.299Z",
+      "fetchedAt": "2026-12-23T14:12:50.536Z",
       "status": "restricted"
     },
     {
@@ -2137,7 +2096,7 @@
       "locations": [
         "China"
       ],
-      "fetchedAt": "2026-12-11T00:31:08.299Z",
+      "fetchedAt": "2026-12-23T14:12:50.536Z",
       "status": "restricted"
     },
     {
@@ -2148,7 +2107,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:08.299Z",
+      "fetchedAt": "2026-12-23T14:12:50.536Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2202,7 +2161,7 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:10.001Z",
+      "fetchedAt": "2026-12-23T14:12:52.207Z",
       "status": "ok",
       "company": {
         "name": "Capgemini",
@@ -2253,132 +2212,64 @@
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:11.312Z",
+      "fetchedAt": "2026-12-23T14:12:53.668Z",
       "status": "restricted"
     },
     {
-      "id": 15648,
-      "code": "outsystems-developer-technical-leads",
-      "title": "OutSystems Technical Leads",
-      "url": "https://app.aniday.com/vi/jobs/15648",
+      "id": 16489,
+      "code": "cto",
+      "title": "Chief Technology Officer",
+      "url": "https://app.aniday.com/vi/jobs/16489",
       "locations": [
-        "Ho Chi Minh",
-        "Remote"
+        "Ha Noi"
       ],
-      "fetchedAt": "2026-12-11T00:31:11.312Z",
-      "status": "ok",
-      "company": {
-        "name": "Surbana Jurong",
-        "website": "https://www.sjgroup.com/",
-        "size": null,
-        "about": "Surbana Jurong Group is a global urban, infrastructure and managed services consulting firm, with over 70 years of track record in successful project delivery. Headquartered in Singapore, the group has a global talent pool of 16,000 across Surbana Jurong and our member companies AETOS, Atelier Ten, B+H, KTP, Prostruct, RBG, SAA, Sino-Sun and SMEC, based in more than 120 offices in over 40 countries. They include architects, designers, planners, engineers and other specialists driven by progressive thinking and creative ideas to help shape a better future.\n\nOur technical experts deliver sustainable solutions that cover the entire project life cycle from planning and design, through to delivery and management, as well as decommissioning and closure. We provide a full suite of multidisciplinary consultancy services across a diverse range of sectors that includes aviation, healthcare, hospitality, transport, energy, water and environment.\n\nSurbana Jurong has built more than a million homes in Singapore, created master plans for more than 30 countries and developed over 100 industrial parks globally. Our tag line “Building Cities, Shaping Lives” expresses how every project or undertaking is, for the Group, an opportunity to fulfil aspirations and enrich lives. By designing and delivering quality housing, work spaces, roads, rail, hydropower, dams, underground and coastal protections and other critical infrastructure needed by our clients, we are redefining cities and transforming them into sustainable and liveable spaces where communities and businesses, present and future, can thrive."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Senior (5-10 YOE)"
-      ],
-      "roles": [
-        "Developer"
-      ],
-      "skills": [
-        "IT Development",
-        "Developer",
-        "OutSystems"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Remote",
-      "openings": 1,
-      "salary": null,
-      "referralBonusVnd": 45000000,
-      "description": "- Design, develop, and deploy applications using the OutSystems platform.\n- Participate in the full software development lifecycle, from storyboard and design, develop to testing and deployment\n- Develop user interfaces, application logic, and integrations with external systems.\n- Optimize applications for performance, scalability, and security.\n- Troubleshoot, debug, and resolve application issues in a timely manner.\n- Follow best practices for coding, testing, and version control within the OutSystems environment.\n- Create and maintain technical documentation for application design, functionality, and development processes.\n- Participate in code reviews with Technical Leads to ensure quality and adherence to standards.\n- Work within an Agile development framework, contributing to sprint planning and retrospectives.",
-      "requirements": "- 5+ years of experience in IT, with hands-on development experience.\n- Experience in OutSystems development.\n- Strong understanding of application design principles and UI/UX best practices.\n- Experience with integrating third-party APIs and web services (e.g., RESTful).\n- Experience in HTML, CSS, JavaScript, and SQL queries for relational databases (e.g., SQL Server).\n- Able to speak and write well in English for easier communication with others.\n- Ability to write clean, maintainable, and well-documented code.\n- Familiarity with Agile/Scrum methodologies.\n- Have prior team lead experience",
-      "niceToHave": "- Able to work after office hours in case of emergency events",
-      "benefits": "- This position will sign with the candidate on a contractor basis\n- Fully remote work\n- 12 months salary\n- 14 annual leave days",
-      "reportTo": "PM",
-      "interviewProcess": "2 rounds (1st round - with Hiring Manager, 2nd round - technical interview & case study)",
-      "jdFile": "/uploads/jd/789d08fa8da142d19d55e8dab04bf971_20251124073023.pdf",
-      "updatedAt": "2026-12-09T09:34:00Z"
-    },
-    {
-      "id": 15378,
-      "code": "outsystems-developer",
-      "title": "OutSystems Developer",
-      "url": "https://app.aniday.com/vi/jobs/15378",
-      "locations": [
-        "Ho Chi Minh",
-        "Remote"
-      ],
-      "fetchedAt": "2026-12-11T00:31:12.579Z",
-      "status": "ok",
-      "company": {
-        "name": "Surbana Jurong",
-        "website": "https://www.sjgroup.com/",
-        "size": null,
-        "about": "Surbana Jurong Group is a global urban, infrastructure and managed services consulting firm, with over 70 years of track record in successful project delivery. Headquartered in Singapore, the group has a global talent pool of 16,000 across Surbana Jurong and our member companies AETOS, Atelier Ten, B+H, KTP, Prostruct, RBG, SAA, Sino-Sun and SMEC, based in more than 120 offices in over 40 countries. They include architects, designers, planners, engineers and other specialists driven by progressive thinking and creative ideas to help shape a better future.\n\nOur technical experts deliver sustainable solutions that cover the entire project life cycle from planning and design, through to delivery and management, as well as decommissioning and closure. We provide a full suite of multidisciplinary consultancy services across a diverse range of sectors that includes aviation, healthcare, hospitality, transport, energy, water and environment.\n\nSurbana Jurong has built more than a million homes in Singapore, created master plans for more than 30 countries and developed over 100 industrial parks globally. Our tag line “Building Cities, Shaping Lives” expresses how every project or undertaking is, for the Group, an opportunity to fulfil aspirations and enrich lives. By designing and delivering quality housing, work spaces, roads, rail, hydropower, dams, underground and coastal protections and other critical infrastructure needed by our clients, we are redefining cities and transforming them into sustainable and liveable spaces where communities and businesses, present and future, can thrive."
-      },
-      "jobType": "IT",
-      "employmentType": "Full Time",
-      "levels": [
-        "Middle (3-5 YOE)",
-        "Junior (1-3 YOE)"
-      ],
-      "roles": [
-        "Developer"
-      ],
-      "skills": [
-        "Agile",
-        "Developer",
-        "OutSystems"
-      ],
-      "industries": [
-        "High Technology (IT",
-        "Software",
-        "...)"
-      ],
-      "languages": [
-        "English"
-      ],
-      "address": "Remote",
-      "openings": 2,
-      "salary": null,
-      "referralBonusVnd": 27000000,
-      "description": "- Design, develop, and deploy applications using the OutSystems platform.\n- Participate in the full software development lifecycle, from storyboard and design, develop to testing and deployment\n- Develop user interfaces, application logic, and integrations with external systems.\n- Optimize applications for performance, scalability, and security.\n- Troubleshoot, debug, and resolve application issues in a timely manner.\n- Follow best practices for coding, testing, and version control within the OutSystems environment.\n- Create and maintain technical documentation for application design, functionality, and development processes.\n- Participate in code reviews with Technical Leads to ensure quality and adherence to standards.\n- Work within an Agile development framework, contributing to sprint planning and retrospectives.",
-      "requirements": "- 3+ years of experience in IT, with hands-on development experience.\n- Experience in OutSystems development.\n- Strong understanding of application design principles and UI/UX best practices.\n- Experience with integrating third-party APIs and web services (e.g., RESTful).\n- Experience in HTML, CSS, JavaScript, and SQL queries for relational databases (e.g., SQL Server).\n- Able to speak and write well in English for easier communication with others.\n- Ability to write clean, maintainable, and well-documented code.\n- Familiarity with Agile/Scrum methodologies.",
-      "niceToHave": "- Able to work after office hours in case of emergency events",
-      "benefits": "- This position will sign with the candidate on a contractor basis\n- Fully remote work\n- 12 months salary\n- 14 annual leave days",
-      "reportTo": "Technical Leads",
-      "interviewProcess": "2 rounds (1st round - with Hiring Manager, 2nd round - technical interview & case study)",
-      "jdFile": "/uploads/jd/789d08fa8da142d19d55e8dab04bf971_20251124073023.pdf",
-      "updatedAt": "2026-12-09T09:34:00Z"
-    },
-    {
-      "id": 16461,
-      "code": "full-cycle-account-executive-usa",
-      "title": "Full Cycle Account Executive (USA)",
-      "url": "https://app.aniday.com/vi/jobs/16461",
-      "locations": [
-        "The United States"
-      ],
-      "fetchedAt": "2026-12-11T00:31:14.110Z",
+      "fetchedAt": "2026-12-23T14:12:53.668Z",
       "status": "restricted"
     },
     {
-      "id": 16458,
-      "code": "middle-electrical-engineer",
-      "title": "Middle Electrical Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16458",
+      "id": 16512,
+      "code": "technical-lead",
+      "title": "Technical Lead",
+      "url": "https://app.aniday.com/vi/jobs/16512",
+      "locations": [
+        "Japan"
+      ],
+      "fetchedAt": "2026-12-23T14:12:53.669Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16339,
+      "code": "copy-of-machine-learning-engineer",
+      "title": "Applied AI Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16339",
+      "locations": [
+        "Ha Noi",
+        "Da Nang"
+      ],
+      "fetchedAt": "2026-12-23T14:12:53.669Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16336,
+      "code": "copy-of-associate-product-manager-marketplace",
+      "title": "Machine Learning Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16336",
+      "locations": [
+        "Ha Noi",
+        "Da Nang"
+      ],
+      "fetchedAt": "2026-12-23T14:12:53.669Z",
+      "status": "restricted"
+    },
+    {
+      "id": 16411,
+      "code": "copy-of-senior-golang-engineer",
+      "title": "Senior Fullstack Golang Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16411",
       "locations": [
         "Ho Chi Minh"
       ],
-      "fetchedAt": "2026-12-11T00:31:14.110Z",
+      "fetchedAt": "2026-12-23T14:12:53.669Z",
       "status": "ok",
       "company": {
         "name": "ST Engineering",
@@ -2389,72 +2280,136 @@
       "jobType": "IT",
       "employmentType": "Full Time",
       "levels": [
+        "Senior (5-10 YOE)",
+        "Lead"
+      ],
+      "roles": [
+        "Developer",
+        "Fullstack",
+        "Software Development"
+      ],
+      "skills": [],
+      "industries": [
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "Halo Signature - 257 Dien Bien Phu Street, Xuan Hoa Ward (District 3), Ho Chi Minh City",
+      "openings": 20,
+      "salary": null,
+      "referralBonusVnd": 30000000,
+      "description": "- Lead Development team to Design, develop, and maintain full-stack applications using Golang (backend) and SvelteKit (frontend).\n- Build, optimize, and maintain GraphQL APIs for data-driven applications.\n- Implement microservices for modular, scalable, and resilient systems.\n- Familiar with PostgreSQL databases, including schema design and query tuning.\n- Collaborate cross-functionally with product, design, and operations teams to deliver high-quality software.\n- Ensure code quality through peer reviews, testing, and CI/CD practices.\n- Contribute to system architecture discussions and drive engineering best practices.\n- Support performance tuning of application systems.",
+      "requirements": "- Bachelor’s degree in Computer Science, Software Engineering, or a related field.\n- 7+ years of professional experience as a full stack or backend engineer.\n- Strong proficiency in Golang for backend development.\n- Proficient in SvelteKit or similar modern frontend frameworks (React, Vue, etc.).\n- Experience building and maintaining GraphQL APIs.\n- Deep understanding of microservices architecture and distributed systems.\n- Strong SQL skills with experience in MS SQL and PostgreSQL.\n- Familiarity with CI/CD pipelines, testing, and version control systems.\n- Excellent problem-solving, debugging, and communication skills.",
+      "niceToHave": "- AWS project experience (e.g., Lambda, ECS, RDS, S3, API Gateway).\n- Familiarity with Temporal Workflow or similar orchestration frameworks.\n- Experience with Node.js for backend or API development.\n- Experience with containerization/orchestration (Docker, Kubernetes).\n- Background in performance tuning, observability, and system optimization.\n- Experience mentoring or leading small engineering teams.",
+      "benefits": "- 14 days Annual leaves + 3 Sick leaves\n- Private Health Insurance\n- Annual Salary Review\n- Performance Bonus\n- 100% salary in probation period\n- Free LinkedIn Learning Account\n- Company Events & Team Building",
+      "reportTo": "Hiring Manager",
+      "interviewProcess": "1 HR call to check English skills (online) -> 1 offline/online interview with 1 Vietnam & Singapore Team -> 1 online interview with Singapore Team -> Offer",
+      "jdFile": "/uploads/jd/eca7c109be1b45a886b59365f37691cc_20261020162202.pdf",
+      "updatedAt": "2026-12-21T04:41:00Z"
+    },
+    {
+      "id": 16374,
+      "code": "dwdmtransmission-engineer",
+      "title": "DWDM Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16374",
+      "locations": [
+        "Ho Chi Minh",
+        "Ha Noi"
+      ],
+      "fetchedAt": "2026-12-23T14:12:54.983Z",
+      "status": "ok",
+      "company": {
+        "name": "Huawei Vietnam",
+        "website": "https://www.huawei.com/vn/",
+        "size": null,
+        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Senior (5-10 YOE)",
         "Middle (3-5 YOE)"
       ],
       "roles": [
         "Engineering"
       ],
       "skills": [
-        "Teamwork",
-        "3D Modeling",
-        "CAD",
-        "Electrical",
-        "Problem Solving",
-        "Technical Documentation"
+        "Network Operations",
+        "Network Operations"
       ],
       "industries": [
-        "Marine",
-        "Electrical/Electronics"
+        "High Technology (IT",
+        "Software",
+        "...)"
       ],
       "languages": [
         "English"
       ],
-      "address": null,
-      "openings": 3,
+      "address": "15th Floor, Taisei Square, 289 Khuat Duy Tien St, Hanoi",
+      "openings": 5,
       "salary": null,
-      "referralBonusVnd": 16000000,
-      "description": "Position Summary\nThe Electrical Engineer is responsible for performing detailed electrical and automation design/engineering work of ship construction and retrofitting projects. This position requires the candidates to perform and ensures electrical solutions implement can comply with contractual specifications, marine classification requirements, and international regulatory standards. The successful candidate will require to collaborate across different engineering disciplines to support the design of vessels, from the basic design information into production implementation.\nResponsibilities\n- Thực hiện mô hình hóa 3D, thiết kế công nghệ (production design) và/hoặc thiết kế chi tiết cho hệ thống điện và tự động hóa trong các dự án đóng tàu và kỹ thuật.\n- Hỗ trợ bố trí khoang/phòng (compartment arrangement) và lập quy hoạch lắp đặt cho các thiết bị và phụ kiện điện theo đúng yêu cầu thiết kế của tàu.\n- Triển khai các công tác kỹ thuật chi tiết bao gồm: định tuyến cáp (cable route), lập hồ sơ/bản vẽ công nghệ 3D/2D, sơ đồ nguyên lý điện và bản vẽ đấu nối đầu cáp (cable termination drawings).\n- Thực hiện tính toán chọn tiết diện cáp toàn diện, lập bảng thống kê cáp (cable schedules) và thiết kế phụ kiện điện kèm theo tính toán chiếu sáng.\n- Đánh giá và phát triển các giải pháp kỹ thuật tuân thủ đặc tính kỹ thuật hợp đồng (contract specifications) và quy phạm đăng kiểm hàng hải.\n- Tham gia các cuộc họp tích hợp trang thiết bị nội bộ và các buổi thẩm định thiết kế nhằm đảm bảo tính đồng bộ liên bộ môn.\n- Xuất bản vẽ công nghệ đáp ứng tiến độ sản xuất, các yêu cầu hợp đồng và tiêu chuẩn của tổ chức đăng kiểm hàng hải.\n- Hỗ trợ xử lý các vướng mắc trong thiết kế điện và triển khai các giải pháp khắc phục.\n- Hỗ trợ bám sát tiến độ dự án và duy trì các tiêu chuẩn về hồ sơ tài liệu trong suốt quá trình thiết kế.\n- Phối hợp với bộ phận sản xuất/thi công, quản lý dự án và các bộ môn kỹ thuật khác nhằm tối ưu hóa hiệu suất hệ thống điện.\n- Có thể phát sinh tăng ca (OT) trong các giai đoạn trọng điểm của dự án.",
-      "requirements": "- Tốt nghiệp Đại học chuyên ngành Kỹ thuật Điện hoặc các chuyên ngành kỹ thuật liên quan.\n- Tối thiểu 2 năm kinh nghiệm chuyên môn trong lĩnh vực thiết kế tàu hoặc kỹ thuật điện hàng hải.\n- Thành thạo phần mềm CAD và có khả năng làm việc tốt trên môi trường thiết kế dựa trên mô hình 3D.\n- Nắm vững các nguyên lý thiết kế chi tiết và thiết kế công nghệ hệ thống điện hàng hải.\n- Am hiểu quy phạm của các tổ chức đăng kiểm hàng hải và các quy định pháp lý hàng hải quốc tế.\n- Kỹ năng giao tiếp tiếng Anh kỹ thuật (cả nói và viết) tốt.\n- Sinh viên mới tốt nghiệp có thành tích học tập xuất sắc và thể hiện được năng lực phù hợp với mảng thiết kế chi tiết điện hàng hải vẫn sẽ được xem xét.\n- Ứng viên chưa có bằng Đại học vẫn có thể được đánh giá nếu sở hữu kinh nghiệm làm việc thực tế tương đương trong lĩnh vực thiết kế chi tiết điện hàng hải.\n\nTechnical Skills\n- Thiết kế CAD, mô hình hóa 3D, triển khai sơ đồ nguyên lý điện, thiết kế quản lý tuyến cáp, thực hiện các tính toán liên quan đến hệ thống điện.\nProfessional Skills:\n- Giải quyết vấn đề, cẩn trọng/chú trọng đến chi tiết, điều phối dự án, lập hồ sơ tài liệu kỹ thuật.\n- Kỹ năng giao tiếp và ứng xử (Interpersonal Skills): Làm việc nhóm, phối hợp liên bộ phận, giao tiếp rõ ràng, tương tác với các bên liên quan.\n- Tố chất cá nhân (Personal Attributes): Tinh thần tự giác/chủ động thúc đẩy bản thân, đáng tin cậy, chủ động trong công việc, khả năng thích ứng với sự thay đổi của yêu cầu dự án.",
-      "niceToHave": "- Experience with marine automation systems and power distribution design\n- Knowledge of SOLAS, and other applicable maritime standards\n- Familiarity with electrical equipment specification development\n- Experience in integrated ship design environments\n- Additional certifications in marine engineering disciplines",
-      "benefits": "Working Conditions\n- Môi trường làm việc văn phòng được trang bị đầy đủ máy trạm chuyên dụng cho CAD (CAD workstations).\n- Có thể cần đi công tác thực địa định kỳ/đột xuất đến các cơ sở nhà máy đóng tàu tại Singapore.\n- Thời gian làm việc theo giờ hành chính tiêu chuẩn, có thể làm việc tại nhà (WFH) 1 ngày/tuần sau khi chứng minh được tinh thần tự giác và năng lực hoàn thành tốt nhiệm vụ cũng như tiến độ dự án được giao.\nOther benefits\n- 14 days Annual leaves + 3 Sick leaves\n- Private Health Insurance\n- Annual Salary Review\n- Performance Bonus\n- 100% salary in probation period\n- Free LinkedIn Learning Account\n- Company Events & Team Building\n- Growth and learning opportunities\n- Social and Health insurance under Vietnamese Labor Law (Full social insurance)",
-      "reportTo": "Team Leader",
-      "interviewProcess": "2 rounds",
-      "jdFile": "/uploads/jd/573945562b544cc2a1d7d3b8ed16be20_20261029112428.pdf",
-      "updatedAt": "2026-12-08T08:06:00Z"
+      "referralBonusVnd": 30000000,
+      "description": "- Plan, deploy, and maintain DWDM, OTN, NMS transmission systems in core and metro networks.\n- Perform commissioning, integration, cut-over, and acceptance testing for DWDM equipment.\n- Monitor and optimize network performance, ensuring high availability and low latency.\n- Troubleshoot transmission issues, perform root-cause analysis, and coordinate with operator for resolution.\n- Support capacity planning and migration projects to meet growing bandwidth demands.\n- Document network designs, maintenance activities, and troubleshooting procedures.\n- Collaborate with cross-functional teams (IP Core/Metro, GPON) for end-to-end service delivery.",
+      "requirements": "- Education Background Requirements: Bachelor or higher, major: Telecommunications technology, or related fields.\n- Hands-on experience (3-7 years of experience) with DWDM/OTN equipment (Huawei OSN 9800/8800/1800, etc. or similar).\n- Strong understanding of optical transmission technologies (DWDM, OTN, ROADM, EDFA, RAMAN, ASON, CDCF, coherent optics).\n- Experience with NMS platforms (Huawei U2000/NCE-T, etc.).\n- Able to communicate effectively in English both spoken and written\n- Family with Microsoft office, Excel, Power point\n- Ability to adapt quickly to changing environments and manage parallel time-critical tasks\n- Ability to multi-task in a fast-paced environment\n- Ability to Travel as needed",
+      "niceToHave": "- Huawei HCIP-Transmission or HCIE-Transmission.\n- Optical networking certifications (e.g., Ciena, Nokia).",
+      "benefits": "- Monday to Friday (08:30-18:00).\n- Short term and long-term award\n- Huawei online and offline aboard training.\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities.\n- Cultural and sports activities, taking care of employees health and life are organized periodically...",
+      "reportTo": "Head of Department",
+      "interviewProcess": "1-2 rounds with the department and HR (same day)",
+      "jdFile": "/uploads/jd/d31b57bd9f3c48edb344fc730a59c6e5_20261005112032.pdf",
+      "updatedAt": "2026-12-21T09:12:00Z"
     },
     {
-      "id": 16395,
-      "code": "senior-technical-consultant",
-      "title": "Senior Technical Consultant",
-      "url": "https://app.aniday.com/vi/jobs/16395",
+      "id": 16370,
+      "code": "ip-engineer",
+      "title": "IP Engineer",
+      "url": "https://app.aniday.com/vi/jobs/16370",
       "locations": [
         "Ha Noi"
       ],
-      "fetchedAt": "2026-12-11T00:31:15.450Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16292,
-      "code": "copy-of-associate-product-manager-core",
-      "title": "Associate Product Manager, Marketplace",
-      "url": "https://app.aniday.com/vi/jobs/16292",
-      "locations": [
-        "Ha Noi",
-        "Da Nang"
+      "fetchedAt": "2026-12-23T14:12:56.588Z",
+      "status": "ok",
+      "company": {
+        "name": "Huawei Vietnam",
+        "website": "https://www.huawei.com/vn/",
+        "size": null,
+        "about": "Được thành lập vào năm 1987, Huawei là nhà cung cấp hạ tầng ICT và thiết bị thông minh hàng đầu thế giới. Huawei hiện có 213.000 nhân viên, hoạt động tại hơn 170 quốc gia và khu vực, phục vụ hơn 3 tỷ người dân trên thế giới. Chúng tôi cam kết mang kỹ thuật số đến mọi cá nhân, mọi gia đình và mọi tổ chức vì một thế giới thông minh, được kết nối trọn vẹn."
+      },
+      "jobType": "IT",
+      "employmentType": "Full Time",
+      "levels": [
+        "Middle (3-5 YOE)",
+        "Senior (5-10 YOE)"
       ],
-      "fetchedAt": "2026-12-11T00:31:15.450Z",
-      "status": "restricted"
-    },
-    {
-      "id": 16126,
-      "code": "senior-defence-security-engineer",
-      "title": "Senior Defence Security Engineer",
-      "url": "https://app.aniday.com/vi/jobs/16126",
-      "locations": [
-        "Ho Chi Minh"
+      "roles": [
+        "Engineering"
       ],
-      "fetchedAt": "2026-12-11T00:31:15.450Z",
-      "status": "restricted"
+      "skills": [
+        "Network Programming",
+        "Network Security"
+      ],
+      "industries": [
+        "High Technology (IT",
+        "Software",
+        "...)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "address": "15th Floor, Taisei Square Hanoi, 289 Khuat Duy Tien street, Dai Mo Ward, Ha Noi",
+      "openings": 5,
+      "salary": null,
+      "referralBonusVnd": 30000000,
+      "description": "- Design, implement Huawei enterprise network solutions (Backbone, Metro, WAN, SRV6, DCN).\n- Provide technical support for post-sales activities, including Design, deployment and migration.\n- Perform installation, configuration, commissioning, and troubleshooting of Huawei enterprise products (Router, Switches, iMaster NCE, etc.).\n- Proficient in core IP routing protocols, including OSPF, IS-IS, and BGP.\n- Capable of solution design, deployment, and service migration based on the aforementioned IP protocols.\n- Support enterprise customers in incident response, problem resolution, and performance tuning.\n- Collaborate with R&D and GTAC teams for complex issue escalation and product improvements.\n- Conduct training, workshops, and knowledge transfer sessions for customers and partners.\n- Prepare and maintain technical documentation, including design guides, operation manuals, and change records.",
+      "requirements": "- Bachelor or higher, major: Telecommunications technology, or related fields.\n- 3–5 years of experience in enterprise networking or security solutions.\n- Solid knowledge of routing, switching, wireless, and security technologies.\n- Familiar with network automation and SDN platforms.\n- Ability to perform complex troubleshooting and root cause analysis.\n- Able to communicate effectively in English both speaking and writing.\n- Familiar with Microsoft office, Excel, Power point.\n- Ability to adapt quickly to changing environments and manage parallel time-critical tasks.\n- Ability to multi-task in a fast-paced environment.\n- Ability to Travel as needed.",
+      "niceToHave": "- Huawei iMaster NCE is a plus.",
+      "benefits": "- Monday to Friday (08:30-18:00).\n- Short term and long-term award.\n- Huawei online and offline aboard training.\n- Participating in full insurance benefits (health insurance, social insurance, unemployment insurance), the company supports 24/24 accident insurance and health care insurance for employees.\n- Professional working environment, multinational company, good career development opportunities.\n- Cultural and sports activities, taking care of employees health and life are organized periodically.",
+      "reportTo": "Head of Department",
+      "interviewProcess": "1-2 rounds with the department and HR (same day)",
+      "jdFile": "/uploads/jd/f86804b7fe5d483ca065fbe8bcc66ee9_20261005103544.pdf",
+      "updatedAt": "2026-12-21T09:12:00Z"
     }
   ]
 }

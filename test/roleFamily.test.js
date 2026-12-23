@@ -12,6 +12,7 @@ const cases = [
   ["SAP ABAP Consultant (US hrs)", "DEVELOPER"],
   ["Data Engineer", "DEVELOPER"],
   ["IP Engineer", "DEVELOPER"],
+  ["UX/UI Designer", "DEVELOPER"],
   ["Cloud Project Manager", "IT_MIDDLE_MANAGER"],
   ["Engineering Manager - Digital Banking", "IT_MIDDLE_MANAGER"],
   ["IT Manager", "IT_MIDDLE_MANAGER"],
