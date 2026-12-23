@@ -99,3 +99,18 @@ test("maxPages and limit bound the run", async () => {
 
   assert.deepEqual(jobs.map((j) => j.id), [1]);
 });
+
+test("reuses cached ok jobs from existingById without re-fetching detail", async () => {
+  const cached = { id: 1, status: "ok", title: "Cached Job" };
+  const client = fakeClient({
+    pages: [[job(1), job(2)]],
+    details: { 2: { id: 2, name: "New Job" } },
+  });
+
+  const { jobs, summary } = await fetchJobs(client, { existingById: new Map([[1, cached]]), now });
+
+  assert.deepEqual(client.detailCalls, [2]);
+  assert.equal(jobs[0], cached);
+  assert.equal(jobs[1].status, "ok");
+  assert.equal(summary.ok, 2);
+});

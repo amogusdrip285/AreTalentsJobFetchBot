@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { existsSync } from "node:fs";
+import { readFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { createAnidayClient } from "./anidayClient.js";
 import { assertFlagsArrived, intAtLeast, loadEnv, print, runMain, writeJsonFile } from "./cliSupport.js";
@@ -6,16 +8,17 @@ import { fetchJobs } from "./fetchJobs.js";
 
 const MIN_DELAY_MS = 200;
 
-const FLAGS = ["pages", "limit", "job-type", "delay", "out", "show"];
+const FLAGS = ["pages", "limit", "job-type", "delay", "out", "show", "refresh"];
 
 const USAGE = `Usage: node src/cli.js [options]
 
   --pages <n>      Only read the first n list pages (default: all)
   --limit <n>      Only process the first n jobs (default: all)
   --job-type <id>  AniDay jobTypeId (default: 1, IT)
-  --delay <ms>     Pause between requests (default: 1000, minimum: 200)
+  --delay <ms>     Pause between requests (default: 1500, minimum: 200)
   --out <path>     Output file (default: data/jobs.json)
   --show <n>       Print n fetched job descriptions (default: 0)
+  --refresh        Re-fetch details even for jobs already cached in --out
   --help           Show this message
 `;
 
@@ -25,9 +28,10 @@ const readOptions = () => {
       pages: { type: "string" },
       limit: { type: "string" },
       "job-type": { type: "string", default: "1" },
-      delay: { type: "string", default: "1000" },
+      delay: { type: "string", default: "1500" },
       out: { type: "string", default: "data/jobs.json" },
       show: { type: "string", default: "0" },
+      refresh: { type: "boolean", default: false },
       help: { type: "boolean", default: false },
     },
   });
@@ -39,6 +43,7 @@ const readOptions = () => {
     delayMs: intAtLeast(values.delay, "delay", MIN_DELAY_MS),
     out: values.out,
     show: intAtLeast(values.show, "show", 0),
+    refresh: values.refresh,
   };
 };
 
@@ -71,9 +76,16 @@ const main = async () => {
     return;
   }
 
+  const existingById = new Map();
+  if (!options.refresh && existsSync(options.out)) {
+    const cached = JSON.parse(await readFile(options.out, "utf8"));
+    for (const job of cached.jobs ?? []) existingById.set(job.id, job);
+  }
+
   const client = createAnidayClient({ ...readCredentials(), delayMs: options.delayMs });
   const { accountRef, jobs, summary } = await fetchJobs(client, {
     ...options,
+    existingById,
     onProgress: (done, total) => process.stderr.write(`\rFetched ${done}/${total}`),
   });
   process.stderr.write("\n");

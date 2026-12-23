@@ -27,7 +27,8 @@ const cases = [
   ["Technical Director", "IT_MIDDLE_MANAGER"],
   ["Data Analyst", "DEVELOPER"],
   ["IT Security Specialist", "DEVELOPER"],
-  ["Product Designer", "IT_MIDDLE_MANAGER", ["Product Management"], ["Figma"]],
+  ["Product Designer", "DEVELOPER", ["Product Management"], ["Figma"]],
+  ["AI Product Coordinator", "IT_MIDDLE_MANAGER", ["Product Management"], ["Figma"]],
   ["Tech Specialist", "DEVELOPER", ["Software Development"], ["Python", "AWS"]],
 ];
 

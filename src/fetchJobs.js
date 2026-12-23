@@ -15,9 +15,11 @@ const listAllJobs = async (client, { jobTypeId, maxPages, limit }) => {
   return [...seen.values()].slice(0, limit);
 };
 
-const fetchRecord = async (client, job, fetchedAt) => {
+const fetchRecord = async (client, job, fetchedAt, existing) => {
   // Private jobs are refused for this account, so they are not requested at all.
   if (job.isPublic === false) return toRestrictedRecord(job, fetchedAt);
+  // Reuse already-fetched JD details to minimize API traffic to AniDay.
+  if (existing?.status === "ok") return existing;
   try {
     const detail = await client.getJobDetail(job.id);
     return detail ? toJobRecord(detail, fetchedAt) : toRestrictedRecord(job, fetchedAt);
@@ -37,6 +39,7 @@ const summarize = (jobs) => {
  *   jobTypeId?: number,
  *   maxPages?: number,
  *   limit?: number,
+ *   existingById?: Map<number, Record<string, any>>,
  *   now?: () => string,
  *   onProgress?: (done: number, total: number) => void,
  * }} [options]
@@ -46,6 +49,7 @@ export async function fetchJobs(client, {
   jobTypeId = IT_JOB_TYPE_ID,
   maxPages = Infinity,
   limit = Infinity,
+  existingById = new Map(),
   now = () => new Date().toISOString(),
   onProgress = () => {},
 } = {}) {
@@ -54,7 +58,7 @@ export async function fetchJobs(client, {
 
   const jobs = [];
   for (const job of listed) {
-    jobs.push(await fetchRecord(client, job, now()));
+    jobs.push(await fetchRecord(client, job, now(), existingById.get(job.id)));
     onProgress(jobs.length, listed.length);
   }
   return { accountRef: `aniday-account-${accountId}`, jobs, summary: summarize(jobs) };
