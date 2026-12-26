@@ -6,13 +6,13 @@ import { parseArgs } from "node:util";
 import { createAreTalentsClient, ROLE_FAMILIES } from "./areTalentsClient.js";
 import { assertFlagsArrived, intAtLeast, loadEnv, print, runMain, writeJsonFile } from "./cliSupport.js";
 import { WORK_MODES } from "./publication.js";
-import { pushJobs } from "./pushJobs.js";
+import { pushJobs, selectJobsToBump } from "./pushJobs.js";
 
 const LEDGER_PATH = fileURLToPath(new URL("../data/pushed.json", import.meta.url));
 const PUBLISHED_PATH = fileURLToPath(new URL("../data/published.json", import.meta.url));
 const MIN_DELAY_MS = 200;
 
-const FLAGS = ["dry-run", "publish", "republish", "id", "assign", "work-mode", "delay", "in"];
+const FLAGS = ["dry-run", "publish", "republish", "bump-when-empty", "id", "assign", "work-mode", "delay", "in"];
 
 const USAGE = `Usage: node src/pushCli.js [options]
 
@@ -20,6 +20,9 @@ const USAGE = `Usage: node src/pushCli.js [options]
   --publish            Also publish to the public job board
   --republish          Publish already-published jobs again to update their
                        public page (salary, JD, tags). Implies --publish
+  --bump-when-empty <n>
+                       When --publish finds no new jobs, re-publish the n oldest
+                       published jobs to refresh their posted_at and deadline
   --id <aniday id>     Only this job (repeatable)
   --assign <id=ROLE>   Set a job's role family by hand (repeatable)
                        ROLE is ${ROLE_FAMILIES.join(", ")}
@@ -45,6 +48,7 @@ const readOptions = () => {
       "dry-run": { type: "boolean", default: false },
       publish: { type: "boolean", default: false },
       republish: { type: "boolean", default: false },
+      "bump-when-empty": { type: "string", default: "0" },
       id: { type: "string", multiple: true, default: [] },
       assign: { type: "string", multiple: true, default: [] },
       "work-mode": { type: "string", multiple: true, default: [] },
@@ -58,6 +62,7 @@ const readOptions = () => {
     dryRun: values["dry-run"],
     shouldPublish: values.publish || values.republish,
     republish: values.republish,
+    bumpWhenEmpty: intAtLeast(values["bump-when-empty"], "bump-when-empty", 0),
     ids: values.id,
     assignments: Object.fromEntries(values.assign.map((text) => parsePair(text, ROLE_FAMILIES, "--assign 16464=DEVELOPER"))),
     workModes: Object.fromEntries(values["work-mode"].map((text) => parsePair(text, WORK_MODES, "--work-mode 16464=Hybrid"))),
@@ -118,8 +123,11 @@ const main = async () => {
 
   let pushed = await readLedger();
   let published = await readPublished();
-  const results = await pushJobs(createClient(options.dryRun), selectJobs(jobs, options), {
+  const client = createClient(options.dryRun);
+  const selected = selectJobs(jobs, options);
+  const runBatch = (batch, extra = {}) => pushJobs(client, batch, {
     ...options,
+    ...extra,
     accountRef,
     pushed,
     published,
@@ -131,14 +139,31 @@ const main = async () => {
     onResult: async (result) => {
       print(formatResult(result));
       if (result.outcome === "published") {
-        published = { ...published, [result.id]: { publicId: result.publicId, url: result.publicUrl } };
+        published = {
+          ...published,
+          [result.id]: { publicId: result.publicId, url: result.publicUrl, publishedAt: new Date().toISOString() },
+        };
         await writeJsonFile(PUBLISHED_PATH, published);
       }
     },
   });
 
+  const results = await runBatch(selected);
   print(`\n${JSON.stringify(countOutcomes(results))}`);
-  if (results.some((result) => ["failed", "not-attempted"].includes(result.outcome))) process.exitCode = 1;
+
+  let allResults = results;
+  const hasNewPublished = results.some((result) => result.outcome === "published");
+  if (!options.dryRun && options.shouldPublish && !hasNewPublished && options.bumpWhenEmpty > 0) {
+    const toBump = selectJobsToBump(selected, { pushed, published, limit: options.bumpWhenEmpty });
+    if (toBump.length) {
+      print(`\nNo new jobs to publish; bumping ${toBump.length} oldest published job(s) to the top...`);
+      const bumped = await runBatch(toBump, { republish: true });
+      print(`\nBump summary: ${JSON.stringify(countOutcomes(bumped))}`);
+      allResults = [...results, ...bumped];
+    }
+  }
+
+  if (allResults.some((result) => ["failed", "not-attempted"].includes(result.outcome))) process.exitCode = 1;
 };
 
 runMain(main);

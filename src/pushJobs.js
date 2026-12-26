@@ -145,3 +145,23 @@ export async function pushJobs(client, jobs, {
   }
   return results;
 }
+
+/**
+ * Picks up to `limit` already-published active jobs, oldest `publishedAt` first,
+ * so the careers portal stays fresh when AniDay has no new jobs.
+ * @param {Record<string, any>[]} jobs
+ * @param {{ pushed?: Record<string, string>, published?: Record<string, { publishedAt?: string }>, limit?: number }} options
+ * @returns {Record<string, any>[]}
+ */
+export function selectJobsToBump(jobs, { pushed = {}, published = {}, limit = 2 } = {}) {
+  if (limit <= 0) return [];
+  const timeOf = (id) => {
+    const raw = published[id]?.publishedAt;
+    const ms = raw ? Date.parse(raw) : 0;
+    return Number.isFinite(ms) ? ms : 0;
+  };
+  return jobs
+    .filter((job) => job.status === "ok" && pushed[job.id] && published[job.id])
+    .sort((a, b) => timeOf(a.id) - timeOf(b.id) || a.id - b.id)
+    .slice(0, limit);
+}

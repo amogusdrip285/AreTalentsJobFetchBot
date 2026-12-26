@@ -27,7 +27,7 @@ try {
     Write-Log "Starting daily job sync from AniDay to AreTalents..."
 
     & $NodeExe "src\cli.js" *>> $LogFile
-    & $NodeExe "src\pushCli.js" "--publish" *>> $LogFile
+    & $NodeExe "src\pushCli.js" "--publish" "--bump-when-empty" "2" *>> $LogFile
 
     Write-Log "Finished daily job sync."
 } finally {

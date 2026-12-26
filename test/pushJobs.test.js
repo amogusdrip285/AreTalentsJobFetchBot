@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { AreTalentsError } from "../src/areTalentsClient.js";
-import { pushJobs } from "../src/pushJobs.js";
+import { pushJobs, selectJobsToBump } from "../src/pushJobs.js";
 
 const job = (id, title = "Senior Java Engineer") => ({
   id,
@@ -373,6 +373,26 @@ test("creates no draft for a job that cannot be published", async () => {
   assert.match(result.error, /no location/);
 });
 
+test("selectJobsToBump picks oldest active published jobs first", () => {
+  const jobs = [
+    job(10),
+    job(20),
+    { ...job(30), status: "restricted" },
+    job(40),
+  ];
+  const pushed = { 10: "at-10", 20: "at-20", 30: "at-30", 40: "at-40" };
+  const published = {
+    10: { publishedAt: "2026-12-20T00:00:00.000Z" },
+    20: {},
+    30: { publishedAt: "2026-12-01T00:00:00.000Z" },
+    40: { publishedAt: "2026-12-10T00:00:00.000Z" },
+  };
+
+  const picked = selectJobsToBump(jobs, { pushed, published, limit: 2 });
+
+  assert.deepEqual(picked.map((j) => j.id), [20, 40]);
+});
+
 test("a dry run reports a job that cannot be published", async () => {
   const client = publishingClient();
 
@@ -380,4 +400,24 @@ test("a dry run reports a job that cannot be published", async () => {
 
   assert.equal(result.outcome, "failed");
   assert.match(result.error, /no location/);
+});
+
+test("selectJobsToBump picks oldest active published jobs first", () => {
+  const jobs = [
+    job(10),
+    job(20),
+    { ...job(30), status: "restricted" },
+    job(40),
+  ];
+  const pushed = { 10: "at-10", 20: "at-20", 30: "at-30", 40: "at-40" };
+  const published = {
+    10: { publishedAt: "2026-12-20T00:00:00.000Z" },
+    20: {},
+    30: { publishedAt: "2026-12-01T00:00:00.000Z" },
+    40: { publishedAt: "2026-12-10T00:00:00.000Z" },
+  };
+
+  const picked = selectJobsToBump(jobs, { pushed, published, limit: 2 });
+
+  assert.deepEqual(picked.map((j) => j.id), [20, 40]);
 });

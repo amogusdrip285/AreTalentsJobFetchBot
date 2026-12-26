@@ -21,8 +21,8 @@ LOCK_FILE="/tmp/are_talents_daily_sync.lock"
   # 1. Fetch new jobs from AniDay
   node src/cli.js 200>&- >> data/sync.log 2>&1
 
-  # 2. Push & Publish to AreTalents
-  node src/pushCli.js --publish 200>&- >> data/sync.log 2>&1
+  # 2. Push & Publish to AreTalents (bump 2 oldest jobs when none are new)
+  node src/pushCli.js --publish --bump-when-empty 2 200>&- >> data/sync.log 2>&1
 
   echo "[$(date '+%Y-%m-%d %H:%M:%S')] Finished daily job sync." >> data/sync.log
 
